@@ -1,0 +1,18 @@
+2026-02-21 23:18:56,691 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-21 23:19:06,212 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:19:08,796 - WARNING - getUpdates error: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:19:12,322 - INFO - Parser started [IT]. Target: 5 listings
+2026-02-21 23:19:12,323 - INFO - Parsing iphone, page 1
+2026-02-21 23:19:12,324 - INFO - Parsing laptop, page 1
+2026-02-21 23:19:12,324 - INFO - Parsing sneakers, page 1
+2026-02-21 23:19:14,159 - INFO - Loaded 1 sellers from DB
+2026-02-21 23:19:15,695 - INFO - New target seller: anisoarcimpan_0 | https://www.ebay.it/itm/406685201822?hash=item5eb053b59e:g:35EAAeSwc51pdQpo
+2026-02-21 23:19:15,768 - INFO - New target seller: lamahouse | https://www.ebay.it/itm/147075794025?hash=item223e668469:g:wFoAAOSwBENlS3So
+2026-02-21 23:19:15,818 - INFO - New target seller: rosannafals-0 | https://www.ebay.it/itm/198103795190?hash=item2e1fe805f6:g:yykAAeSw0r1pj107
+2026-02-21 23:19:15,968 - INFO - New target seller: paulc-2667 | https://www.ebay.it/itm/127694128028?hash=item1dbb29c39c:g:hKcAAeSw9Q5pjIDe
+2026-02-21 23:19:15,983 - INFO - New target seller: mangi_4963 | https://www.ebay.it/itm/376932607873?hash=item57c2ef2781:g:Z0IAAeSw6Utpg5xg
+2026-02-21 23:19:23,195 - INFO - New target seller: onside_skateshop | https://www.ebay.it/itm/236648191140?hash=item371954d4a4:g:fKIAAeSwH4lpmdFA
+2026-02-21 23:19:23,195 - INFO - Finished in 10.87s, total found: 6
+2026-02-21 23:19:23,370 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260221_231923.txt
+2026-02-21 23:19:29,154 - INFO - Skip Telegram send for empty file: logs/send_logs/emails_valid_IT_20260221_231929.txt
+2026-02-21 23:19:29,376 - INFO - Results txt sent to Telegram: logs/send_logs/emails_invalid_IT_20260221_231929.txt

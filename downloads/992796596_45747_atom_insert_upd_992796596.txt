@@ -1,0 +1,30 @@
+﻿{
+  "0": {
+    "title": "Quadretto con frase",
+    "seller": "Piccolidettagliidn",
+    "adLink": "https://www.etsy.com/de-en/listing/4445835214/quadretto-con-frase",
+    "price": "10.00 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=1202802832&referring_id=4445835214&referring_type=listing&recipient_id=1202802832&from_action=contact-seller",
+    "seller_name": "Sign in with Apple user",
+    "date_pub": "10:32:14 23-01-2026",
+    "city": "-",
+    "country": "Italy",
+    "img_url": "https://i.etsystatic.com/64233820/r/il/142c6d/7680170643/il_340x270.7680170643_11yk.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/Piccolidettagliidn"
+  },
+  "1": {
+    "title": "Customized Couple Photos for Valentine day & Wall Print (Digital Download)",
+    "seller": "CBPress",
+    "adLink": "https://www.etsy.com/de-en/listing/4445830791/customized-couple-photos-for-valentine",
+    "price": "14.26 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=254576939&referring_id=4445830791&referring_type=listing&recipient_id=254576939&from_action=contact-seller",
+    "seller_name": "Sergejs Jodo",
+    "date_pub": "10:36:47 23-01-2026",
+    "city": "-",
+    "country": "Valmiera, Latvia",
+    "img_url": "https://i.etsystatic.com/21609672/r/il/0da564/7670582739/il_340x270.7670582739_3u88.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/CBPress"
+  }
+}

@@ -1,0 +1,44 @@
+﻿{
+  "0": {
+    "title": "Oil Hand Painted Howth Lighthouse with Frame",
+    "seller": "MariasIrishStudio",
+    "adLink": "https://www.etsy.com/listing/4445406219/oil-hand-painted-howth-lighthouse-with",
+    "price": "361.28 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1202431562&referring_id=4445406219&referring_type=listing&recipient_id=1202431562&from_action=contact-seller",
+    "seller_name": "Laura",
+    "date_pub": "16:44:09 22-01-2026",
+    "city": "-",
+    "country": "Ireland",
+    "img_url": "https://i.etsystatic.com/64221214/r/il/527ba1/7629522424/il_340x270.7629522424_3w9u.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/MariasIrishStudio"
+  },
+  "1": {
+    "title": "Beginner Canva CRASH COURSE",
+    "seller": "GagumCo",
+    "adLink": "https://www.etsy.com/listing/4305298625/beginner-canva-crash-course",
+    "price": "1.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1088036743&referring_id=4305298625&referring_type=listing&recipient_id=1088036743&from_action=contact-seller",
+    "seller_name": "Gagum n Co",
+    "date_pub": "16:43:40 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/59623800/r/il/e1087a/6909369245/il_340x270.6909369245_45f8.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/GagumCo"
+  },
+  "2": {
+    "title": "Textured Floral Painting with Sunflower | Hand-Painted 3D Art | Framed Botanical Wall Art",
+    "seller": "Zaratextureart",
+    "adLink": "https://www.etsy.com/listing/4445388268/textured-floral-painting-with-sunflower",
+    "price": "110.87 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=546712409&referring_id=4445388268&referring_type=listing&recipient_id=546712409&from_action=contact-seller",
+    "seller_name": "Zahra",
+    "date_pub": "16:46:28 22-01-2026",
+    "city": "-",
+    "country": "United Kingdom",
+    "img_url": "https://i.etsystatic.com/63116021/r/il/98e5d6/7677325949/il_340x270.7677325949_iyqp.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/Zaratextureart"
+  }
+}

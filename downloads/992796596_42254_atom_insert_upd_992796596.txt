@@ -1,0 +1,58 @@
+﻿{
+  "0": {
+    "title": "Custom Tattoo Drawing",
+    "seller": "Itsmakayler",
+    "adLink": "https://www.etsy.com/listing/1658750967/custom-tattoo-drawing",
+    "price": "100.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=52078989&referring_id=1658750967&referring_type=listing&recipient_id=52078989&from_action=contact-seller",
+    "seller_name": "Makayla LaMarsh",
+    "date_pub": "12:21:14 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/49671878/r/il/85ee70/5677183952/il_340x270.5677183952_6bwk.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/Itsmakayler"
+  },
+  "1": {
+    "title": "Joji Smithereens Unisex Heavy Blend Crewneck Sweatshirt",
+    "seller": "TheUniversalPlugCo",
+    "adLink": "https://www.etsy.com/listing/1392398441/joji-smithereens-unisex-heavy-blend",
+    "price": "56.22 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=743785535&referring_id=1392398441&referring_type=listing&recipient_id=743785535&from_action=contact-seller",
+    "seller_name": "Aditya Divecha",
+    "date_pub": "12:21:15 22-01-2026",
+    "city": "-",
+    "country": "United Kingdom",
+    "img_url": "https://i.etsystatic.com/40341822/r/il/5e003a/4517188712/il_340x270.4517188712_dw6k.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/TheUniversalPlugCo"
+  },
+  "2": {
+    "title": "Ce que je n’ai jamais su dire - Vivre avec l’angoisse",
+    "seller": "YsacreationsDesign",
+    "adLink": "https://www.etsy.com/listing/4445318056/ce-que-je-nai-jamais-su-dire-vivre-avec",
+    "price": "13.43 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1200604834&referring_id=4445318056&referring_type=listing&recipient_id=1200604834&from_action=contact-seller",
+    "seller_name": "Ysatis Manneveau",
+    "date_pub": "12:21:05 22-01-2026",
+    "city": "-",
+    "country": "Savoie, France",
+    "img_url": "https://i.etsystatic.com/64138191/r/il/b4bfdd/7628892762/il_340x270.7628892762_tr32.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/YsacreationsDesign"
+  },
+  "3": {
+    "title": "Standard Mug, 11oz",
+    "seller": "BarbaraArtwieKunst",
+    "adLink": "https://www.etsy.com/listing/4445309303/standard-mug-11oz",
+    "price": "11.31 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=800231683&referring_id=4445309303&referring_type=listing&recipient_id=800231683&from_action=contact-seller",
+    "seller_name": "Barbara",
+    "date_pub": "12:16:00 22-01-2026",
+    "city": "-",
+    "country": "Landshut, Germany",
+    "img_url": "https://i.etsystatic.com/63076270/r/il/d5fe10/7676835229/il_340x270.7676835229_lj00.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/BarbaraArtwieKunst"
+  }
+}

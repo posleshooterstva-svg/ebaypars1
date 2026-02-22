@@ -1,0 +1,25 @@
+{
+  "chat_country": {
+    "6442654705": "WORLD"
+  },
+  "chat_filters": {
+    "7989784778": {
+      "max_views": 5,
+      "max_items_sold": 0,
+      "max_active_listings": -1,
+      "max_feedbacks": 10
+    },
+    "6442654705": {
+      "max_views": 10,
+      "max_items_sold": 5,
+      "max_active_listings": 100,
+      "max_feedbacks": 50
+    }
+  },
+  "last_requests": {
+    "7989784778": {
+      "count": 25,
+      "fresh": true
+    }
+  }
+}

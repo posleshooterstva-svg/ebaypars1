@@ -1,0 +1,5 @@
+2026-02-21 21:50:45,949 - INFO - Parser started [IT]. Target: 200 listings
+2026-02-21 21:50:45,950 - INFO - Parsing iphone, page 1
+2026-02-21 21:50:45,950 - INFO - Parsing laptop, page 1
+2026-02-21 21:50:45,950 - INFO - Parsing sneakers, page 1
+2026-02-21 21:50:48,236 - INFO - Finished in 2.29s, total found: 0

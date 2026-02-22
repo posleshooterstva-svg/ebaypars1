@@ -1,0 +1,58 @@
+﻿{
+  "0": {
+    "title": "Cap and Gill Logo Print Mushroom Print Mycology Funny Mushroom Print",
+    "seller": "CapandGill",
+    "adLink": "https://www.etsy.com/listing/1586797731/cap-and-gill-logo-print-mushroom-print",
+    "price": "4.95 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=844929634&referring_id=1586797731&referring_type=listing&recipient_id=844929634&from_action=contact-seller",
+    "seller_name": "Michelle",
+    "date_pub": "02:21:35 20-02-2026",
+    "city": "-",
+    "country": "Verdi, Nevada",
+    "img_url": "https://i.etsystatic.com/47438293/c/2355/1870/0/1129/il/747e31/5392508928/il_340x270.5392508928_n8ki.jpg",
+    "shop_photo": "https://i.etsystatic.com/47438293/r/isla/a2ff92/66921181/isla_500x500.66921181_bmzswd6x.jpg",
+    "seller_link": "https://www.etsy.com/shop/CapandGill"
+  },
+  "1": {
+    "title": "Custom Name Sign - Whimsical 3D Wall Art - Kids Room, Playroom, Nursery Decor - Retro 3D Wall Art - Hand-painted Layered Sign - Baby Shower",
+    "seller": "NameByName",
+    "adLink": "https://www.etsy.com/listing/4389413861/custom-name-sign-whimsical-3d-wall-art",
+    "price": "69.98 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1128549582&referring_id=4389413861&referring_type=listing&recipient_id=1128549582&from_action=contact-seller",
+    "seller_name": "Claudia",
+    "date_pub": "02:21:32 20-02-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/61787727/r/il/e1f9e7/7348816007/il_340x270.7348816007_j3fv.jpg",
+    "shop_photo": "https://i.etsystatic.com/site-assets/images/avatars/default_shop_icon.png?width=500",
+    "seller_link": "https://www.etsy.com/shop/NameByName"
+  },
+  "2": {
+    "title": "Urban | Soy Candle",
+    "seller": "ShopSincerelySable",
+    "adLink": "https://www.etsy.com/listing/1161142054/urban-soy-candle",
+    "price": "11.46 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=415327127&referring_id=1161142054&referring_type=listing&recipient_id=415327127&from_action=contact-seller",
+    "seller_name": "Sable De Freitas",
+    "date_pub": "02:21:30 20-02-2026",
+    "city": "-",
+    "country": "Brampton, Canada",
+    "img_url": "https://i.etsystatic.com/33645091/r/il/acda59/3701572111/il_340x270.3701572111_amjy.jpg",
+    "shop_photo": "https://i.etsystatic.com/33645091/r/isla/66dec8/52778990/isla_500x500.52778990_9yxyktlr.jpg",
+    "seller_link": "https://www.etsy.com/shop/ShopSincerelySable"
+  },
+  "3": {
+    "title": "Highland Cow Candle",
+    "seller": "PhoebeGlow",
+    "adLink": "https://www.etsy.com/listing/4460192790/highland-cow-candle",
+    "price": "7.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=990544177&referring_id=4460192790&referring_type=listing&recipient_id=990544177&from_action=contact-seller",
+    "seller_name": "Sign in with Apple user",
+    "date_pub": "02:17:46 20-02-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64296714/r/il/72c26e/7774728729/il_340x270.7774728729_a9bk.jpg",
+    "shop_photo": "https://i.etsystatic.com/64296714/r/isla/f78322/83633211/isla_500x500.83633211_1ftaki9w.jpg",
+    "seller_link": "https://www.etsy.com/shop/PhoebeGlow"
+  }
+}

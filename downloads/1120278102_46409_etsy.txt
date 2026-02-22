@@ -1,0 +1,67 @@
+{
+  "1": {
+    "title": "Montessori Busy Board Wooden Toy | Large Sensory Activity Board for Daycare and Kindergarten",
+    "price": "4607.34",
+    "date_publication": "2026-01-23 15:12:06",
+    "seller": "SpaceBusyboard",
+    "ads": 2,
+    "sells": 0,
+    "reviews": 0,
+    "date_registration": "2026-01",
+    "ad_url": "https://www.etsy.com/dk-en/listing/4445895805/montessori-busy-board-wooden-toy-large",
+    "seller_url": "https://www.etsy.com/shop/SpaceBusyboard/",
+    "image_url": "https://www.i.etsystatic.com/64204765/r/il/7bea2a/7632694634/il_fullxfull.7632694634_255y.jpg"
+  },
+  "2": {
+    "title": "Donkey Kong 3D printed tabletop miniature",
+    "price": "73.18",
+    "date_publication": "2026-01-23 15:12:06",
+    "seller": "UltimaPrintworks",
+    "ads": 1,
+    "sells": 0,
+    "reviews": 0,
+    "date_registration": "2026-01",
+    "ad_url": "https://www.etsy.com/dk-en/listing/4445895525/donkey-kong-3d-printed-tabletop",
+    "seller_url": "https://www.etsy.com/shop/UltimaPrintworks/",
+    "image_url": "https://www.i.etsystatic.com/63929797/r/il/542490/7632680802/il_fullxfull.7632680802_f401.jpg"
+  },
+  "3": {
+    "title": "Gojo Satoru & Geto Suguru Plush – Jujutsu Kaisen Anime Stuffed Doll, Cute Soft Plush Toy, Manga Collector Gift",
+    "price": "117.14",
+    "date_publication": "2026-01-23 15:12:06",
+    "seller": "NeketsuplushFR",
+    "ads": 4,
+    "sells": 0,
+    "reviews": 0,
+    "date_registration": "2026-01",
+    "ad_url": "https://www.etsy.com/dk-en/listing/4445905538/gojo-satoru-geto-suguru-plush-jujutsu",
+    "seller_url": "https://www.etsy.com/shop/NeketsuplushFR/",
+    "image_url": "https://www.i.etsystatic.com/44015249/r/il/f72d30/7632743234/il_fullxfull.7632743234_fn7l.jpg"
+  },
+  "4": {
+    "title": "Hand-Painted Gothic TV Head Tote Bag, Surreal Eye Art",
+    "price": "55.21",
+    "date_publication": "2026-01-23 15:07:24",
+    "seller": "pocolokoua",
+    "ads": 6,
+    "sells": 0,
+    "reviews": 0,
+    "date_registration": "2026-01",
+    "ad_url": "https://www.etsy.com/listing/4445894465/hand-painted-gothic-tv-head-tote-bag",
+    "seller_url": "https://www.etsy.com/shop/pocolokoua/",
+    "image_url": "https://www.i.etsystatic.com/42487046/r/il/35eb97/7680641841/il_fullxfull.7680641841_1am6.jpg"
+  },
+  "5": {
+    "title": "Warm Graffiti Mugs Mug | Accent Coffee 11oz & 15oz Ceramic",
+    "price": "16.33",
+    "date_publication": "2026-01-23 15:13:43",
+    "seller": "Mindalorian",
+    "ads": 9,
+    "sells": 0,
+    "reviews": 0,
+    "date_registration": "2026-01",
+    "ad_url": "https://www.etsy.com/uk/listing/4445904890/warm-graffiti-mugs-mug-accent-coffee",
+    "seller_url": "https://www.etsy.com/shop/Mindalorian/",
+    "image_url": "https://www.i.etsystatic.com/64225820/r/il/d3a443/7680702705/il_fullxfull.7680702705_tdoo.jpg"
+  }
+}

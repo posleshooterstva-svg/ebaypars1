@@ -1,0 +1,58 @@
+﻿{
+  "0": {
+    "title": "Template Custom Colors Kids Shirt",
+    "seller": "FeralKidsSociety",
+    "adLink": "https://www.etsy.com/listing/4445549938/template-custom-colors-kids-shirt",
+    "price": "29.98 - 35.98 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=22789570&referring_id=4445549938&referring_type=listing&recipient_id=22789570&from_action=contact-seller",
+    "seller_name": "Feral Kids Society",
+    "date_pub": "21:07:56 22-01-2026",
+    "city": "-",
+    "country": "Florence, Montana",
+    "img_url": "https://i.etsystatic.com/64026319/r/il/719755/7630417852/il_340x270.7630417852_88lm.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/FeralKidsSociety"
+  },
+  "1": {
+    "title": "PCS Life T-shirt | PCS Made Me Do It military moving circle design",
+    "seller": "MilitaryMommaMia",
+    "adLink": "https://www.etsy.com/listing/4445552688/pcs-life-t-shirt-pcs-made-me-do-it",
+    "price": "37.30 - 43.82 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1196270355&referring_id=4445552688&referring_type=listing&recipient_id=1196270355&from_action=contact-seller",
+    "seller_name": "Nichole",
+    "date_pub": "21:12:38 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/63987058/r/il/77cdef/7678382327/il_340x270.7678382327_n62n.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/MilitaryMommaMia"
+  },
+  "2": {
+    "title": "Mickey Mouse Kid&#39;s Birthday Invite",
+    "seller": "gkaurcreations",
+    "adLink": "https://www.etsy.com/listing/4307616683/mickey-mouse-kids-birthday-invite",
+    "price": "3.95 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1089844373&referring_id=4307616683&referring_type=listing&recipient_id=1089844373&from_action=contact-seller",
+    "seller_name": "Gigi",
+    "date_pub": "21:12:36 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/59716876/r/il/ff7f3e/6921181337/il_340x270.6921181337_dkbg.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/gkaurcreations"
+  },
+  "3": {
+    "title": "Vintage Library Lamp for Office, Bankers Desk Lamp with Pull Chain Switch, Glass Shade Desk Lamps, Bronze Base(Matted Orange)",
+    "seller": "AuzziCrafts",
+    "adLink": "https://www.etsy.com/listing/4445536619/vintage-library-lamp-for-office-bankers",
+    "price": "99.40 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1189200699&referring_id=4445536619&referring_type=listing&recipient_id=1189200699&from_action=contact-seller",
+    "seller_name": "Amama",
+    "date_pub": "20:56:05 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64146535/c/1503/1503/243/0/il/417c6a/7678324959/il_340x270.7678324959_na9q.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/AuzziCrafts"
+  }
+}

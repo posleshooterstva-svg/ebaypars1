@@ -1,0 +1,16 @@
+2026-02-22 00:17:02,253 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-22 00:17:25,243 - WARNING - deleteWebhook error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 00:17:25,634 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:17:27,658 - WARNING - getUpdates error: <urlopen error [WinError 10065] Сделана попытка выполнить операцию на сокете для недоступного хоста>
+2026-02-22 00:17:29,690 - WARNING - getUpdates error: <urlopen error [WinError 10065] Сделана попытка выполнить операцию на сокете для недоступного хоста>
+2026-02-22 00:17:37,691 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:17:51,307 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:17:59,325 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:18:07,927 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:18:16,928 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:18:25,457 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:18:33,466 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:18:37,337 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-22 00:18:42,725 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:18:50,420 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:19:22,468 - WARNING - getUpdates error: <urlopen error timed out>

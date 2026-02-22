@@ -1,0 +1,58 @@
+﻿{
+  "0": {
+    "title": "Pom Pom Wreath",
+    "seller": "SunshinegrrlStudio",
+    "adLink": "https://www.etsy.com/listing/1231303277/pom-pom-wreath",
+    "price": "65.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=435336983&referring_id=1231303277&referring_type=listing&recipient_id=435336983&from_action=contact-seller",
+    "seller_name": "Stacy",
+    "date_pub": "20:50:47 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/27354526/r/il/5c3a3b/2937211747/il_340x270.2937211747_q0ce.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/SunshinegrrlStudio"
+  },
+  "1": {
+    "title": "Il Tavolo del Mitografo – Tappetino Desk Mat Grande (90x40 cm) | Edizione &quot;Orizzonte Senza Tempo&quot; | Collezione Architetto Narrativo",
+    "seller": "ArchitettoNarrativo",
+    "adLink": "https://www.etsy.com/listing/4445535767/il-tavolo-del-mitografo-tappetino-desk",
+    "price": "42.09 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=889258527&referring_id=4445535767&referring_type=listing&recipient_id=889258527&from_action=contact-seller",
+    "seller_name": "maurizio savoia",
+    "date_pub": "20:55:34 22-01-2026",
+    "city": "-",
+    "country": "Mantova, Italy",
+    "img_url": "https://i.etsystatic.com/63091223/r/il/4020ea/7678321071/il_340x270.7678321071_bpoj.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/ArchitettoNarrativo"
+  },
+  "2": {
+    "title": "Classic Car Enthusiast T-Shirt",
+    "seller": "RaceSpec",
+    "adLink": "https://www.etsy.com/listing/4445536457/classic-car-enthusiast-t-shirt",
+    "price": "14.00 - 15.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=993504302&referring_id=4445536457&referring_type=listing&recipient_id=993504302&from_action=contact-seller",
+    "seller_name": "pf9accn4vp8u7b2d",
+    "date_pub": "21:00:07 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/63148634/r/il/fa08f4/7678325383/il_340x270.7678325383_cd7s.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/RaceSpec"
+  },
+  "3": {
+    "title": "Fast fogey flagship",
+    "seller": "FastFogey",
+    "adLink": "https://www.etsy.com/listing/4445514103/fast-fogey-flagship",
+    "price": "37.50 - 49.50 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1201136416&referring_id=4445514103&referring_type=listing&recipient_id=1201136416&from_action=contact-seller",
+    "seller_name": "David Larson",
+    "date_pub": "20:54:22 22-01-2026",
+    "city": "-",
+    "country": "Chattanooga, Tennessee",
+    "img_url": "https://i.etsystatic.com/64172074/r/il/91d8a1/7630226858/il_340x270.7630226858_feuc.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/FastFogey"
+  }
+}

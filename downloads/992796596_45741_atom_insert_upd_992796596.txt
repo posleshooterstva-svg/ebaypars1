@@ -1,0 +1,44 @@
+﻿{
+  "0": {
+    "title": "flowers picture art nature hills",
+    "seller": "DZABECZEK",
+    "adLink": "https://www.etsy.com/de-en/listing/1304170063/flowers-picture-art-nature-hills",
+    "price": "2.86 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=685742771&referring_id=1304170063&referring_type=listing&recipient_id=685742771&from_action=contact-seller",
+    "seller_name": "Jozef Szabowski",
+    "date_pub": "10:30:22 23-01-2026",
+    "city": "-",
+    "country": "Blairgowrie, United Kingdom",
+    "img_url": "https://i.etsystatic.com/37584876/r/il/66aa04/4206319947/il_340x270.4206319947_e5e1.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/DZABECZEK"
+  },
+  "1": {
+    "title": "BMW 1 Series F70 M Sport Tri Coloured Stripes Gloss Grille Inserts UK SELLER",
+    "seller": "AddMods",
+    "adLink": "https://www.etsy.com/de-en/listing/4445832666/bmw-1-series-f70-m-sport-tri-coloured",
+    "price": "52.91 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=1118539463&referring_id=4445832666&referring_type=listing&recipient_id=1118539463&from_action=contact-seller",
+    "seller_name": "AddMods",
+    "date_pub": "10:26:53 23-01-2026",
+    "city": "-",
+    "country": "Sheffield, United Kingdom",
+    "img_url": "https://i.etsystatic.com/61731049/r/il/cab9d5/7680153577/il_340x270.7680153577_evg5.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/AddMods"
+  },
+  "2": {
+    "title": "Collection ||Crazy parrots|| earrings hippie style retro glow UV light wood handpainted unique technic one copy neon shine",
+    "seller": "OnlyFreakyOnes",
+    "adLink": "https://www.etsy.com/de-en/listing/1788064439/collection-crazy-parrots-earrings-hippie",
+    "price": "101.01 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=972562733&referring_id=1788064439&referring_type=listing&recipient_id=972562733&from_action=contact-seller",
+    "seller_name": "Only Freaky Ones",
+    "date_pub": "10:30:01 23-01-2026",
+    "city": "-",
+    "country": "Warsaw, Poland",
+    "img_url": "https://i.etsystatic.com/54515319/c/1011/1011/0/895/il/a116ef/6332934837/il_340x270.6332934837_4xgx.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/OnlyFreakyOnes"
+  }
+}

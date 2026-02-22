@@ -1,0 +1,44 @@
+﻿{
+  "0": {
+    "title": "DekoHaus birthday gift Christmas gift homemade at home",
+    "seller": "SternenglanzDesigns",
+    "adLink": "https://www.etsy.com/de-en/listing/1797008481/dekohaus-birthday-gift-christmas-gift",
+    "price": "9.99 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=516081260&referring_id=1797008481&referring_type=listing&recipient_id=516081260&from_action=contact-seller",
+    "seller_name": "Christina Höfner",
+    "date_pub": "09:49:55 23-01-2026",
+    "city": "-",
+    "country": "Germany",
+    "img_url": "https://i.etsystatic.com/54762189/r/il/54bde4/6339229351/il_340x270.6339229351_8u62.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/SternenglanzDesigns"
+  },
+  "1": {
+    "title": "Pelleteuse Majorette",
+    "seller": "GalerieCarligraf",
+    "adLink": "https://www.etsy.com/de-en/listing/4445829116/pelleteuse-majorette",
+    "price": "30.00 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=266110406&referring_id=4445829116&referring_type=listing&recipient_id=266110406&from_action=contact-seller",
+    "seller_name": "Edouard",
+    "date_pub": "10:01:57 23-01-2026",
+    "city": "-",
+    "country": "Brussels Capital, Belgium",
+    "img_url": "https://i.etsystatic.com/37519450/r/il/eb87f2/7680122647/il_340x270.7680122647_p6zz.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/GalerieCarligraf"
+  },
+  "2": {
+    "title": "Personalized Travel Jewelry Organizer | Custom Initial Jewelry Box | Necklace & Earring Case | Gift for Her | Holiday Gift",
+    "seller": "ApperleyLane",
+    "adLink": "https://www.etsy.com/de-en/listing/4445820733/personalized-travel-jewelry-organizer",
+    "price": "5.72 - 25.72 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=890048010&referring_id=4445820733&referring_type=listing&recipient_id=890048010&from_action=contact-seller",
+    "seller_name": "Sean Thompson",
+    "date_pub": "10:01:15 23-01-2026",
+    "city": "-",
+    "country": "United Kingdom",
+    "img_url": "https://i.etsystatic.com/64217219/r/il/a777f2/7680112367/il_340x270.7680112367_gv9m.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/ApperleyLane"
+  }
+}

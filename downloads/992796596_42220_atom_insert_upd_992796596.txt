@@ -1,0 +1,30 @@
+﻿{
+  "0": {
+    "title": "Coquette Mood Ribbon Stickers Pack | 50+ Hand-drawn Digital Goods",
+    "seller": "mminEdit",
+    "adLink": "https://www.etsy.com/listing/4445164714/coquette-mood-ribbon-stickers-pack-50",
+    "price": "4.50 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1093215774&referring_id=4445164714&referring_type=listing&recipient_id=1093215774&from_action=contact-seller",
+    "seller_name": "민갱",
+    "date_pub": "12:06:12 22-01-2026",
+    "city": "-",
+    "country": "South Korea",
+    "img_url": "https://i.etsystatic.com/59899908/r/il/35a187/7676244925/il_340x270.7676244925_pist.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/mminEdit"
+  },
+  "1": {
+    "title": "NY Circle Logo Toddler Tee | New York College Emblem",
+    "seller": "VarsityKid",
+    "adLink": "https://www.etsy.com/listing/4445315528/ny-circle-logo-toddler-tee-new-york",
+    "price": "21.07 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=579009798&referring_id=4445315528&referring_type=listing&recipient_id=579009798&from_action=contact-seller",
+    "seller_name": "Perry",
+    "date_pub": "12:11:34 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64205070/r/il/cd9d39/7676823479/il_340x270.7676823479_3oex.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/VarsityKid"
+  }
+}

@@ -1,0 +1,24 @@
+2026-02-22 01:12:20,049 - INFO - Режим команд включен. Команды: /parser, /fresh, /stop, /start
+2026-02-22 01:12:30,995 - WARNING - deleteWebhook error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 01:16:24,334 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-22 01:17:21,718 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:17:44,794 - WARNING - getUpdates error: <urlopen error [WinError 10060] Попытка установить соединение была безуспешной, т.к. от другого компьютера за требуемое время не получен нужный отклик, или было разорвано уже установленное соединение из-за неверного отклика уже подключенного компьютера>
+2026-02-22 01:18:16,829 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:18:48,878 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:19:20,931 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:19:52,978 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:20:25,018 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:20:48,052 - WARNING - getUpdates error: <urlopen error [WinError 10060] Попытка установить соединение была безуспешной, т.к. от другого компьютера за требуемое время не получен нужный отклик, или было разорвано уже установленное соединение из-за неверного отклика уже подключенного компьютера>
+2026-02-22 01:21:20,089 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:21:52,121 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:22:24,166 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:22:56,209 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:23:28,248 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:24:00,301 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:24:19,058 - WARNING - getUpdates error: <urlopen error [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение>
+2026-02-22 01:25:16,500 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:25:48,539 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:26:20,564 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:26:52,620 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:27:24,663 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:27:56,706 - WARNING - getUpdates error: <urlopen error timed out>

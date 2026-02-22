@@ -1,0 +1,7 @@
+2026-02-21 23:55:44,178 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-21 23:55:47,539 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-21 23:55:56,045 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-21 23:55:58,529 - INFO - Count input received from chat -5206057105: '▶️ Начать парсинг' -> None
+2026-02-21 23:56:01,629 - INFO - Count input received from chat -5206057105: '▶️ Начать парсинг' -> None
+2026-02-21 23:56:18,528 - INFO - Count input received from chat -5206057105: '/start' -> None
+2026-02-21 23:56:36,613 - WARNING - getUpdates error: Remote end closed connection without response

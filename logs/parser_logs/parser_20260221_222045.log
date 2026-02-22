@@ -1,0 +1,140 @@
+2026-02-21 22:20:45,968 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-21 22:20:46,354 - INFO - Parser started [IT]. Target: 20 listings
+2026-02-21 22:20:46,355 - INFO - Parsing iphone, page 1
+2026-02-21 22:20:46,355 - INFO - Parsing laptop, page 1
+2026-02-21 22:20:46,356 - INFO - Parsing sneakers, page 1
+2026-02-21 22:21:16,363 - ERROR - Parse error for iphone page 1: Failed to perform, curl: (28) Connection timed out after 30006 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (28) Connection timed out after 30006 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 370, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.Timeout: Failed to perform, curl: (28) Connection timed out after 30006 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 22:21:16,366 - ERROR - Parse error for laptop page 1: Failed to perform, curl: (28) Connection timed out after 30006 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (28) Connection timed out after 30006 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 370, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.Timeout: Failed to perform, curl: (28) Connection timed out after 30006 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 22:21:16,367 - ERROR - Parse error for sneakers page 1: Failed to perform, curl: (28) Connection timed out after 30006 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (28) Connection timed out after 30006 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 370, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.Timeout: Failed to perform, curl: (28) Connection timed out after 30006 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 22:21:16,367 - INFO - Finished in 30.01s, total found: 0
+2026-02-21 22:21:28,026 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 22:21:28,034 - WARNING - Telegram txt send error (attempt 1/3): Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 22:21:30,585 - WARNING - Telegram txt send failed (attempt 2/3): {"ok":false,"error_code":400,"description":"Bad Request: file must be non-empty"}
+2026-02-21 22:21:34,594 - WARNING - Telegram txt send error (attempt 3/3): Failed to perform, curl: (55) Send failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 22:21:36,234 - WARNING - Telegram command reply error: Failed to perform, curl: (55) Send failure: Connection was aborted. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 22:21:39,625 - INFO - Parser started [IT]. Target: 20 listings
+2026-02-21 22:21:39,626 - INFO - Parsing iphone, page 1
+2026-02-21 22:21:39,627 - INFO - Parsing laptop, page 1
+2026-02-21 22:21:39,627 - INFO - Parsing sneakers, page 1
+2026-02-21 22:21:41,414 - INFO - Loaded 218 sellers from DB
+2026-02-21 22:21:41,652 - INFO - Parsing laptop, page 2
+2026-02-21 22:21:42,852 - INFO - New target seller: robfiorel0 | https://www.ebay.it/itm/157615793325?hash=item24b2a224ad:g:j-UAAeSwsBZpaRGn
+2026-02-21 22:21:43,053 - INFO - Parsing iphone, page 2
+2026-02-21 22:21:43,417 - INFO - New target seller: asd4320 | https://www.ebay.it/itm/397635240498?hash=item5c94e84232:g:~doAAeSwK8Bpk28X
+2026-02-21 22:21:43,623 - INFO - Parsing sneakers, page 2
+2026-02-21 22:21:44,193 - INFO - Parsing laptop, page 3
+2026-02-21 22:21:44,505 - INFO - Parsing iphone, page 3
+2026-02-21 22:21:46,687 - INFO - Parsing laptop, page 4
+2026-02-21 22:21:46,712 - INFO - Parsing sneakers, page 3
+2026-02-21 22:21:46,896 - INFO - Parsing iphone, page 4
+2026-02-21 22:21:48,515 - INFO - Parsing iphone, page 5
+2026-02-21 22:21:49,348 - INFO - Parsing sneakers, page 4
+2026-02-21 22:21:49,626 - INFO - Parsing laptop, page 5
+2026-02-21 22:21:50,773 - INFO - Parsing iphone, page 6
+2026-02-21 22:21:52,248 - INFO - New target seller: eleo._17 | https://www.ebay.it/itm/376979003240?hash=item57c5b31768:g:udsAAeSwPwFpkx7Z
+2026-02-21 22:21:52,249 - INFO - Parsing sneakers, page 5
+2026-02-21 22:21:52,295 - INFO - New target seller: cand-2819 | https://www.ebay.it/itm/397538671890?hash=item5c8f26bd12:g:aCsAAeSwEp1pdM7v
+2026-02-21 22:21:52,516 - INFO - New target seller: mauriziodalla_barba | https://www.ebay.it/itm/406712674455?hash=item5eb1f6e897:g:IigAAeSwx-1pma~r
+2026-02-21 22:21:52,732 - INFO - New target seller: samma-8881 | https://www.ebay.it/itm/287082119698?hash=item42d76d8212:g:vvYAAOSwYvhlg9NZ
+2026-02-21 22:21:52,931 - INFO - Parsing laptop, page 6
+2026-02-21 22:21:53,121 - INFO - New target seller: diltel_64 | https://www.ebay.it/itm/357620418723?hash=item5343d688a3:g:LKUAAeSw6Jpox8tL
+2026-02-21 22:21:56,113 - INFO - Parsing laptop, page 7
+2026-02-21 22:21:58,340 - INFO - Parsing laptop, page 8
+2026-02-21 22:22:00,287 - INFO - New target seller: franapo10 | https://www.ebay.it/itm/317631889552?hash=item49f4560090:g:AOwAAeSwYFlpMCBd
+2026-02-21 22:22:00,320 - INFO - New target seller: pasqgra8714 | https://www.ebay.it/itm/406713067315?hash=item5eb1fce733:g:Y1UAAeSwQDVpmf9L
+2026-02-21 22:22:00,332 - INFO - New target seller: s69kx_93 | https://www.ebay.it/itm/406428164732?hash=item5ea101a27c:g:joMAAeSwQ5FovUKa
+2026-02-21 22:22:00,349 - INFO - New target seller: diegolazone46 | https://www.ebay.it/itm/389651066918?hash=item5ab9037026:g:m-QAAeSwl~ZpmYFl
+2026-02-21 22:22:00,370 - INFO - New target seller: florroman-68 | https://www.ebay.it/itm/366096893849?hash=item553d134799:g:F7sAAeSwO3NpV6eQ
+2026-02-21 22:22:00,476 - INFO - Parsing iphone, page 7
+2026-02-21 22:22:00,580 - INFO - Parsing sneakers, page 6
+2026-02-21 22:22:03,708 - INFO - Parsing sneakers, page 7
+2026-02-21 22:22:06,014 - INFO - New target seller: ar0255 | https://www.ebay.it/itm/397615318606?hash=item5c93b8464e:g:VMoAAeSwrr1pkm0s
+2026-02-21 22:22:06,038 - INFO - New target seller: martinadec6 | https://www.ebay.it/itm/336428904309?hash=item4e54b9af75:g:mW8AAeSwHyppiuOk
+2026-02-21 22:22:06,213 - INFO - Parsing laptop, page 9
+2026-02-21 22:22:06,213 - INFO - Parsing iphone, page 8
+2026-02-21 22:22:06,874 - INFO - Parsing sneakers, page 8
+2026-02-21 22:22:08,656 - INFO - Parsing laptop, page 10
+2026-02-21 22:22:09,438 - INFO - Parsing iphone, page 9
+2026-02-21 22:22:09,532 - INFO - New target seller: bert-7856 | https://www.ebay.it/itm/376277786764?hash=item579be7608c:g:QC4AAeSweAtoMtpm
+2026-02-21 22:22:09,763 - INFO - New target seller: riccper_15 | https://www.ebay.it/itm/287155556350?hash=item42dbce0ffe:g:CiIAAeSwY75pmYdS
+2026-02-21 22:22:09,970 - INFO - Parsing sneakers, page 9
+2026-02-21 22:22:10,995 - INFO - Parsing laptop, page 11
+2026-02-21 22:22:12,292 - INFO - Parsing iphone, page 10
+2026-02-21 22:22:13,212 - INFO - Parsing sneakers, page 10
+2026-02-21 22:22:13,582 - INFO - Parsing laptop, page 12
+2026-02-21 22:22:14,955 - INFO - Parsing iphone, page 11
+2026-02-21 22:22:15,823 - INFO - New target seller: tonez_79 | https://www.ebay.it/itm/355619733289?hash=item52cc967f29:g:p7gAAOSwmb1mETrM
+2026-02-21 22:22:15,853 - INFO - New target seller: paky268 | https://www.ebay.it/itm/177870871376?hash=item2969ee1b50:g:T70AAeSwtElpeLT8
+2026-02-21 22:22:16,043 - INFO - Parsing sneakers, page 11
+2026-02-21 22:22:16,220 - INFO - New target seller: mary9_20 | https://www.ebay.it/itm/147100907991?hash=item223fe5b9d7:g:t1UAAeSwi3ZpbRQV
+2026-02-21 22:22:16,327 - INFO - New target seller: gnanas-89 | https://www.ebay.it/itm/376978805088?hash=item57c5b01160:g:LcEAAeSwr35pmJaT
+2026-02-21 22:22:17,389 - INFO - Finished in 37.76s, total found: 20
+2026-02-21 22:22:17,600 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260221_222217.txt
+2026-02-21 22:24:31,256 - INFO - Parser started [IT]. Target: 20 listings
+2026-02-21 22:24:31,256 - INFO - Parsing iphone, page 1
+2026-02-21 22:24:31,256 - INFO - Parsing laptop, page 1
+2026-02-21 22:24:31,257 - INFO - Parsing sneakers, page 1
+2026-02-21 22:24:33,020 - INFO - Loaded 238 sellers from DB
+2026-02-21 22:24:33,215 - INFO - Parsing iphone, page 2
+2026-02-21 22:24:33,216 - INFO - Parsing laptop, page 2
+2026-02-21 22:24:34,591 - INFO - Parsing iphone, page 3
+2026-02-21 22:24:35,545 - INFO - Parsing laptop, page 3
+2026-02-21 22:24:37,456 - INFO - New target seller: marco5856 | https://www.ebay.it/itm/188019210418?hash=item2bc6d178b2:g:en4AAeSwjrhpgOTR
+2026-02-21 22:24:37,662 - INFO - Parsing iphone, page 4
+2026-02-21 22:24:38,124 - INFO - Parsing laptop, page 4
+2026-02-21 22:24:40,707 - INFO - Finished in 9.45s, total found: 1
+2026-02-21 22:24:41,017 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260221_222440.txt
+2026-02-21 22:26:47,736 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 22:27:15,183 - WARNING - getUpdates error: Failed to perform, curl: (55) Send failure: Connection was aborted. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 22:38:43,306 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.

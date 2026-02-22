@@ -1,0 +1,44 @@
+﻿{
+  "0": {
+    "title": "Custom Design Name Tag Logo Yeti Stanley Tumbler Drinkware Digital Download",
+    "seller": "tiredNtested",
+    "adLink": "https://www.etsy.com/listing/4445408015/custom-design-name-tag-logo-yeti-stanley",
+    "price": "5.66 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=89707840&referring_id=4445408015&referring_type=listing&recipient_id=89707840&from_action=contact-seller",
+    "seller_name": "Kirsty Pendlington",
+    "date_pub": "16:36:32 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/25219111/r/il/2ca0d3/7677462077/il_340x270.7677462077_7zxt.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/tiredNtested"
+  },
+  "1": {
+    "title": "Trippy Wall Art - Blackhole With Paraglidning Man, Black and White Poster",
+    "seller": "ArtsyAuraNO",
+    "adLink": "https://www.etsy.com/listing/4373475657/trippy-wall-art-blackhole-with",
+    "price": "7.42 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=717805137&referring_id=4373475657&referring_type=listing&recipient_id=717805137&from_action=contact-seller",
+    "seller_name": "Emilie",
+    "date_pub": "16:30:42 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/62108520/r/il/62f99f/7217930924/il_340x270.7217930924_3u7b.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/ArtsyAuraNO"
+  },
+  "2": {
+    "title": "Annotated Books| Personalised Books| Gifts For Book Lovers| Annotations| Annotating| Bookish Gift",
+    "seller": "ozzyshelfco",
+    "adLink": "https://www.etsy.com/listing/4445414064/annotated-books-personalised-books-gifts",
+    "price": "43.98 - 184.32 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1043731413&referring_id=4445414064&referring_type=listing&recipient_id=1043731413&from_action=contact-seller",
+    "seller_name": "Caitlan",
+    "date_pub": "16:34:04 22-01-2026",
+    "city": "-",
+    "country": "South Africa",
+    "img_url": "https://i.etsystatic.com/57412342/r/il/39435f/7677389307/il_340x270.7677389307_8a00.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/ozzyshelfco"
+  }
+}

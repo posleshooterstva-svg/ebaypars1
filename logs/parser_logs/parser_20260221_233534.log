@@ -1,0 +1,39 @@
+2026-02-21 23:35:34,760 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-21 23:35:37,380 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:35:39,931 - WARNING - getUpdates error: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:35:55,619 - INFO - Parser started [IT]. Target: 10 listings
+2026-02-21 23:35:55,620 - INFO - Parsing iphone, page 1
+2026-02-21 23:35:55,620 - INFO - Parsing laptop, page 1
+2026-02-21 23:35:55,621 - INFO - Parsing sneakers, page 1
+2026-02-21 23:35:57,133 - INFO - Loaded 63 sellers from DB
+2026-02-21 23:35:57,310 - INFO - Parsing laptop, page 2
+2026-02-21 23:35:58,379 - INFO - Parsing iphone, page 2
+2026-02-21 23:35:59,066 - INFO - Parsing sneakers, page 2
+2026-02-21 23:35:59,652 - INFO - Parsing iphone, page 3
+2026-02-21 23:35:59,759 - INFO - Parsing laptop, page 3
+2026-02-21 23:36:01,625 - INFO - Parsing sneakers, page 3
+2026-02-21 23:36:01,830 - INFO - Parsing iphone, page 4
+2026-02-21 23:36:01,940 - INFO - Parsing laptop, page 4
+2026-02-21 23:36:04,007 - INFO - Parsing iphone, page 5
+2026-02-21 23:36:04,075 - INFO - Parsing sneakers, page 4
+2026-02-21 23:36:04,558 - INFO - Parsing laptop, page 5
+2026-02-21 23:36:06,124 - INFO - New target seller: fmcassic_84 | https://www.ebay.it/itm/358077876458?hash=item535f1ac8ea:g:enkAAeSwEZJpWFKC
+2026-02-21 23:36:06,124 - INFO - New target seller: matmaz_4171 | https://www.ebay.it/itm/389651894791?hash=item5ab9101207:g:HPwAAeSw7thpmcMk
+2026-02-21 23:36:06,183 - INFO - New target seller: micdav_713477 | https://www.ebay.it/itm/376171126692?hash=item57958bdfa4:g:Xn0AAeSwIFtn~q3F
+2026-02-21 23:36:06,387 - INFO - Parsing iphone, page 6
+2026-02-21 23:36:06,510 - INFO - Parsing sneakers, page 5
+2026-02-21 23:36:06,940 - INFO - New target seller: mauriziodalla_barba | https://www.ebay.it/itm/406712674455?hash=item5eb1f6e897:g:IigAAeSwx-1pma~r
+2026-02-21 23:36:07,246 - INFO - Parsing laptop, page 6
+2026-02-21 23:36:08,208 - INFO - New target seller: diltel_64 | https://www.ebay.it/itm/357620418723?hash=item5343d688a3:g:LKUAAeSw6Jpox8tL
+2026-02-21 23:36:08,342 - INFO - New target seller: dr779_4 | https://www.ebay.it/itm/177785657379?hash=item2964d9d823:g:190AAeSwa3Vpa5eJ
+2026-02-21 23:36:08,708 - INFO - New target seller: gaperch0 | https://www.ebay.it/itm/177881268692?hash=item296a8cc1d4:g:ChoAAeSwv7VpmevE
+2026-02-21 23:36:08,910 - INFO - Parsing iphone, page 7
+2026-02-21 23:36:09,037 - INFO - New target seller: asd4320 | https://www.ebay.it/itm/397635240498?hash=item5c94e84232:g:~doAAeSwK8Bpk28X
+2026-02-21 23:36:09,198 - INFO - New target seller: florroman-68 | https://www.ebay.it/itm/366096893849?hash=item553d134799:g:F7sAAeSwO3NpV6eQ
+2026-02-21 23:36:09,671 - INFO - New target seller: 425yp_5 | https://www.ebay.it/itm/236612024145?hash=item37172cf751:g:TDAAAeSwyX9pf1A3
+2026-02-21 23:36:10,827 - INFO - Finished in 15.21s, total found: 10
+2026-02-21 23:36:11,345 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260221_233610.txt
+2026-02-21 23:36:33,389 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_only_IT_20260221_233633.txt
+2026-02-21 23:36:33,571 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_with_links_IT_20260221_233633.txt
+2026-02-21 23:36:33,801 - INFO - Results txt sent to Telegram: logs/send_logs/emails_invalid_IT_20260221_233633.txt
+2026-02-21 23:38:30,844 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.

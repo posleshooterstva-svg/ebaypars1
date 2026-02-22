@@ -1,0 +1,5 @@
+2026-02-22 00:02:42,046 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-22 00:02:43,453 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-22 00:02:45,945 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-22 00:02:47,975 - WARNING - getUpdates error: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-22 00:03:09,673 - WARNING - getUpdates error: Remote end closed connection without response

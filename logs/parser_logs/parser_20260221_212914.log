@@ -1,0 +1,9 @@
+2026-02-21 21:29:14,118 - INFO - Parser started [IT]. Target: 1 listings
+2026-02-21 21:29:14,119 - INFO - Parsing iphone, page 1
+2026-02-21 21:29:14,121 - INFO - Parsing laptop, page 1
+2026-02-21 21:29:14,121 - INFO - Parsing sneakers, page 1
+2026-02-21 21:29:14,681 - WARNING - Search parse error for laptop page 1: 401
+2026-02-21 21:29:14,851 - WARNING - Search parse error for sneakers page 1: 401
+2026-02-21 21:29:14,978 - WARNING - Search parse error for iphone page 1: 401
+2026-02-21 21:29:14,978 - INFO - Iteration 1 done, found 0/1
+2026-02-21 21:29:16,009 - INFO - Finished in 1.89s, total found: 0

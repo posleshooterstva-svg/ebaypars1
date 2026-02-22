@@ -1,0 +1,19 @@
+2026-02-21 21:37:35,290 - INFO - Parser started [IT]. Target: 20 listings
+2026-02-21 21:37:35,290 - INFO - Parsing iphone, page 1
+2026-02-21 21:37:35,292 - INFO - Parsing laptop, page 1
+2026-02-21 21:37:35,293 - INFO - Parsing sneakers, page 1
+2026-02-21 21:37:38,445 - INFO - Loaded 130 sellers from DB
+2026-02-21 21:37:38,650 - INFO - Parsing iphone, page 2
+2026-02-21 21:37:39,873 - INFO - Parsing laptop, page 2
+2026-02-21 21:37:42,442 - INFO - New target seller: misterpi_phonehub | https://www.ebay.it/itm/406354785702?hash=item5e9ca1f5a6:g:MaYAAeSwWlVpC-Bu
+2026-02-21 21:37:43,127 - INFO - New target seller: manuesartor0 | https://www.ebay.it/itm/406712257708?hash=item5eb1f08cac:g:~0MAAeSwJnZpmZTX
+2026-02-21 21:37:43,128 - INFO - New target seller: lostintime_78 | https://www.ebay.it/itm/287103563361?hash=item42d8b4b661:g:ip8AAeSwwt5o7lJS
+2026-02-21 21:37:43,556 - INFO - New target seller: sc-agency | https://www.ebay.it/itm/188062483761?hash=item2bc965c531:g:TZMAAeSwat9pkjb2
+2026-02-21 21:37:43,556 - INFO - New target seller: hitman*47 | https://www.ebay.it/itm/227159977181?hash=item34e3ca2cdd:g:XykAAeSwRpBpWoqD
+2026-02-21 21:37:54,563 - INFO - Parsing sneakers, page 2
+2026-02-21 21:37:57,514 - INFO - New target seller: valbenshop | https://www.ebay.it/itm/358087263661?hash=item535faa05ad:g:R~QAAeSwqGRpXEG7
+2026-02-21 21:37:57,847 - INFO - New target seller: christian997191 | https://www.ebay.it/itm/127697198639?hash=item1dbb589e2f:g:~-MAAeSwzMJpmba3
+2026-02-21 21:37:57,896 - INFO - New target seller: leavydev | https://www.ebay.it/itm/317907894357?hash=item4a04c98055:g:i5oAAeSw8s5pmdcF
+2026-02-21 21:37:58,099 - INFO - Iteration 1 done, found 8/20
+2026-02-21 21:38:02,802 - INFO - Telegram batch sent: 8 listings
+2026-02-21 21:38:02,802 - INFO - Finished in 27.51s, total found: 8

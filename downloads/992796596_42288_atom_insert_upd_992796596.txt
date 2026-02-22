@@ -1,0 +1,30 @@
+﻿{
+  "0": {
+    "title": "Buchstaben schreiben lernen A–Z | Druckschrift Arbeitsblätter | ABC üben Grundschule | Printable PDF",
+    "seller": "KIToolStudio",
+    "adLink": "https://www.etsy.com/listing/4445322042/buchstaben-schreiben-lernen-az-o",
+    "price": "7.32 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=641897761&referring_id=4445322042&referring_type=listing&recipient_id=641897761&from_action=contact-seller",
+    "seller_name": "Marjan",
+    "date_pub": "12:29:32 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64180782/c/1206/2108/0/0/il/0a0aa4/7676846283/il_340x270.7676846283_b26x.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/KIToolStudio"
+  },
+  "1": {
+    "title": "Beige & Ivory Tribal Geometric Hand Knotted Wool Rug | Neutral Southwestern Border | Custom Area Rug",
+    "seller": "oushakrugstudios",
+    "adLink": "https://www.etsy.com/listing/4445319866/beige-ivory-tribal-geometric-hand",
+    "price": "119.14 - 2256.79 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1194303795&referring_id=4445319866&referring_type=listing&recipient_id=1194303795&from_action=contact-seller",
+    "seller_name": "Samar",
+    "date_pub": "12:23:21 22-01-2026",
+    "city": "-",
+    "country": "India",
+    "img_url": "https://i.etsystatic.com/63905324/r/il/c055cb/7676843259/il_340x270.7676843259_7gv5.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/oushakrugstudios"
+  }
+}

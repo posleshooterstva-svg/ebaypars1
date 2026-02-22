@@ -1,0 +1,37 @@
+2026-02-21 22:59:50,348 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-21 22:59:59,696 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:00:11,178 - INFO - Parser started [IT]. Target: 5 listings
+2026-02-21 23:00:11,179 - INFO - Parsing iphone, page 1
+2026-02-21 23:00:11,179 - INFO - Parsing laptop, page 1
+2026-02-21 23:00:11,180 - INFO - Parsing sneakers, page 1
+2026-02-21 23:00:11,180 - WARNING - Telegram command reply error: Failed to perform, curl: (55) Send failure: Connection was aborted. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:00:12,857 - INFO - Loaded 262 sellers from DB
+2026-02-21 23:00:13,049 - INFO - Parsing iphone, page 2
+2026-02-21 23:00:13,454 - INFO - Parsing sneakers, page 2
+2026-02-21 23:00:14,502 - INFO - Parsing iphone, page 3
+2026-02-21 23:00:16,044 - INFO - Parsing sneakers, page 3
+2026-02-21 23:00:16,970 - INFO - Parsing iphone, page 4
+2026-02-21 23:00:18,049 - INFO - Parsing laptop, page 2
+2026-02-21 23:00:19,126 - INFO - Parsing iphone, page 5
+2026-02-21 23:00:19,423 - INFO - Parsing sneakers, page 4
+2026-02-21 23:00:20,319 - INFO - Parsing laptop, page 3
+2026-02-21 23:00:21,624 - INFO - Parsing iphone, page 6
+2026-02-21 23:00:21,853 - INFO - Parsing sneakers, page 5
+2026-02-21 23:00:22,731 - INFO - Parsing laptop, page 4
+2026-02-21 23:00:24,277 - INFO - Parsing iphone, page 7
+2026-02-21 23:00:24,678 - INFO - Parsing sneakers, page 6
+2026-02-21 23:00:25,284 - INFO - Parsing laptop, page 5
+2026-02-21 23:00:26,659 - INFO - Parsing iphone, page 8
+2026-02-21 23:00:27,551 - INFO - Parsing laptop, page 6
+2026-02-21 23:00:27,742 - INFO - New target seller: aro778 | https://www.ebay.it/itm/317860343629?hash=item4a01f3ef4d:g:aQEAAeSwdwxpihWY
+2026-02-21 23:00:27,935 - INFO - Parsing sneakers, page 7
+2026-02-21 23:00:28,852 - INFO - New target seller: matta6566 | https://www.ebay.it/itm/297890521558?hash=item455ba8a1d6:g:6I0AAeSwlNNpU7hC
+2026-02-21 23:00:28,891 - INFO - New target seller: franpis604 | https://www.ebay.it/itm/177758970803?hash=item296342a3b3:g:ZW0AAeSw5XRpYLd4
+2026-02-21 23:00:28,910 - INFO - New target seller: albertovisentin | https://www.ebay.it/itm/168169879049?hash=item2727b4b609:g:10gAAeSwJPdplle5
+2026-02-21 23:00:28,936 - INFO - New target seller: benfbi_0 | https://www.ebay.it/itm/206020105992?hash=item2ff7c15708:g:NgcAAeSwaZFpc61d
+2026-02-21 23:00:29,009 - INFO - New target seller: stefseme_69 | https://www.ebay.it/itm/406651132566?hash=item5eae4bda96:g:r8QAAeSwmgFpe9SS
+2026-02-21 23:00:30,203 - INFO - Finished in 19.02s, total found: 6
+2026-02-21 23:00:36,555 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260221_230030.txt
+2026-02-21 23:01:13,012 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:02:10,658 - WARNING - Telegram txt send error (attempt 1/3): Failed to perform, curl: (28) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:02:42,677 - WARNING - Telegram txt send error (attempt 2/3): Failed to perform, curl: (28) Connection timed out after 30005 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.

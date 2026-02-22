@@ -1,0 +1,44 @@
+2026-02-21 21:30:37,081 - INFO - Parser started [IT]. Target: 1 listings
+2026-02-21 21:30:37,081 - INFO - Parsing iphone, page 1
+2026-02-21 21:30:37,084 - INFO - Parsing laptop, page 1
+2026-02-21 21:30:37,084 - INFO - Parsing sneakers, page 1
+2026-02-21 21:30:38,137 - INFO - Loaded 58 sellers from DB
+2026-02-21 21:30:38,877 - INFO - New target seller: rusthands | https://www.ebay.it/itm/277743893962?hash=item40aad37dca:g:L9AAAeSwEYJpmZPf
+2026-02-21 21:30:38,891 - INFO - New target seller: tarkus66 | https://www.ebay.it/itm/117027051933?hash=item1b3f5b199d:g:RdAAAeSwcGNpfirk
+2026-02-21 21:30:38,903 - INFO - New target seller: techvision360 | https://www.ebay.it/itm/406404499113?hash=item5e9f9886a9:g:jXkAAeSwVuBpHxl4
+2026-02-21 21:30:38,903 - INFO - New target seller: lapace_new | https://www.ebay.it/itm/317898206918?hash=item4a0435aec6:g:L1sAAeSwA89pY2SJ
+2026-02-21 21:30:39,048 - INFO - New target seller: historicalpassions | https://www.ebay.it/itm/236642926367?hash=item3719047f1f:g:dQ8AAeSwZJxplfca
+2026-02-21 21:30:39,057 - INFO - New target seller: vibes_retro | https://www.ebay.it/itm/358224725887?hash=item5367db877f:g:v5kAAeSwNFxpOckj
+2026-02-21 21:30:39,153 - INFO - New target seller: giovanni_81 | https://www.ebay.it/itm/257364691912?hash=item3bec218bc8:g:RBIAAeSwOxtpaJma
+2026-02-21 21:30:39,153 - INFO - New target seller: 8milestore | https://www.ebay.it/itm/294854947316?hash=item44a6b971f4:g:~JUAAOSwq5ZiMF9A
+2026-02-21 21:30:39,469 - INFO - New target seller: gggricca | https://www.ebay.it/itm/188078258368?hash=item2bca5678c0:g:EBMAAeSwyiJpjzv~
+2026-02-21 21:30:39,523 - INFO - New target seller: dougue27_7 | https://www.ebay.it/itm/366216899262?hash=item55443a6abe:g:dMkAAeSwjFppkjyT
+2026-02-21 21:30:39,623 - INFO - New target seller: domeniccamer-0 | https://www.ebay.it/itm/177851324846?hash=item2968c3d9ae:g:GSEAAeSwK~NpizyU
+2026-02-21 21:30:39,716 - INFO - New target seller: jonass91 | https://www.ebay.it/itm/157679741145?hash=item24b671e8d9:g:xFIAAeSwozNpbVKY
+2026-02-21 21:30:39,730 - INFO - New target seller: andcriso-0 | https://www.ebay.it/itm/389615902561?hash=item5ab6eadf61:g:3nEAAeSwoSBpjutz
+2026-02-21 21:30:39,746 - INFO - New target seller: calipso22 | https://www.ebay.it/itm/156849554159?hash=item2484f642ef:g:DwcAAOSwzhFoFQZi
+2026-02-21 21:30:39,948 - INFO - New target seller: elitebuystore | https://www.ebay.it/itm/358154224340?hash=item5363a7c2d4:g:C4YAAeSwLwhpdmXJ
+2026-02-21 21:30:39,950 - INFO - New target seller: abfashion78 | https://www.ebay.it/itm/396608027371?hash=item5c57ae3aeb:g:mnMAAOSwVQdoJF8n
+2026-02-21 21:30:40,045 - INFO - New target seller: sha_archive | https://www.ebay.it/itm/317902867656?hash=item4a047cccc8:g:tVcAAeSwxGNpmEot
+2026-02-21 21:30:40,060 - INFO - New target seller: mondo-scarpe | https://www.ebay.it/itm/277224642327?hash=item408be05717:g:b5gAAeSwTFVpItjp
+2026-02-21 21:30:40,161 - INFO - New target seller: lamahouse | https://www.ebay.it/itm/147075794025?hash=item223e668469:g:wFoAAOSwBENlS3So
+2026-02-21 21:30:40,321 - INFO - New target seller: multishoponline | https://www.ebay.it/itm/317876179874?hash=item4a02e593a2:g:EkoAAeSwi5dpjz7d
+2026-02-21 21:30:40,399 - INFO - New target seller: alex.effe | https://www.ebay.it/itm/326474093679?hash=item4c035f546f:g:CTQAAeSwrW1pBHB7
+2026-02-21 21:30:40,436 - INFO - New target seller: lzr-topbrands | https://www.ebay.it/itm/177847359523?hash=item2968875823:g:U5EAAeSwtuBpiR3q
+2026-02-21 21:30:40,436 - INFO - New target seller: marketxz | https://www.ebay.it/itm/406699373201?hash=item5eb12bf291:g:PNAAAeSwZbFpagbY
+2026-02-21 21:30:40,521 - INFO - New target seller: renewstock | https://www.ebay.it/itm/137057535917?hash=item1fe94407ad:g:J~4AAeSwIWNpmZTN
+2026-02-21 21:30:40,640 - INFO - New target seller: venturelliuomo-spilamberto | https://www.ebay.it/itm/116220373273?hash=item1b0f462919:g:va0AAOSwvqVmbuSV
+2026-02-21 21:30:40,738 - INFO - New target seller: giovalli99 | https://www.ebay.it/itm/168171073540?hash=item2727c6f004:g:hIQAAeSwdpxplxya
+2026-02-21 21:30:40,738 - INFO - New target seller: relifeelectronics | https://www.ebay.it/itm/306754235088?hash=item476bfa2ad0:g:tQYAAeSw0UpphgSt
+2026-02-21 21:30:40,764 - INFO - New target seller: tirannotech | https://www.ebay.it/itm/136950855499?hash=item1fe2e8374b:g:KfsAAeSwknRpaLvc
+2026-02-21 21:30:40,868 - INFO - New target seller: supercomputer | https://www.ebay.it/itm/236607740520?hash=item3716eb9a68:g:RRIAAeSwlwhpa9xG
+2026-02-21 21:30:41,117 - INFO - New target seller: arcade-rigenera | https://www.ebay.it/itm/188045165401?hash=item2bc85d8359:g:XV4AAeSwaaVplC1L
+2026-02-21 21:30:41,228 - INFO - New target seller: rea-shop | https://www.ebay.it/itm/389540753939?hash=item5ab2703213:g:5TgAAeSwmhlpd0Cp
+2026-02-21 21:30:41,304 - INFO - New target seller: fabrizio.1994 | https://www.ebay.it/itm/168167086821?hash=item27278a1ae5:g:H~wAAeSwMdJplLg8
+2026-02-21 21:30:41,340 - INFO - New target seller: digitalhouse* | https://www.ebay.it/itm/358205586207?hash=item5366b77b1f:g:fI0AAeSwl8VpivoQ
+2026-02-21 21:30:41,409 - INFO - New target seller: babba-shop | https://www.ebay.it/itm/406662406750?hash=item5eaef7e25e:g:uoIAAeSwjuFpgOuX
+2026-02-21 21:30:41,417 - INFO - New target seller: mccarcomp_72 | https://www.ebay.it/itm/157670969634?hash=item24b5ec1122:g:CW8AAeSwj9dpigIF
+2026-02-21 21:30:41,428 - INFO - New target seller: ghenexshop | https://www.ebay.it/itm/327012334883?hash=item4c23743d23:g:0NkAAeSwoS1pCPME
+2026-02-21 21:30:41,658 - INFO - New target seller: idacomputers | https://www.ebay.it/itm/358180962945?hash=item53653fc281:g:qyEAAOSwAaVoTouf
+2026-02-21 21:30:42,027 - INFO - New target seller: cianfrusaglieshop | https://www.ebay.it/itm/187638845313?hash=item2bb0258f81:g:8tUAAeSw8vVo6L1-
+2026-02-21 21:30:42,027 - INFO - Finished in 4.95s, total found: 38

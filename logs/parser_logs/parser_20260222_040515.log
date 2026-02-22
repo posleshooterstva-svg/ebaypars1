@@ -1,0 +1,7 @@
+2026-02-22 04:05:15,352 - INFO - Режим команд включен. Команды: /parser, /fresh, /stop, /start
+2026-02-22 04:05:15,354 - INFO - Активация по ключу включена. Файл ключей: db/access_keys.txt
+2026-02-22 04:05:45,390 - WARNING - deleteWebhook error: <urlopen error timed out>
+2026-02-22 04:06:15,407 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 04:06:47,450 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 04:07:19,501 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 04:07:51,527 - WARNING - getUpdates error: <urlopen error timed out>

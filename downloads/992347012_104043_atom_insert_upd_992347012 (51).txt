@@ -1,0 +1,72 @@
+﻿{
+  "0": {
+    "title": "Unique handbag",
+    "seller": "MaveryJewelry",
+    "adLink": "https://www.etsy.com/de-en/listing/1860632778/unique-handbag",
+    "price": "79.00 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=1050146723&referring_id=57730368&referring_type=shop&recipient_id=1050146723",
+    "seller_name": "Veronika Hradiska",
+    "date_pub": "16:12:48 18-02-2026",
+    "city": "-",
+    "country": "Slovakia",
+    "img_url": "https://i.etsystatic.com/57730368/c/1442/1442/456/769/il/bd3d17/6695055863/il_340x270.6695055863_c46m.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/MaveryJewelry"
+  },
+  "1": {
+    "title": "Amethyst Flower Earrings – Sterling Silver Natural Stone Jewelry for Women",
+    "seller": "BUGRAOZCAN",
+    "adLink": "https://www.etsy.com/de-en/listing/4321305687/amethyst-flower-earrings-sterling-silver",
+    "price": "46.65 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=1093825859&referring_id=59909581&referring_type=shop&recipient_id=1093825859",
+    "seller_name": "BUGRA",
+    "date_pub": "16:11:50 18-02-2026",
+    "city": "-",
+    "country": "Türkiye",
+    "img_url": "https://i.etsystatic.com/59909581/r/il/17871a/6992306247/il_340x270.6992306247_f7ww.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/BUGRAOZCAN"
+  },
+  "2": {
+    "title": "Solid Brass Picture Wall Lighting, Art Deco Gallery Sconce, Antique Brass Art Lighting, Handmade Luxury Wall Lamp, Hallway Accent Sconce",
+    "seller": "HandmadeLamshades",
+    "adLink": "https://www.etsy.com/de-en/listing/4459429880/solid-brass-picture-wall-lighting-art",
+    "price": "207.80 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=1147333330&referring_id=62599641&referring_type=shop&recipient_id=1147333330",
+    "seller_name": "HandmadeLampshades",
+    "date_pub": "16:08:30 18-02-2026",
+    "city": "-",
+    "country": "Türkiye",
+    "img_url": "https://i.etsystatic.com/62599641/r/il/ce8e8f/7769468641/il_340x270.7769468641_8zp8.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/HandmadeLamshades"
+  },
+  "3": {
+    "title": "woman and crane",
+    "seller": "tofgaillshop",
+    "adLink": "https://www.etsy.com/de-en/listing/1809658851/woman-and-crane",
+    "price": "35.00 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=845463288&referring_id=55352720&referring_type=shop&recipient_id=845463288",
+    "seller_name": "Christophe",
+    "date_pub": "16:11:22 18-02-2026",
+    "city": "-",
+    "country": "France",
+    "img_url": "https://i.etsystatic.com/55352720/r/il/279dd6/6347801760/il_340x270.6347801760_7xbl.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/tofgaillshop"
+  },
+  "4": {
+    "title": "Mentally Ill Totally Chill raccoon trio T-shirt | funny mental health graphic tee",
+    "seller": "SmartStoreTurkiye",
+    "adLink": "https://www.etsy.com/de-en/listing/4459429094/mentally-ill-totally-chill-raccoon-trio",
+    "price": "25.25 EUR",
+    "chat_url": "https://www.etsy.com/de-en/messages/new?with_id=1203016713&referring_id=64224905&referring_type=shop&recipient_id=1203016713",
+    "seller_name": "Yahya çelik",
+    "date_pub": "16:06:52 18-02-2026",
+    "city": "-",
+    "country": "Türkiye",
+    "img_url": "https://i.etsystatic.com/64224905/r/il/1d7d4b/7721619546/il_340x270.7721619546_7ibr.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/SmartStoreTurkiye"
+  }
+}

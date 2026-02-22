@@ -1,0 +1,44 @@
+﻿{
+  "0": {
+    "title": "Pantaloncino",
+    "brand": "OVS Kids",
+    "adLink": "https://www.vinted.it/items/8193303873",
+    "price": "1.0 EUR",
+    "chat_url": "https://vinted..it/inbox/want_it?receiver_id=252733795&item_id=8193303873",
+    "seller": "vendocoseconenuove",
+    "date_pub": "01:49:32 17-02-2026",
+    "city": "-",
+    "country": "Italia",
+    "img_url": "https://images1.vinted.net/t/05_01f60_eBYxu7A89tpgoYnRBzHm2sa5/f800/1771285766.jpeg?s=6b17019e0be81f2f18b17f6b4ea7c2a8ca71dac7",
+    "shop_photo": "-",
+    "seller_link": "https://www.vinted.it/member/252733795-vendocoseconenuove/"
+  },
+  "1": {
+    "title": "Giaccone da donna Museum Frida 3.0 con cappuccio. Taglia 44",
+    "brand": "Museum",
+    "adLink": "https://www.vinted.it/items/8193304019",
+    "price": "50.0 EUR",
+    "chat_url": "https://vinted..it/inbox/want_it?receiver_id=3132378204&item_id=8193304019",
+    "seller": "piramide80",
+    "date_pub": "01:49:41 17-02-2026",
+    "city": "Taranto",
+    "country": "Italia",
+    "img_url": "https://images1.vinted.net/t/01_01d37_fErD8Z15kJSqNNCQ996uukrq/f800/1771285774.jpeg?s=f8de3aa8b4b1825118749955862738efe87d81c5",
+    "shop_photo": "-",
+    "seller_link": "https://www.vinted.it/member/3132378204-piramide80/"
+  },
+  "2": {
+    "title": "Gloss Dior",
+    "brand": "Dior",
+    "adLink": "https://www.vinted.it/items/8193303837",
+    "price": "25.0 EUR",
+    "chat_url": "https://vinted..it/inbox/want_it?receiver_id=55626935&item_id=8193303837",
+    "seller": "asiasmecca",
+    "date_pub": "01:49:30 17-02-2026",
+    "city": "-",
+    "country": "Italia",
+    "img_url": "https://images1.vinted.net/t/01_01977_sfJ25a43xnGGgNozdtUakB55/f800/1771285765.jpeg?s=d761af83d1f99a03960d2fb8ede05ba41bdfcdd9",
+    "shop_photo": "-",
+    "seller_link": "https://www.vinted.it/member/55626935-asiasmecca/"
+  }
+}

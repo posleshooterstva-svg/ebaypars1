@@ -1,0 +1,16 @@
+﻿{
+  "0": {
+    "title": "High-Waisted Knitted Wool Blend Skirt: Korean Pleated Umbrella Style",
+    "seller": "AureClothing",
+    "adLink": "https://www.etsy.com/listing/4445412169/high-waisted-knitted-wool-blend-skirt",
+    "price": "175.41 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1166658293&referring_id=4445412169&referring_type=listing&recipient_id=1166658293&from_action=contact-seller",
+    "seller_name": "Aure Clothing",
+    "date_pub": "16:52:35 22-01-2026",
+    "city": "-",
+    "country": "United Kingdom",
+    "img_url": "https://i.etsystatic.com/63270192/r/il/c128d8/7629562634/il_340x270.7629562634_3mj9.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/AureClothing"
+  }
+}

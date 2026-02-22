@@ -1,0 +1,58 @@
+﻿{
+  "0": {
+    "title": "Lowkirkentologiclowstatothenticlaura Typography Tee",
+    "seller": "STLBrendonStore",
+    "adLink": "https://www.etsy.com/listing/4445589380/lowkirkentologiclowstatothenticlaura",
+    "price": "24.99 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1202567334&referring_id=4445589380&referring_type=listing&recipient_id=1202567334&from_action=contact-seller",
+    "seller_name": "Brendon",
+    "date_pub": "22:20:24 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64212069/r/il/974bd9/7630660376/il_340x270.7630660376_1or8.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/STLBrendonStore"
+  },
+  "1": {
+    "title": "Sophie Creates pink square graphic T-Shirt | custom name art",
+    "seller": "SophieTreatsStudio",
+    "adLink": "https://www.etsy.com/listing/4445581821/sophie-creates-pink-square-graphic-t",
+    "price": "18.19 - 31.93 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=836567858&referring_id=4445581821&referring_type=listing&recipient_id=836567858&from_action=contact-seller",
+    "seller_name": "Sophie Whyte",
+    "date_pub": "22:20:23 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/63234971/r/il/466c77/7630660352/il_340x270.7630660352_lqci.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/SophieTreatsStudio"
+  },
+  "2": {
+    "title": "Elegant Navy Floral Wedding Invitation",
+    "seller": "LittlePaperInviteCo",
+    "adLink": "https://www.etsy.com/listing/4445593024/elegant-navy-floral-wedding-invitation",
+    "price": "5.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=344405377&referring_id=4445593024&referring_type=listing&recipient_id=344405377&from_action=contact-seller",
+    "seller_name": "Kirstin Wehmiller",
+    "date_pub": "22:27:21 22-01-2026",
+    "city": "-",
+    "country": "Indiana, United States",
+    "img_url": "https://i.etsystatic.com/64153409/r/il/3bc4c4/7630534054/il_340x270.7630534054_l90d.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/LittlePaperInviteCo"
+  },
+  "3": {
+    "title": "Frog on Scooter Illustration T-shirt | Scooter Riding Frog Graphic Tee",
+    "seller": "CrazyMadShirtWorld",
+    "adLink": "https://www.etsy.com/listing/4445589456/frog-on-scooter-illustration-t-shirt",
+    "price": "23.49 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1077826160&referring_id=4445589456&referring_type=listing&recipient_id=1077826160&from_action=contact-seller",
+    "seller_name": "KAREEM NABIL SHEHATA",
+    "date_pub": "22:20:33 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64225864/r/il/1bbb52/7678610407/il_340x270.7678610407_p18p.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/CrazyMadShirtWorld"
+  }
+}

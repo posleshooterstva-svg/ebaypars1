@@ -1,0 +1,44 @@
+﻿{
+  "0": {
+    "title": "10-Page Editable Canva Menu Template | Printable Restaurant & Café Menu Design with Food Allergens | DIY Digital Instant Download",
+    "seller": "SunSeaStudioShop",
+    "adLink": "https://www.etsy.com/listing/4373470718/10-page-editable-canva-menu-template-o",
+    "price": "11.02 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=142894907&referring_id=4373470718&referring_type=listing&recipient_id=142894907&from_action=contact-seller",
+    "seller_name": "Marina",
+    "date_pub": "16:50:49 22-01-2026",
+    "city": "-",
+    "country": "Greece",
+    "img_url": "https://i.etsystatic.com/62192050/r/il/596f0f/7217915378/il_340x270.7217915378_68sb.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/SunSeaStudioShop"
+  },
+  "1": {
+    "title": "Cozy Fluffy Knit Cardigan Sweater-Soft Fuzzy Button Up Jumper-Fluffy Knit Cardigan",
+    "seller": "PUANTATELIER",
+    "adLink": "https://www.etsy.com/listing/4373470190/cozy-fluffy-knit-cardigan-sweater-soft",
+    "price": "157.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1135829826&referring_id=4373470190&referring_type=listing&recipient_id=1135829826&from_action=contact-seller",
+    "seller_name": "EMIR SAIT YILDIRIM",
+    "date_pub": "16:50:37 22-01-2026",
+    "city": "-",
+    "country": "Gaziantep, Türkiye",
+    "img_url": "https://i.etsystatic.com/62147510/r/il/cdad43/7265898173/il_340x270.7265898173_nlsx.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/PUANTATELIER"
+  },
+  "2": {
+    "title": "Guardian of the Dawn — Eurasian Eagle-Owl Art Print A2",
+    "seller": "studioFUWARI",
+    "adLink": "https://www.etsy.com/listing/4445403562/guardian-of-the-dawn-eurasian-eagle-owl",
+    "price": "12.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1191314474&referring_id=4445403562&referring_type=listing&recipient_id=1191314474&from_action=contact-seller",
+    "seller_name": "Riel Ciel",
+    "date_pub": "16:40:46 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/63789408/r/il/554450/7629315962/il_340x270.7629315962_kk6w.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/studioFUWARI"
+  }
+}

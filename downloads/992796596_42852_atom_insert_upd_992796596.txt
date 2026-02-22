@@ -1,0 +1,30 @@
+﻿{
+  "0": {
+    "title": "Personalised mugs",
+    "seller": "YoungandHandcrafted",
+    "adLink": "https://www.etsy.com/listing/4445384609/personalised-mugs",
+    "price": "16.84 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=445239317&referring_id=4445384609&referring_type=listing&recipient_id=445239317&from_action=contact-seller",
+    "seller_name": "Claire Taylor",
+    "date_pub": "15:44:16 22-01-2026",
+    "city": "-",
+    "country": "United Kingdom",
+    "img_url": "https://i.etsystatic.com/64220522/r/il/eda672/7629371312/il_340x270.7629371312_rccx.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/YoungandHandcrafted"
+  },
+  "1": {
+    "title": "AI Cost & ROI Control Bundle – Tool Costs, Subscriptions, APIs and Profitability (5 Excel Tools)",
+    "seller": "RefDataStore",
+    "adLink": "https://www.etsy.com/listing/4445385801/ai-cost-roi-control-bundle-tool-costs",
+    "price": "33.04 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1202478395&referring_id=4445385801&referring_type=listing&recipient_id=1202478395&from_action=contact-seller",
+    "seller_name": "Dávid Hornok",
+    "date_pub": "15:47:10 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64204713/r/il/a33fc0/7629385774/il_340x270.7629385774_6p45.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/RefDataStore"
+  }
+}

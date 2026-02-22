@@ -1,0 +1,58 @@
+﻿{
+  "0": {
+    "title": "Ikea Ergonomic  chair, Bomstad black. Free seat cushion and lumbar pillow.",
+    "brand": "-",
+    "adLink": "https://www.carousell.sg/p/ikea-ergonomic-chair,-bomstad-black-free-seat-cushion-and-lumbar-pillow--1408216534",
+    "price": "S$60 ",
+    "chat_url": "https://www.carousell.sg/u/tanjanet8/",
+    "seller": "tanjanet8",
+    "date_pub": "18:53:31 07-12-2025",
+    "city": "Singapore",
+    "country": "Singapore",
+    "img_url": "https://media.karousell.com/media/photos/products/2025/12/6/matchspel_gaming_chair_bomstad_1765015943_e2376d7f_progressive_thumbnail.jpg",
+    "shop_photo": "https://media.karousell.com/media/photos/profiles/2024/03/19/tanjanet8_1710823958_eba394f3.jpg",
+    "seller_link": "https://www.carousell.sg/u/tanjanet8/"
+  },
+  "1": {
+    "title": "Philips Smart TV 55inch",
+    "brand": "-",
+    "adLink": "https://www.carousell.sg/p/philips-smart-tv-55inch-1408339876",
+    "price": "S$75 ",
+    "chat_url": "https://www.carousell.sg/u/bkb16/",
+    "seller": "bkb16",
+    "date_pub": "18:42:26 07-12-2025",
+    "city": "Singapore",
+    "country": "Singapore",
+    "img_url": "https://media.karousell.com/media/photos/products/2025/12/7/philips_smart_tv_55inch_1765083133_7e1f7d55_progressive_thumbnail.jpg",
+    "shop_photo": "https://media.karousell.com/media/photos/profiles/2017/08/13/bino_kurien_1502600885.jpg",
+    "seller_link": "https://www.carousell.sg/u/bkb16/"
+  },
+  "2": {
+    "title": "Adjustable Height Laptop Table - White Frame",
+    "brand": "-",
+    "adLink": "https://www.carousell.sg/p/adjustable-height-laptop-table--white-frame-1407395388",
+    "price": "S$250 ",
+    "chat_url": "https://www.carousell.sg/u/djintheeast/",
+    "seller": "djintheeast",
+    "date_pub": "18:47:30 07-12-2025",
+    "city": "Singapore",
+    "country": "Singapore",
+    "img_url": "https://media.karousell.com/media/photos/products/2025/12/2/adjustable_height_laptop_table_1764642648_93cdd312_progressive_thumbnail.jpg",
+    "shop_photo": "https://media.karousell.com/media/photos/profiles/default.png",
+    "seller_link": "https://www.carousell.sg/u/djintheeast/"
+  },
+  "3": {
+    "title": "Marble Flooring - Elegant and Durable",
+    "brand": "-",
+    "adLink": "https://www.carousell.sg/p/marble-flooring--elegant-and-durable-1408478625",
+    "price": "S$30 ",
+    "chat_url": "https://www.carousell.sg/u/silentfish-abed/",
+    "seller": "silentfish-abed",
+    "date_pub": "18:49:38 07-12-2025",
+    "city": "Singapore",
+    "country": "Singapore",
+    "img_url": "https://media.karousell.com/media/photos/products/2025/12/7/marble_flooring__elegant_and_d_1765126177_0f3ff805_progressive_thumbnail.jpg",
+    "shop_photo": "https://media.karousell.com/media/photos/profiles/default.png",
+    "seller_link": "https://www.carousell.sg/u/silentfish-abed/"
+  }
+}

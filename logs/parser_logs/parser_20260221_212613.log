@@ -1,0 +1,118 @@
+2026-02-21 21:26:13,504 - INFO - Parser started [DE]. Target: 1 listings
+2026-02-21 21:26:13,505 - INFO - Parsing iphone, page 1
+2026-02-21 21:26:13,507 - INFO - Parsing laptop, page 1
+2026-02-21 21:26:13,507 - INFO - Parsing sneakers, page 1
+2026-02-21 21:26:13,509 - ERROR - Parse error for iphone page 1: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sopoc\OneDrive\Рабочий стол\etsy_parser\EbayParser.py", line 324, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ProxyError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 21:26:13,511 - ERROR - Parse error for laptop page 1: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sopoc\OneDrive\Рабочий стол\etsy_parser\EbayParser.py", line 324, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ProxyError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 21:26:13,513 - ERROR - Parse error for sneakers page 1: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sopoc\OneDrive\Рабочий стол\etsy_parser\EbayParser.py", line 324, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ProxyError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 21:26:13,515 - INFO - Iteration 1 done, found 0/1
+2026-02-21 21:26:14,538 - INFO - Parsing iphone, page 1
+2026-02-21 21:26:14,539 - INFO - Parsing laptop, page 1
+2026-02-21 21:26:14,539 - INFO - Parsing sneakers, page 1
+2026-02-21 21:26:14,540 - ERROR - Parse error for iphone page 1: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sopoc\OneDrive\Рабочий стол\etsy_parser\EbayParser.py", line 324, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ProxyError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 21:26:14,540 - ERROR - Parse error for laptop page 1: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sopoc\OneDrive\Рабочий стол\etsy_parser\EbayParser.py", line 324, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ProxyError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 21:26:14,541 - ERROR - Parse error for sneakers page 1: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sopoc\OneDrive\Рабочий стол\etsy_parser\EbayParser.py", line 324, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ProxyError: Failed to perform, curl: (5) Unsupported proxy syntax in 'https://login:password@ip:port': Port number was not a decimal number between 0 and 65535. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 21:26:14,542 - INFO - Iteration 2 done, found 0/1
+2026-02-21 21:26:15,555 - INFO - Finished in 2.05s, total found: 0

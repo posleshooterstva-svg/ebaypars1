@@ -1,0 +1,30 @@
+﻿{
+  "0": {
+    "title": "Cozy Best Friends Notes",
+    "seller": "EverydayGentle",
+    "adLink": "https://www.etsy.com/listing/4445560598/cozy-best-friends-notes",
+    "price": "5.50 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=198667939&referring_id=4445560598&referring_type=listing&recipient_id=198667939&from_action=contact-seller",
+    "seller_name": "Brisa Sosa",
+    "date_pub": "21:25:56 22-01-2026",
+    "city": "-",
+    "country": "Wilkes-Barre, Pennsylvania",
+    "img_url": "https://i.etsystatic.com/49160857/r/il/3599aa/7630408504/il_340x270.7630408504_oqqb.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/EverydayGentle"
+  },
+  "1": {
+    "title": "Sunlit Table Lamp, Modern Bedside Light with Soft Warm Glow",
+    "seller": "NotYourRegularLamp",
+    "adLink": "https://www.etsy.com/listing/4445524501/sunlit-table-lamp-modern-bedside-light",
+    "price": "48.75 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=469759028&referring_id=4445524501&referring_type=listing&recipient_id=469759028&from_action=contact-seller",
+    "seller_name": "D G",
+    "date_pub": "21:20:55 22-01-2026",
+    "city": "-",
+    "country": "New York, United States",
+    "img_url": "https://i.etsystatic.com/61570086/r/il/9bce62/7678407311/il_340x270.7678407311_rd6u.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/NotYourRegularLamp"
+  }
+}

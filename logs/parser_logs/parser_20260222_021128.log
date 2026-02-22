@@ -1,0 +1,19 @@
+2026-02-22 02:11:28,698 - INFO - Режим команд включен. Команды: /parser, /fresh, /stop, /start
+2026-02-22 02:11:28,698 - INFO - Активация по ключу включена. Файл ключей: db/access_keys.txt
+2026-02-22 02:11:30,468 - WARNING - deleteWebhook error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 02:11:32,848 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:11:34,885 - WARNING - getUpdates error: <urlopen error [WinError 10065] Сделана попытка выполнить операцию на сокете для недоступного хоста>
+2026-02-22 02:11:41,319 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:11:48,355 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:11:54,768 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:06,660 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:12,598 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:21,424 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:27,187 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:35,002 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:40,767 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:48,471 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:54,199 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:13:26,251 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 02:13:58,291 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 02:14:30,327 - WARNING - getUpdates error: <urlopen error timed out>

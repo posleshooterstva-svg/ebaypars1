@@ -1,0 +1,16 @@
+﻿{
+  "0": {
+    "title": "Vaso cinese",
+    "brand": "IKEA",
+    "adLink": "https://www.vinted.it/items/8193286036",
+    "price": "31.0 EUR",
+    "chat_url": "https://vinted..it/inbox/want_it?receiver_id=3136861264&item_id=8193286036",
+    "seller": "sofiabellini2006",
+    "date_pub": "01:52:11 17-02-2026",
+    "city": "-",
+    "country": "Italia",
+    "img_url": "https://images1.vinted.net/t/03_004b3_tTVSdR6gug1Kt6YjLk3QABzZ/f800/1771284995.jpeg?s=f20917eb7c30c81378d14559d40463d75a4fb92e",
+    "shop_photo": "-",
+    "seller_link": "https://www.vinted.it/member/3136861264-sofiabellini2006/"
+  }
+}

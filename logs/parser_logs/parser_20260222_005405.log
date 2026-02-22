@@ -1,0 +1,118 @@
+2026-02-22 00:54:05,552 - INFO - Режим команд включен. Команды: /parser, /fresh, /stop, /start
+2026-02-22 00:54:07,762 - WARNING - deleteWebhook error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 00:54:25,301 - INFO - Получен ввод количества из чата 7989784778: '2' -> 2
+2026-02-22 00:54:25,340 - INFO - Старт парсера [IT]. Цель: 2 объявлений
+2026-02-22 00:54:25,344 - INFO - Парсинг категории 'iphone', страница 1
+2026-02-22 00:54:25,361 - INFO - Парсинг категории 'samsung galaxy', страница 1
+2026-02-22 00:54:25,361 - INFO - Парсинг категории 'xiaomi', страница 1
+2026-02-22 00:54:25,362 - INFO - Парсинг категории 'smartphone', страница 1
+2026-02-22 00:54:25,362 - INFO - Парсинг категории 'macbook', страница 1
+2026-02-22 00:54:25,362 - INFO - Парсинг категории 'laptop', страница 1
+2026-02-22 00:54:25,363 - INFO - Парсинг категории 'gaming laptop', страница 1
+2026-02-22 00:54:25,363 - INFO - Парсинг категории 'tablet', страница 1
+2026-02-22 00:54:25,364 - INFO - Парсинг категории 'ipad', страница 1
+2026-02-22 00:54:25,364 - INFO - Парсинг категории 'smartwatch', страница 1
+2026-02-22 00:54:25,364 - INFO - Парсинг категории 'airpods', страница 1
+2026-02-22 00:54:25,365 - INFO - Парсинг категории 'headphones', страница 1
+2026-02-22 00:54:25,365 - INFO - Парсинг категории 'camera', страница 1
+2026-02-22 00:54:25,365 - INFO - Парсинг категории 'gopro', страница 1
+2026-02-22 00:54:25,366 - INFO - Парсинг категории 'drone', страница 1
+2026-02-22 00:54:25,366 - INFO - Парсинг категории 'playstation 5', страница 1
+2026-02-22 00:54:25,366 - INFO - Парсинг категории 'xbox series', страница 1
+2026-02-22 00:54:25,366 - INFO - Парсинг категории 'nintendo switch', страница 1
+2026-02-22 00:54:25,366 - INFO - Парсинг категории 'video game', страница 1
+2026-02-22 00:54:25,366 - INFO - Парсинг категории 'monitor', страница 1
+2026-02-22 00:54:25,366 - INFO - Парсинг категории 'gpu', страница 1
+2026-02-22 00:54:25,366 - INFO - Парсинг категории 'rtx', страница 1
+2026-02-22 00:54:25,367 - INFO - Парсинг категории 'cpu', страница 1
+2026-02-22 00:54:25,367 - INFO - Парсинг категории 'motherboard', страница 1
+2026-02-22 00:54:25,367 - INFO - Парсинг категории 'ram ddr4', страница 1
+2026-02-22 00:54:25,367 - INFO - Парсинг категории 'ssd', страница 1
+2026-02-22 00:54:25,367 - INFO - Парсинг категории 'hard drive', страница 1
+2026-02-22 00:54:25,367 - INFO - Парсинг категории 'keyboard', страница 1
+2026-02-22 00:54:25,367 - INFO - Парсинг категории 'mouse', страница 1
+2026-02-22 00:54:25,367 - INFO - Парсинг категории 'router', страница 1
+2026-02-22 00:54:25,368 - INFO - Парсинг категории 'lego', страница 1
+2026-02-22 00:54:25,368 - INFO - Парсинг категории 'collectible', страница 1
+2026-02-22 00:54:25,368 - INFO - Парсинг категории 'vintage watch', страница 1
+2026-02-22 00:54:25,368 - INFO - Парсинг категории 'watch', страница 1
+2026-02-22 00:54:25,368 - INFO - Парсинг категории 'sneakers', страница 1
+2026-02-22 00:54:25,368 - INFO - Парсинг категории 'nike', страница 1
+2026-02-22 00:54:25,368 - INFO - Парсинг категории 'adidas', страница 1
+2026-02-22 00:54:25,368 - INFO - Парсинг категории 'jacket', страница 1
+2026-02-22 00:54:25,368 - INFO - Парсинг категории 'bag', страница 1
+2026-02-22 00:54:25,369 - INFO - Парсинг категории 'perfume', страница 1
+2026-02-22 00:54:25,369 - INFO - Парсинг категории 'makeup', страница 1
+2026-02-22 00:54:25,369 - INFO - Парсинг категории 'car parts', страница 1
+2026-02-22 00:54:25,369 - INFO - Парсинг категории 'motorcycle parts', страница 1
+2026-02-22 00:54:25,369 - INFO - Парсинг категории 'bicycle', страница 1
+2026-02-22 00:54:25,369 - INFO - Парсинг категории 'tool set', страница 1
+2026-02-22 00:54:25,369 - INFO - Парсинг категории 'coffee machine', страница 1
+2026-02-22 00:54:25,369 - INFO - Парсинг категории 'vacuum cleaner', страница 1
+2026-02-22 00:54:25,369 - INFO - Парсинг категории 'home decor', страница 1
+2026-02-22 00:54:25,370 - INFO - Парсинг категории 'furniture', страница 1
+2026-02-22 00:54:25,372 - INFO - Парсинг категории 'baby stroller', страница 1
+2026-02-22 00:54:25,372 - INFO - Парсинг категории 'pet supplies', страница 1
+2026-02-22 00:54:26,759 - INFO - Loaded 55 sellers from DB
+2026-02-22 00:54:27,526 - INFO - Парсинг категории 'laptop', страница 2
+2026-02-22 00:54:28,528 - INFO - Парсинг категории 'camera', страница 2
+2026-02-22 00:54:29,691 - INFO - Парсинг категории 'keyboard', страница 2
+2026-02-22 00:54:30,488 - INFO - Парсинг категории 'lego', страница 2
+2026-02-22 00:54:30,761 - INFO - Парсинг категории 'adidas', страница 2
+2026-02-22 00:54:31,480 - INFO - Парсинг категории 'car parts', страница 2
+2026-02-22 00:54:31,511 - INFO - Парсинг категории 'bicycle', страница 2
+2026-02-22 00:54:31,909 - INFO - Парсинг категории 'motorcycle parts', страница 2
+2026-02-22 00:54:32,200 - INFO - Парсинг категории 'samsung galaxy', страница 2
+2026-02-22 00:54:32,533 - INFO - New target seller: mittiit | https://www.ebay.it/itm/117038866109?hash=item1b400f5ebd:g:MWUAAeSwnxppkdau
+2026-02-22 00:54:32,564 - INFO - New target seller: mafu_5674 | https://www.ebay.it/itm/147152301570?hash=item2242f5ee02:g:qZcAAeSwi5dpjLD-
+2026-02-22 00:54:32,690 - INFO - New target seller: sil_5053 | https://www.ebay.it/itm/389652685965?hash=item5ab91c248d:g:qJ8AAeSw0uRpmg4B
+2026-02-22 00:54:32,761 - INFO - New target seller: emyp27 | https://www.ebay.it/itm/376796369773?hash=item57bad0536d:g:4wQAAeSwF7JpSWi5
+2026-02-22 00:54:32,778 - INFO - New target seller: pippo1212-1 | https://www.ebay.it/itm/306612942642?hash=item47638e3732:g:U4QAAeSw~sppHatw
+2026-02-22 00:54:32,860 - INFO - New target seller: la877563 | https://www.ebay.it/itm/397624767647?hash=item5c9448749f:g:5HEAAeSwd0lplb18
+2026-02-22 00:54:32,938 - INFO - New target seller: gydkb62 | https://www.ebay.it/itm/397631793348?hash=item5c94b3a8c4:g:i2MAAeSwkI1pmHtl
+2026-02-22 00:54:33,555 - INFO - New target seller: ilabuona0 | https://www.ebay.it/itm/157513178879?hash=item24ac845eff:g:BiAAAeSw4QFpLYPt
+2026-02-22 00:54:33,573 - INFO - New target seller: facc-3987 | https://www.ebay.it/itm/188050170958?hash=item2bc8a9e44e:g:qdIAAeSwEYJpjOSj
+2026-02-22 00:54:33,693 - INFO - New target seller: gioet-82 | https://www.ebay.it/itm/287148424767?hash=item42db613e3f:g:MVcAAeSwsgZpkkJE
+2026-02-22 00:54:34,054 - INFO - New target seller: loraban_0 | https://www.ebay.it/itm/287155870285?hash=item42dbd2da4d:g:UbkAAeSw09dpl0QV
+2026-02-22 00:54:34,344 - INFO - New target seller: forsale-10 | https://www.ebay.it/itm/227184944049?hash=item34e54723b1:g:~UMAAeSwDkJpcmSk
+2026-02-22 00:54:34,545 - INFO - New target seller: naz7976 | https://www.ebay.it/itm/306745181396?hash=item476b7004d4:g:zgMAAeSwc51pgGqQ
+2026-02-22 00:54:34,567 - INFO - New target seller: rafftr76 | https://www.ebay.it/itm/358221070880?hash=item5367a3c220:g:FSEAAeSwoVJpkdFd
+2026-02-22 00:54:34,584 - INFO - New target seller: 425yp_5 | https://www.ebay.it/itm/236612024145?hash=item37172cf751:g:TDAAAeSwyX9pf1A3
+2026-02-22 00:54:34,916 - INFO - New target seller: edozipp0 | https://www.ebay.it/itm/168093987755?hash=item27232eb3ab:g:p2sAAeSwHSlpbg6y
+2026-02-22 00:54:34,938 - INFO - New target seller: lorenzfortunat_5 | https://www.ebay.it/itm/397485463185?hash=item5c8bfad691:g:kEQAAeSwuN9pZAgm
+2026-02-22 00:54:35,240 - INFO - New target seller: fla_3315 | https://www.ebay.it/itm/397633951334?hash=item5c94d49666:g:C~AAAeSwPudpmF~4
+2026-02-22 00:54:35,257 - INFO - New target seller: ka528032 | https://www.ebay.it/itm/336349965010?hash=item4e50052ad2:g:xHIAAeSwVfZpQcQ2
+2026-02-22 00:54:35,313 - INFO - New target seller: nicoga78 | https://www.ebay.it/itm/177746282528?hash=item2962810820:g:B8sAAeSwqJZpW7z-
+2026-02-22 00:54:35,397 - INFO - New target seller: belg_5987 | https://www.ebay.it/itm/137010545362?hash=item1fe67702d2:g:-F8AAeSwrBhpYRLO
+2026-02-22 00:54:35,413 - INFO - New target seller: maz_3623 | https://www.ebay.it/itm/358195822080?hash=item5366227e00:g:RmYAAeSwPE9phMBD
+2026-02-22 00:54:35,429 - INFO - New target seller: witet-46 | https://www.ebay.it/itm/358075969804?hash=item535efdb10c:g:X44AAeSw~W5pV4YK
+2026-02-22 00:54:35,676 - INFO - New target seller: rayanz_77 | https://www.ebay.it/itm/127684802306?hash=item1dba9b7702:g:wloAAeSwFD9pjmfU
+2026-02-22 00:54:35,848 - INFO - New target seller: sanak61 | https://www.ebay.it/itm/317744490137?hash=item49fb0c2699:g:EsAAAeSwRFRo7PT4
+2026-02-22 00:54:36,862 - INFO - New target seller: pie-560444 | https://www.ebay.it/itm/406705971033?hash=item5eb1909f59:g:zw4AAOSwCDtkR7pj
+2026-02-22 00:54:37,445 - INFO - New target seller: lore_4609 | https://www.ebay.it/itm/127676760728?hash=item1dba20c298:g:KXAAAeSwODlpixxM
+2026-02-22 00:54:37,924 - INFO - New target seller: mi675459 | https://www.ebay.it/itm/406707932303?hash=item5eb1ae8c8f:g:Se0AAeSwrL5pluY1
+2026-02-22 00:54:38,798 - INFO - New target seller: mat_711423 | https://www.ebay.it/itm/336444252423?hash=item4e55a3e107:g:HxIAAeSwhA5pmJpf
+2026-02-22 00:54:40,605 - INFO - New target seller: p7yvc84 | https://www.ebay.it/itm/317064547435?hash=item49d2850c6b:g:qpAAAeSwH6xobEQA
+2026-02-22 00:54:41,106 - INFO - New target seller: tahaxi530 | https://www.ebay.it/itm/296725038087?hash=item451630c407:g:0kEAAOSwGeVm~Adg
+2026-02-22 00:54:44,176 - INFO - New target seller: prman_61 | https://www.ebay.it/itm/397508630110?hash=item5c8d5c565e:g:zKYAAeSwod9pbKfC
+2026-02-22 00:54:44,322 - INFO - New target seller: njcomotta | https://www.ebay.it/itm/396250359024?hash=item5c425ca4f0:g:sWEAAeSwkJlnv2Uz
+2026-02-22 00:54:45,245 - INFO - New target seller: alesssar-78 | https://www.ebay.it/itm/376980606037?hash=item57c5cb8c55:g:ONMAAeSwFrxpmZTU
+2026-02-22 00:54:46,266 - INFO - New target seller: pignone_f50 | https://www.ebay.it/itm/389609293036?hash=item5ab68604ec:g:rGAAAeSwG6xpjPab
+2026-02-22 00:54:48,240 - INFO - New target seller: franci_73143 | https://www.ebay.it/itm/177881683925?hash=item296a9317d5:g:~owAAeSwnnppmiWY
+2026-02-22 00:54:49,226 - INFO - New target seller: tihor_7233 | https://www.ebay.it/itm/198099475128?hash=item2e1fa61ab8:g:UhYAAeSwPNNpjWqV
+2026-02-22 00:54:51,595 - INFO - New target seller: kirillone97 | https://www.ebay.it/itm/366211325024?hash=item5543e55c60:g:0tsAAeSwhA5plgxZ
+2026-02-22 00:54:52,123 - INFO - Завершено за 26.78s, всего найдено: 38
+2026-02-22 00:54:52,878 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260222_005452.txt
+2026-02-22 00:54:52,878 - INFO - Старт проверки email: 0/38
+2026-02-22 00:55:00,452 - INFO - Проверено email 5/38: deliverable=3 unknown=0 undeliverable=2
+2026-02-22 00:55:10,103 - INFO - Проверено email 10/38: deliverable=4 unknown=0 undeliverable=6
+2026-02-22 00:55:28,269 - INFO - Проверено email 15/38: deliverable=8 unknown=0 undeliverable=7
+2026-02-22 00:56:09,310 - INFO - Проверено email 20/38: deliverable=10 unknown=1 undeliverable=9
+2026-02-22 00:56:14,296 - INFO - Проверено email 25/38: deliverable=11 unknown=1 undeliverable=13
+2026-02-22 00:56:19,560 - INFO - Проверено email 30/38: deliverable=12 unknown=2 undeliverable=16
+2026-02-22 00:56:24,670 - INFO - Проверено email 35/38: deliverable=14 unknown=2 undeliverable=19
+2026-02-22 00:56:28,016 - INFO - Проверено email 38/38: deliverable=14 unknown=2 undeliverable=22
+2026-02-22 00:56:28,215 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_only_IT_20260222_005628.txt
+2026-02-22 00:56:28,421 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_with_links_IT_20260222_005628.txt
+2026-02-22 00:56:28,665 - INFO - Results txt sent to Telegram: logs/send_logs/emails_invalid_IT_20260222_005628.txt
+2026-02-22 00:57:21,121 - WARNING - getUpdates error: Remote end closed connection without response

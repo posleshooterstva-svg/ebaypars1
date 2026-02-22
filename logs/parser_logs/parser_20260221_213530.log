@@ -1,0 +1,37 @@
+2026-02-21 21:35:30,770 - INFO - Parser started [IT]. Target: 20 listings
+2026-02-21 21:35:30,770 - INFO - Parsing iphone, page 1
+2026-02-21 21:35:30,772 - INFO - Parsing laptop, page 1
+2026-02-21 21:35:30,772 - INFO - Parsing sneakers, page 1
+2026-02-21 21:35:32,419 - INFO - Loaded 96 sellers from DB
+2026-02-21 21:35:32,630 - INFO - Parsing iphone, page 2
+2026-02-21 21:35:33,203 - INFO - Parsing sneakers, page 2
+2026-02-21 21:35:33,303 - INFO - New target seller: relifeelectronics | https://www.ebay.it/itm/306709995558?hash=item4769572026:g:xxsAAeSwXy9pZ0rc
+2026-02-21 21:35:33,499 - INFO - Parsing laptop, page 2
+2026-02-21 21:35:34,721 - INFO - New target seller: emacommerceita | https://www.ebay.it/itm/317839410296?hash=item4a00b48478:g:nRIAAeSw7OhoxS1o
+2026-02-21 21:35:34,722 - INFO - New target seller: misterpi_phonehub | https://www.ebay.it/itm/406354785702?hash=item5e9ca1f5a6:g:MaYAAeSwWlVpC-Bu
+2026-02-21 21:35:34,722 - INFO - New target seller: simotechit | https://www.ebay.it/itm/375555797955?hash=item5770deb3c3:g:fE0AAOSwAXxnWw0o
+2026-02-21 21:35:34,722 - INFO - New target seller: fabris1712 | https://www.ebay.it/itm/376979126246?hash=item57c5b4f7e6:g:GCsAAeSwel1pYLOh
+2026-02-21 21:35:34,753 - INFO - New target seller: mad973 | https://www.ebay.it/itm/127686289397?hash=item1dbab227f5:g:KLQAAeSw0l9pdlUb
+2026-02-21 21:35:34,774 - INFO - New target seller: emandep_0 | https://www.ebay.it/itm/317730499546?hash=item49fa36abda:g:CsoAAeSw7CdpLHFG
+2026-02-21 21:35:35,152 - INFO - New target seller: abstractmarket2023 | https://www.ebay.it/itm/358243087126?hash=item5368f3b316:g:HWkAAeSwl~ZpmcqW
+2026-02-21 21:35:35,152 - INFO - New target seller: online_store0001 | https://www.ebay.it/itm/366216543861?hash=item554434fe75:g:~fYAAeSwT-tpmPoN
+2026-02-21 21:35:35,188 - INFO - New target seller: bia346 | https://www.ebay.it/itm/127667137062?hash=item1db98dea26:g:vDAAAeSw-PlpaUme
+2026-02-21 21:35:35,541 - INFO - New target seller: ton37318 | https://www.ebay.it/itm/127697312075?hash=item1dbb5a594b:g:MfUAAeSwHbtpmcxW
+2026-02-21 21:35:35,559 - INFO - New target seller: unlimited_kicks | https://www.ebay.it/itm/206084483361?hash=item2ffb97a921:g:Q88AAeSw-pZpmZWx
+2026-02-21 21:35:35,628 - INFO - New target seller: manzonegabriele | https://www.ebay.it/itm/157611677627?hash=item24b26357bb:g:AdIAAeSw24hpZowi
+2026-02-21 21:35:35,706 - INFO - New target seller: valbenshop | https://www.ebay.it/itm/358087263661?hash=item535faa05ad:g:R~QAAeSwqGRpXEG7
+2026-02-21 21:35:35,706 - INFO - New target seller: mangi_4963 | https://www.ebay.it/itm/376932607873?hash=item57c2ef2781:g:Z0IAAeSw6Utpg5xg
+2026-02-21 21:35:35,916 - INFO - New target seller: stilato | https://www.ebay.it/itm/365949223075?hash=item55344600a3:g:PMsAAeSwo9ppAMql
+2026-02-21 21:35:35,917 - INFO - New target seller: leavydev | https://www.ebay.it/itm/317907894357?hash=item4a04c98055:g:i5oAAeSw8s5pmdcF
+2026-02-21 21:35:36,102 - INFO - New target seller: giovstr9232 | https://www.ebay.it/itm/187907890658?hash=item2bc02edde2:g:kQEAAeSwQZZpWCJ0
+2026-02-21 21:35:36,284 - INFO - New target seller: wearart | https://www.ebay.it/itm/358004116731?hash=item535ab54cfb:g:R6UAAeSwW4JpOZeD
+2026-02-21 21:35:37,381 - WARNING - Telegram batch send error: files is not supported, use `multipart`. See examples here: https://github.com/lexiforest/curl_cffi/blob/main/examples/upload.py
+2026-02-21 21:35:37,590 - WARNING - Telegram batch send error: files is not supported, use `multipart`. See examples here: https://github.com/lexiforest/curl_cffi/blob/main/examples/upload.py
+2026-02-21 21:35:37,602 - WARNING - Telegram batch send error: files is not supported, use `multipart`. See examples here: https://github.com/lexiforest/curl_cffi/blob/main/examples/upload.py
+2026-02-21 21:35:37,684 - WARNING - Telegram batch send error: files is not supported, use `multipart`. See examples here: https://github.com/lexiforest/curl_cffi/blob/main/examples/upload.py
+2026-02-21 21:35:38,122 - WARNING - Telegram batch send error: files is not supported, use `multipart`. See examples here: https://github.com/lexiforest/curl_cffi/blob/main/examples/upload.py
+2026-02-21 21:35:38,125 - WARNING - Telegram batch send error: files is not supported, use `multipart`. See examples here: https://github.com/lexiforest/curl_cffi/blob/main/examples/upload.py
+2026-02-21 21:35:38,852 - WARNING - Telegram batch send error: files is not supported, use `multipart`. See examples here: https://github.com/lexiforest/curl_cffi/blob/main/examples/upload.py
+2026-02-21 21:35:38,943 - WARNING - Telegram batch send error: files is not supported, use `multipart`. See examples here: https://github.com/lexiforest/curl_cffi/blob/main/examples/upload.py
+2026-02-21 21:35:39,127 - WARNING - Telegram batch send error: files is not supported, use `multipart`. See examples here: https://github.com/lexiforest/curl_cffi/blob/main/examples/upload.py
+2026-02-21 21:35:39,681 - WARNING - Telegram batch send error: files is not supported, use `multipart`. See examples here: https://github.com/lexiforest/curl_cffi/blob/main/examples/upload.py

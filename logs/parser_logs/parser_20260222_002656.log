@@ -1,0 +1,67 @@
+2026-02-22 00:26:56,493 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-22 00:26:58,480 - WARNING - deleteWebhook error: <urlopen error [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение>
+2026-02-22 00:27:33,016 - WARNING - answerCallbackQuery error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 00:27:55,886 - INFO - Count input received from chat 7989784778: '12' -> 12
+2026-02-22 00:27:55,886 - INFO - Parser started [WORLD]. Target: 12 listings
+2026-02-22 00:27:55,887 - INFO - Parsing iphone, page 1
+2026-02-22 00:27:55,902 - INFO - Parsing laptop, page 1
+2026-02-22 00:27:55,906 - INFO - Parsing sneakers, page 1
+2026-02-22 00:27:57,984 - INFO - Loaded 0 sellers from DB
+2026-02-22 00:27:58,189 - INFO - Parsing laptop, page 2
+2026-02-22 00:27:58,312 - INFO - Parsing iphone, page 2
+2026-02-22 00:27:59,452 - INFO - New target seller: pinkyxpromise | https://www.ebay.com/itm/366182868487?hash=item5542332607:g:nWwAAeSw59Nphzie
+2026-02-22 00:27:59,623 - INFO - Parsing laptop, page 3
+2026-02-22 00:27:59,675 - INFO - New target seller: t28349 | https://www.ebay.com/itm/376967885601?hash=item57c5097321:g:MnsAAeSwr-VpQYSp
+2026-02-22 00:28:00,488 - INFO - Parsing sneakers, page 2
+2026-02-22 00:28:00,790 - INFO - New target seller: tech_ausralia | https://www.ebay.com/itm/389651293123?hash=item5ab906e3c3:g:EjkAAeSw8uJpmYuL
+2026-02-22 00:28:01,291 - INFO - Parsing laptop, page 4
+2026-02-22 00:28:01,524 - INFO - Parsing iphone, page 3
+2026-02-22 00:28:02,760 - INFO - Parsing laptop, page 5
+2026-02-22 00:28:03,333 - INFO - New target seller: diamante6906 | https://www.ebay.com/itm/406709724569?hash=item5eb1c9e599:g:2bwAAeSwAeBpl-kw
+2026-02-22 00:28:03,351 - INFO - New target seller: pws-6111 | https://www.ebay.com/itm/336444320845?hash=item4e55a4ec4d:g:YCEAAeSw8BRpmKjS
+2026-02-22 00:28:03,351 - INFO - New target seller: cor-5618 | https://www.ebay.com/itm/397513122617?hash=item5c8da0e339:g:pkwAAeSwqYdpaos4
+2026-02-22 00:28:03,596 - INFO - Parsing iphone, page 4
+2026-02-22 00:28:04,140 - INFO - Parsing sneakers, page 3
+2026-02-22 00:28:05,277 - INFO - Parsing laptop, page 6
+2026-02-22 00:28:06,046 - INFO - New target seller: adzisim | https://www.ebay.com/itm/306783541205?hash=item476db957d5:g:Oj4AAeSw371pmdAO
+2026-02-22 00:28:06,744 - INFO - Parsing iphone, page 5
+2026-02-22 00:28:06,958 - INFO - Parsing laptop, page 7
+2026-02-22 00:28:07,068 - INFO - New target seller: fon_7107 | https://www.ebay.com/itm/227218725333?hash=item34e74a99d5:g:RI8AAeSwsgZpkkZ5
+2026-02-22 00:28:08,368 - INFO - Parsing iphone, page 6
+2026-02-22 00:28:08,941 - INFO - Parsing sneakers, page 4
+2026-02-22 00:28:09,397 - INFO - New target seller: appbr.co.qb0ys6cemi | https://www.ebay.com/itm/127695760088?hash=item1dbb42aad8:g:bkgAAeSwAIZpmRQv
+2026-02-22 00:28:10,064 - INFO - Parsing iphone, page 7
+2026-02-22 00:28:10,373 - INFO - Parsing laptop, page 8
+2026-02-22 00:28:11,660 - INFO - New target seller: aherna_8598 | https://www.ebay.com/itm/396984631988?hash=item5c6e20c2b4:g:tmsAAeSw02JoqLLg
+2026-02-22 00:28:12,325 - INFO - New target seller: david_waters | https://www.ebay.com/itm/389648609383?hash=item5ab8ddf067:g:lJUAAeSwzXFpgWwA
+2026-02-22 00:28:12,427 - INFO - Parsing sneakers, page 5
+2026-02-22 00:28:12,899 - INFO - Parsing laptop, page 9
+2026-02-22 00:28:13,078 - INFO - Parsing iphone, page 8
+2026-02-22 00:28:14,591 - INFO - Parsing laptop, page 10
+2026-02-22 00:28:14,869 - INFO - Parsing iphone, page 9
+2026-02-22 00:28:15,670 - INFO - New target seller: tw_1453 | https://www.ebay.com/itm/358093610795?hash=item53600adf2b:g:lZgAAeSwN1NpSvXm
+2026-02-22 00:28:16,416 - INFO - Finished in 20.53s, total found: 12
+2026-02-22 00:28:17,018 - INFO - Results txt sent to Telegram: logs/send_logs/results_WORLD_20260222_002816.txt
+2026-02-22 00:28:49,250 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_only_WORLD_20260222_002849.txt
+2026-02-22 00:28:49,516 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_with_links_WORLD_20260222_002849.txt
+2026-02-22 00:28:49,795 - INFO - Results txt sent to Telegram: logs/send_logs/emails_invalid_WORLD_20260222_002849.txt
+2026-02-22 00:29:47,551 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-22 00:30:44,941 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:31:16,966 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:31:49,009 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:32:21,045 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:32:53,087 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:33:25,116 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:33:57,158 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:34:29,203 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:35:01,239 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:35:33,283 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:36:05,321 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:36:37,366 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:37:09,424 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:37:41,474 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:38:13,507 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:38:45,539 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:39:17,565 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:39:49,592 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:40:21,641 - WARNING - getUpdates error: <urlopen error timed out>

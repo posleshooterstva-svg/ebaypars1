@@ -1,0 +1,41 @@
+2026-02-21 22:07:56,907 - INFO - Parser started [IT]. Target: 20 listings
+2026-02-21 22:07:56,907 - INFO - Parsing iphone, page 1
+2026-02-21 22:07:56,909 - INFO - Parsing laptop, page 1
+2026-02-21 22:07:56,909 - INFO - Parsing sneakers, page 1
+2026-02-21 22:07:58,475 - INFO - Loaded 175 sellers from DB
+2026-02-21 22:07:58,912 - INFO - Parsing laptop, page 2
+2026-02-21 22:07:59,494 - INFO - Parsing iphone, page 2
+2026-02-21 22:08:00,583 - INFO - New target seller: onside_skateshop | https://www.ebay.it/itm/236648123779?hash=item371953cd83:g:VFcAAeSwwVtpmcZt
+2026-02-21 22:08:00,662 - INFO - Parsing iphone, page 3
+2026-02-21 22:08:00,771 - INFO - Parsing sneakers, page 2
+2026-02-21 22:08:00,999 - INFO - Parsing laptop, page 3
+2026-02-21 22:08:02,989 - INFO - New target seller: pier8288 | https://www.ebay.it/itm/277676132253?hash=item40a6c9879d:g:ok4AAeSwJRlpdzZA
+2026-02-21 22:08:03,006 - INFO - New target seller: diegh_77 | https://www.ebay.it/itm/397592770382?hash=item5c9260374e:g:v~UAAeSwRihpi0qg
+2026-02-21 22:08:03,019 - INFO - New target seller: vac-1519 | https://www.ebay.it/itm/366187191020?hash=item5542751aec:g:SKAAAeSwfi9piZZ5
+2026-02-21 22:08:03,037 - INFO - New target seller: maria-3258 | https://www.ebay.it/itm/317827627690?hash=item4a0000baaa:g:deUAAeSwOtdpfvv-
+2026-02-21 22:08:03,242 - INFO - Parsing iphone, page 4
+2026-02-21 22:08:06,092 - INFO - New target seller: rasuf_69 | https://www.ebay.it/itm/298023864608?hash=item45639b4920:g:SO4AAeSw0gNpjQvi
+2026-02-21 22:08:06,104 - INFO - New target seller: ismariz2 | https://www.ebay.it/itm/387877483337?hash=item5a4f4cb349:g:64EAAOSw2rFnnKPI
+2026-02-21 22:08:06,116 - INFO - New target seller: sim-4282 | https://www.ebay.it/itm/157558997717?hash=item24af3f82d5:g:YckAAeSw9hlpRpXu
+2026-02-21 22:08:06,130 - INFO - New target seller: mf.sneakers01 | https://www.ebay.it/itm/287153824913?hash=item42dbb3a491:g:6IYAAeSwm2ZpmHYo
+2026-02-21 22:08:06,149 - INFO - New target seller: streetloryz | https://www.ebay.it/itm/397634781221?hash=item5c94e14025:g:R~gAAeSwXLtpmcuv
+2026-02-21 22:08:06,311 - INFO - Parsing laptop, page 4
+2026-02-21 22:08:06,341 - INFO - Parsing sneakers, page 3
+2026-02-21 22:08:11,417 - INFO - New target seller: jacma-3045 | https://www.ebay.it/itm/177835083948?hash=item2967cc08ac:g:QRUAAeSwO2Bpg2jg
+2026-02-21 22:08:11,421 - INFO - New target seller: ani-8198 | https://www.ebay.it/itm/317902785091?hash=item4a047b8a43:g:iDUAAeSwEYJpmEOI
+2026-02-21 22:08:11,422 - INFO - New target seller: matan1657 | https://www.ebay.it/itm/389636807026?hash=item5ab829d972:g:w8gAAeSwPudplJPZ
+2026-02-21 22:08:11,423 - INFO - New target seller: irnico28 | https://www.ebay.it/itm/198125738999?hash=item2e2136dbf7:g:R1wAAeSwVR1pmZgR
+2026-02-21 22:08:11,424 - INFO - New target seller: pie_7170 | https://www.ebay.it/itm/157695451722?hash=item24b761a24a:g:ppMAAeSw-HZpmJVu
+2026-02-21 22:08:11,424 - WARNING - Telegram send failed: {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 5","parameters":{"retry_after":5}}
+2026-02-21 22:08:11,424 - INFO - New target seller: mazz5210 | https://www.ebay.it/itm/306750285547?hash=item476bbde6eb:g:RfMAAeSwAqhpg5fW
+2026-02-21 22:08:11,425 - WARNING - Telegram send failed: {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 5","parameters":{"retry_after":5}}
+2026-02-21 22:08:11,425 - INFO - New target seller: giamm-33 | https://www.ebay.it/itm/298042943267?hash=item4564be6723:g:yLMAAeSwfi9pdTQW
+2026-02-21 22:08:11,429 - WARNING - Telegram send failed: {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 5","parameters":{"retry_after":5}}
+2026-02-21 22:08:11,429 - INFO - New target seller: gaperch0 | https://www.ebay.it/itm/177881268692?hash=item296a8cc1d4:g:ChoAAeSwv7VpmevE
+2026-02-21 22:08:11,440 - WARNING - Telegram send failed: {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 5","parameters":{"retry_after":5}}
+2026-02-21 22:08:11,441 - INFO - New target seller: sa_87415 | https://www.ebay.it/itm/389457881388?hash=item5aad7fa92c:g:D~sAAeSwTHlpW77~
+2026-02-21 22:08:11,457 - WARNING - Telegram send failed: {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 5","parameters":{"retry_after":5}}
+2026-02-21 22:08:11,458 - INFO - New target seller: freshfonty2200 | https://www.ebay.it/itm/147165209008?hash=item2243bae1b0:g:gyEAAeSwkI1pmc69
+2026-02-21 22:08:16,742 - INFO - New target seller: tri_5813 | https://www.ebay.it/itm/406646493348?hash=item5eae0510a4:g:KHIAAeSw~rlpecG8
+2026-02-21 22:08:16,756 - INFO - New target seller: 8k8k2_39 | https://www.ebay.it/itm/358168960389?hash=item5364889d85:g:rZYAAeSwbcxpe2zI
+2026-02-21 22:08:16,756 - INFO - Finished in 19.85s, total found: 22

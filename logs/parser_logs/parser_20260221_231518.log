@@ -1,0 +1,277 @@
+2026-02-21 23:15:18,716 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-21 23:15:32,710 - INFO - Parser started [IT]. Target: 2 listings
+2026-02-21 23:15:32,710 - INFO - Parsing iphone, page 1
+2026-02-21 23:15:32,711 - INFO - Parsing laptop, page 1
+2026-02-21 23:15:32,711 - INFO - Parsing sneakers, page 1
+2026-02-21 23:15:41,341 - ERROR - Parse error for sneakers page 1: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:41,351 - ERROR - Parse error for iphone page 1: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:41,361 - ERROR - Parse error for laptop page 1: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:41,363 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:41,364 - INFO - Iteration 1 done, found 0/2
+2026-02-21 23:15:42,382 - INFO - Parsing iphone, page 1
+2026-02-21 23:15:42,382 - INFO - Parsing laptop, page 1
+2026-02-21 23:15:42,386 - INFO - Parsing sneakers, page 1
+2026-02-21 23:15:43,616 - WARNING - getUpdates error: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:43,718 - ERROR - Parse error for iphone page 1: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:43,724 - ERROR - Parse error for sneakers page 1: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:43,908 - ERROR - Parse error for laptop page 1: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:43,909 - INFO - Iteration 2 done, found 0/2
+2026-02-21 23:15:44,919 - INFO - Parsing iphone, page 1
+2026-02-21 23:15:44,919 - INFO - Parsing laptop, page 1
+2026-02-21 23:15:44,921 - INFO - Parsing sneakers, page 1
+2026-02-21 23:15:44,923 - ERROR - Parse error for iphone page 1: Failed to perform, curl: (7) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (7) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (7) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:44,924 - ERROR - Parse error for laptop page 1: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:44,924 - ERROR - Parse error for sneakers page 1: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:44,926 - INFO - Iteration 3 done, found 0/2
+2026-02-21 23:15:45,909 - INFO - Parsing iphone, page 1
+2026-02-21 23:15:45,909 - INFO - Parsing laptop, page 1
+2026-02-21 23:15:45,911 - INFO - Parsing sneakers, page 1
+2026-02-21 23:15:45,912 - ERROR - Parse error for iphone page 1: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:45,914 - ERROR - Parse error for laptop page 1: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:45,916 - ERROR - Parse error for sneakers page 1: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1143, in request
+    await task
+curl_cffi.curl.CurlError: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\etsy_parser\EbayParser.py", line 373, in parse_category_page
+    r = await self.session.get(url, headers=self.headers, proxy=self.proxy)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1166, in get
+    return await self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sopoc\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 1150, in request
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.ConnectionError: Failed to perform, curl: (7) Failed to connect to 74.81.81.81 port 823 after 0 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:15:45,917 - INFO - Iteration 4 done, found 0/2
+2026-02-21 23:15:46,930 - INFO - Parsing iphone, page 1
+2026-02-21 23:15:46,931 - INFO - Parsing laptop, page 1
+2026-02-21 23:15:46,934 - INFO - Parsing sneakers, page 1
+2026-02-21 23:15:48,703 - INFO - Loaded 301 sellers from DB
+2026-02-21 23:15:48,889 - INFO - Parsing iphone, page 2
+2026-02-21 23:15:49,450 - INFO - Parsing sneakers, page 2
+2026-02-21 23:15:50,291 - INFO - Parsing iphone, page 3
+2026-02-21 23:15:51,238 - INFO - Parsing laptop, page 2
+2026-02-21 23:15:52,145 - INFO - Parsing sneakers, page 3
+2026-02-21 23:15:52,607 - INFO - Parsing iphone, page 4
+2026-02-21 23:15:53,754 - INFO - Parsing laptop, page 3
+2026-02-21 23:15:53,990 - INFO - Parsing iphone, page 5
+2026-02-21 23:15:54,792 - INFO - Parsing sneakers, page 4
+2026-02-21 23:15:56,218 - INFO - Parsing laptop, page 4
+2026-02-21 23:15:56,495 - INFO - Parsing iphone, page 6
+2026-02-21 23:15:57,492 - INFO - Parsing sneakers, page 5
+2026-02-21 23:15:58,645 - INFO - Parsing laptop, page 5
+2026-02-21 23:15:58,854 - INFO - Parsing iphone, page 7
+2026-02-21 23:16:00,536 - INFO - Parsing sneakers, page 6
+2026-02-21 23:16:01,320 - INFO - Parsing laptop, page 6
+2026-02-21 23:16:01,963 - INFO - Parsing iphone, page 8
+2026-02-21 23:16:02,714 - INFO - Parsing laptop, page 7
+2026-02-21 23:16:03,045 - INFO - Parsing sneakers, page 7
+2026-02-21 23:16:04,380 - INFO - Parsing iphone, page 9
+2026-02-21 23:16:05,284 - INFO - Parsing laptop, page 8
+2026-02-21 23:16:05,744 - INFO - Parsing sneakers, page 8
+2026-02-21 23:16:06,836 - INFO - Parsing iphone, page 10
+2026-02-21 23:16:07,528 - INFO - Parsing laptop, page 9
+2026-02-21 23:16:08,184 - INFO - Parsing sneakers, page 9
+2026-02-21 23:16:09,704 - INFO - New target seller: giuslo-24711 | https://www.ebay.it/itm/397610025063?hash=item5c93678067:g:VuUAAeSwea1pez2d
+2026-02-21 23:16:09,762 - INFO - New target seller: jebast7549 | https://www.ebay.it/itm/336239905739?hash=item4e4975cbcb:g:-yAAAeSw-URo8872
+2026-02-21 23:16:09,874 - INFO - New target seller: crisora91 | https://www.ebay.it/itm/397400428839?hash=item5c86e95127:g:4ycAAeSw1PVpQhST
+2026-02-21 23:16:09,944 - INFO - New target seller: monta6154 | https://www.ebay.it/itm/366164484602?hash=item55411aa1fa:g:yi8AAeSwcD1pfeYe
+2026-02-21 23:16:10,327 - INFO - New target seller: natdeigi0 | https://www.ebay.it/itm/188058899536?hash=item2bc92f1450:g:sKYAAeSwI4BphOC5
+2026-02-21 23:16:14,760 - INFO - New target seller: desnat91 | https://www.ebay.it/itm/357556229894?hash=item5340031706:g:tRUAAeSwGwNotpIy
+2026-02-21 23:16:14,790 - INFO - New target seller: krisalta_31 | https://www.ebay.it/itm/388684129190?hash=item5a7f6123a6:g:ZmkAAeSwcjRobF0T
+2026-02-21 23:16:14,790 - INFO - Finished in 42.08s, total found: 7
+2026-02-21 23:16:14,941 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260221_231614.txt
+2026-02-21 23:17:11,328 - INFO - Skip Telegram send for empty file: logs/send_logs/emails_valid_IT_20260221_231711.txt
+2026-02-21 23:17:11,515 - INFO - Results txt sent to Telegram: logs/send_logs/emails_invalid_IT_20260221_231711.txt
+2026-02-21 23:17:16,092 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.

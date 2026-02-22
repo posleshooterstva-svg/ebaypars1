@@ -1,0 +1,11 @@
+aro778@gmail.com|aro778|https://www.ebay.it/itm/317860343629?hash=item4a01f3ef4d:g:aQEAAeSwdwxpihWY|invalid|validation timeout>20s
+matta6566@gmail.com|matta6566|https://www.ebay.it/itm/297890521558?hash=item455ba8a1d6:g:6I0AAeSwlNNpU7hC|invalid|validation timeout>20s
+franpis604@gmail.com|franpis604|https://www.ebay.it/itm/177758970803?hash=item296342a3b3:g:ZW0AAeSw5XRpYLd4|invalid|validation timeout>20s
+benfbi_0@gmail.com|benfbi_0|https://www.ebay.it/itm/206020105992?hash=item2ff7c15708:g:NgcAAeSwaZFpc61d|invalid|5.1.1 The email account that you tried to reach does not exist. Please try
+5.1.1 double-checking the recipient's email address for typos or
+5.1.1 unnecessary spaces. For more information, go to
+5.1.1  https://support.google.com/mail/?p=NoSuchUser 38308e7fff4ca-389a7ba83fbsi13118231fa.395 - gsmtp
+stefseme_69@gmail.com|stefseme_69|https://www.ebay.it/itm/406651132566?hash=item5eae4bda96:g:r8QAAeSwmgFpe9SS|invalid|5.1.1 The email account that you tried to reach does not exist. Please try
+5.1.1 double-checking the recipient's email address for typos or
+5.1.1 unnecessary spaces. For more information, go to
+5.1.1  https://support.google.com/mail/?p=NoSuchUser 38308e7fff4ca-389a78c9191si13413841fa.130 - gsmtp

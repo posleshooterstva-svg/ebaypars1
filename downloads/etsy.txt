@@ -1,0 +1,67 @@
+{
+  "0": {
+    "location": "United States",
+    "title": "Unisex Heavy Blend™ Crewneck Sweatshirt",
+    "price": "1.71",
+    "date_publication": "2025-12-12 13:56:30",
+    "seller": "PureLineaStudio",
+    "ads": 1,
+    "email": "purelineastudio@gmail.com",
+    "date_registration": "2025-12-12 13:56:09",
+    "ad_url": "etsy.com/ca/listing/4422922291/unisex-heavy-blend-crewneck-sweatshirt",
+    "seller_url": "etsy.com/shop/PureLineaStudio/",
+    "image_url": "i.etsystatic.com/63503268/r/il/9012c2/7500897946/il_fullxfull.7500897946_t5ca.jpg"
+  },
+  "1": {
+    "location": "United States",
+    "title": "Holiday Faux Yarn Snowman Christmas PNG Leopard Crochet Winter Sublimation Design, Trending Digital Download",
+    "price": "1.13",
+    "date_publication": "2025-12-12 13:51:09",
+    "seller": "MintyDigitall",
+    "ads": 2,
+    "email": "mintydigitall@gmail.com",
+    "date_registration": "2025-12-12 13:50:39",
+    "ad_url": "etsy.com/uk/listing/4422920265/holiday-faux-yarn-snowman-christmas-png",
+    "seller_url": "etsy.com/shop/MintyDigitall/",
+    "image_url": "i.etsystatic.com/63309988/r/il/9c2745/7500873120/il_fullxfull.7500873120_bvr9.jpg"
+  },
+  "2": {
+    "location": "France",
+    "title": "Hawkins Shadows Townscape Poster | Matte Vertical Poster",
+    "price": "31.08",
+    "date_publication": "2025-12-12 13:47:31",
+    "seller": "IsometrixArt",
+    "ads": 1,
+    "email": "isometrixart@gmail.com",
+    "date_registration": "2025-12-12 13:46:13",
+    "ad_url": "etsy.com/ca/listing/4422920161/hawkins-shadows-townscape-poster-matte",
+    "seller_url": "etsy.com/shop/IsometrixArt/",
+    "image_url": "i.etsystatic.com/63533236/r/il/748570/7500884914/il_fullxfull.7500884914_8n15.jpg"
+  },
+  "3": {
+    "location": "United States",
+    "title": "Printable Invoice Template | Editable Invoice for Small Business | Minimalist Billing Form | PDF Download + Canva Template | Billing Receipt",
+    "price": "3.35",
+    "date_publication": "2025-12-12 13:47:25",
+    "seller": "TemplateHarvestCo",
+    "ads": 1,
+    "email": "templateharvestco@gmail.com",
+    "date_registration": "2025-12-12 13:47:05",
+    "ad_url": "etsy.com/fi-en/listing/4422918817/printable-invoice-template-editable",
+    "seller_url": "etsy.com/shop/TemplateHarvestCo/",
+    "image_url": "i.etsystatic.com/63412714/r/il/dcc352/7548780787/il_fullxfull.7548780787_nrom.jpg"
+  },
+  "4": {
+    "location": "Australia",
+    "title": "Elemental Fire Dragon",
+    "price": "86.61",
+    "date_publication": "2025-12-12 13:57:21",
+    "seller": "AnKCrafted",
+    "ads": 2,
+    "email": "ankcrafted@gmail.com",
+    "date_registration": "2025-12-12 13:57:05",
+    "ad_url": "etsy.com/ca/listing/4421904695/elemental-fire-dragon",
+    "seller_url": "etsy.com/shop/AnKCrafted/",
+    "image_url": "i.etsystatic.com/63304115/r/il/11c100/7543631303/il_fullxfull.7543631303_16sn.jpg"
+  }
+}

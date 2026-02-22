@@ -1,0 +1,2 @@
+    "seller_link": "https://www.etsy.com/shop/Lafinestramagica"
+  },

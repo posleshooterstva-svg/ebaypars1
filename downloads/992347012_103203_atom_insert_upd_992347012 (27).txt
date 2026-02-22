@@ -1,0 +1,30 @@
+﻿{
+  "0": {
+    "title": "IPhone 11 pro",
+    "brand": "Apple",
+    "adLink": "https://www.vinted.it/items/8195725609",
+    "price": "160.0 EUR",
+    "chat_url": "https://vinted..it/inbox/want_it?receiver_id=285429360&item_id=8195725609",
+    "seller": "mimmo__1",
+    "date_pub": "14:41:03 17-02-2026",
+    "city": "-",
+    "country": "Italia",
+    "img_url": "https://images1.vinted.net/t/06_01798_b6CT69DxZ69ASHevafLjktqi/f800/1771331999.jpeg?s=6233ca4f8a40f64002bd4c1d710bfad44482e82c",
+    "shop_photo": "-",
+    "seller_link": "https://www.vinted.it/member/285429360-mimmo1/"
+  },
+  "1": {
+    "title": "funko pop portachiavi Hawks My Hero Academia",
+    "brand": "My Hero Academia",
+    "adLink": "https://www.vinted.it/items/8195726346",
+    "price": "5.0 EUR",
+    "chat_url": "https://vinted..it/inbox/want_it?receiver_id=3133426329&item_id=8195726346",
+    "seller": "yosh98",
+    "date_pub": "14:40:08 17-02-2026",
+    "city": "-",
+    "country": "Italia",
+    "img_url": "https://images1.vinted.net/t/06_01409_uWwYsyuNAMSnbr9RvAjsTius/f800/1771332004.jpeg?s=10ec5288b8b51b1b02936f53ffc34dfc70b3335a",
+    "shop_photo": "-",
+    "seller_link": "https://www.vinted.it/member/3133426329-yosh98/"
+  }
+}

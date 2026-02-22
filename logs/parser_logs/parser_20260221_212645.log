@@ -1,0 +1,45 @@
+2026-02-21 21:26:45,241 - INFO - Parser started [DE]. Target: 1 listings
+2026-02-21 21:26:45,241 - INFO - Parsing iphone, page 1
+2026-02-21 21:26:45,244 - INFO - Parsing laptop, page 1
+2026-02-21 21:26:45,245 - INFO - Parsing sneakers, page 1
+2026-02-21 21:26:46,773 - INFO - Loaded 21 sellers from DB
+2026-02-21 21:26:47,432 - INFO - New target seller: ilijasalija | https://www.ebay.de/itm/117044394075?hash=item1b4063b85b:g:XkgAAeSwG1JplfXI
+2026-02-21 21:26:47,454 - INFO - New target seller: kazantip2010 | https://www.ebay.de/itm/327012309544?hash=item4c2373da28:g:uO8AAeSwQJxpmeWY
+2026-02-21 21:26:47,517 - INFO - New target seller: dihol-27 | https://www.ebay.de/itm/277736772572?hash=item40aa66d3dc:g:vUwAAeSwhbRplgT3
+2026-02-21 21:26:47,518 - INFO - New target seller: ich_bin_es_aus_hh | https://www.ebay.de/itm/267581884989?hash=item3e4d1f8a3d:g:mnQAAeSw0r1plqDi
+2026-02-21 21:26:47,817 - INFO - New target seller: creamstylez | https://www.ebay.de/itm/336445834978?hash=item4e55bc06e2:g:w5cAAeSwnPZpmd6W
+2026-02-21 21:26:47,821 - INFO - New target seller: brrroy_xk0tpyni | https://www.ebay.de/itm/267573692190?hash=item3e4ca2871e:g:3V4AAeSwe2FpbPMa
+2026-02-21 21:26:47,821 - INFO - New target seller: van_245203 | https://www.ebay.de/itm/206085035906?hash=item2ffba01782:g:WhoAAeSwMXtplivl
+2026-02-21 21:26:48,229 - INFO - New target seller: almard-84 | https://www.ebay.de/itm/358221816238?hash=item5367af21ae:g:XHMAAeSwPudpkjnk
+2026-02-21 21:26:48,229 - INFO - New target seller: 19benz90 | https://www.ebay.de/itm/227224635657?hash=item34e7a4c909:g:OEsAAeSw371pmC0g
+2026-02-21 21:26:48,229 - INFO - New target seller: tomaudifan | https://www.ebay.de/itm/177863405984?hash=item29697c31a0:g:H9cAAeSwws5pkMgO
+2026-02-21 21:26:48,352 - INFO - New target seller: pokefaculty | https://www.ebay.de/itm/277744320495?hash=item40aad9ffef:g:O8YAAeSwIz9pmcrX
+2026-02-21 21:26:48,352 - INFO - New target seller: deniz.b | https://www.ebay.de/itm/389651210456?hash=item5ab905a0d8:g:-lUAAeSwtVppmY5I
+2026-02-21 21:26:48,634 - INFO - New target seller: sj-schneider | https://www.ebay.de/itm/257360642209?hash=item3bebe3c0a1:g:408AAeSwrilpkMBO
+2026-02-21 21:26:48,696 - INFO - New target seller: nils_22 | https://www.ebay.de/itm/306779191591?hash=item476d76f927:g:g3kAAeSwG8RplvZu
+2026-02-21 21:26:48,822 - INFO - New target seller: matze29031979 | https://www.ebay.de/itm/306775779865?hash=item476d42ea19:g:sIUAAeSwr35plIDE
+2026-02-21 21:26:48,822 - INFO - New target seller: al_1723 | https://www.ebay.de/itm/376971776889?hash=item57c544d379:g:7eYAAeSwNwtplNYB
+2026-02-21 21:26:48,861 - INFO - New target seller: nurnoure0 | https://www.ebay.de/itm/137058260094?hash=item1fe94f147e:g:lWoAAeSw3etpmd5y
+2026-02-21 21:26:49,100 - INFO - New target seller: xcphf31 | https://www.ebay.de/itm/147165193955?hash=item2243baa6e3:g:d0YAAeSwJOFpmcnW
+2026-02-21 21:26:49,270 - INFO - New target seller: msv1901 | https://www.ebay.de/itm/287155996733?hash=item42dbd4c83d:g:ZYEAAeSwnaNpjFhU
+2026-02-21 21:26:49,270 - INFO - New target seller: mig883308 | https://www.ebay.de/itm/358232237691?hash=item53684e267b:g:GGQAAeSwn4NplhU0
+2026-02-21 21:26:49,468 - INFO - New target seller: christian1999 | https://www.ebay.de/itm/117037598720?hash=item1b3ffc0800:g:WuoAAeSwfP9ph2CM
+2026-02-21 21:26:49,520 - INFO - New target seller: flopi156 | https://www.ebay.de/itm/147136767110?hash=item224208e486:g:w9sAAeSwFPZpg3xT
+2026-02-21 21:26:49,591 - INFO - New target seller: tchibo77 | https://www.ebay.de/itm/277744416531?hash=item40aadb7713:g:qLQAAeSwAeBpjrTy
+2026-02-21 21:26:49,859 - INFO - New target seller: lenhachm_0 | https://www.ebay.de/itm/366213977646?hash=item55440dd62e:g:JTYAAeSwjFppl5Vv
+2026-02-21 21:26:49,859 - INFO - New target seller: cokelightmann | https://www.ebay.de/itm/257367978040?hash=item3bec53b038:g:iDcAAeSwWStplu04
+2026-02-21 21:26:50,200 - INFO - New target seller: kuh_mariu | https://www.ebay.de/itm/389525114495?hash=item5ab1818e7f:g:RBUAAeSwwalpaTOx
+2026-02-21 21:26:50,249 - INFO - New target seller: skoteristo | https://www.ebay.de/itm/389621620342?hash=item5ab7421e76:g:yCoAAeSw8n1pkGaA
+2026-02-21 21:26:50,617 - INFO - New target seller: pepuschka | https://www.ebay.de/itm/267582393909?hash=item3e4d274e35:g:9HgAAeSwNiFpmYrb
+2026-02-21 21:26:50,617 - INFO - New target seller: pronito | https://www.ebay.de/itm/168175905748?hash=item272810abd4:g:TJAAAeSw5btpmZRW
+2026-02-21 21:26:50,666 - INFO - New target seller: 11*goodluck | https://www.ebay.de/itm/188064827437?hash=item2bc989882d:g:05EAAeSw9l1pky~O
+2026-02-21 21:26:50,754 - INFO - New target seller: marek.malucha | https://www.ebay.de/itm/117038596753?hash=item1b400b4291:g:9YQAAeSwQUNpkZ7o
+2026-02-21 21:26:50,835 - INFO - New target seller: milan-3650 | https://www.ebay.de/itm/157691198571?hash=item24b720bc6b:g:HO4AAeSwERtplgYr
+2026-02-21 21:26:50,996 - INFO - New target seller: muslazem0 | https://www.ebay.de/itm/336441198109?hash=item4e5575461d:g:J7kAAeSwegJpeTUw
+2026-02-21 21:26:51,161 - INFO - New target seller: somme5711-bcpg07y8 | https://www.ebay.de/itm/236646225893?hash=item371936d7e5:g:rC4AAeSwUH9pmGtv
+2026-02-21 21:26:51,482 - INFO - New target seller: amd-notebooktester | https://www.ebay.de/itm/188073568618?hash=item2bca0ee96a:g:b5gAAeSwMDtplsFt
+2026-02-21 21:26:51,962 - INFO - New target seller: igerat-ltd | https://www.ebay.de/itm/167896169291?hash=item2717643b4b:g:nLEAAeSwWzppbmz9
+2026-02-21 21:26:52,288 - INFO - New target seller: acemagic-store | https://www.ebay.de/itm/389432799714?hash=item5aac00f1e2:g:lS8AAeSw-lRpU4J2
+2026-02-21 21:26:52,288 - INFO - New target seller: evo207 | https://www.ebay.de/itm/227219873161?hash=item34e75c1d89:g:3XUAAeSw1Klpk21p
+2026-02-21 21:26:52,373 - INFO - New target seller: michangelo1 | https://www.ebay.de/itm/227226317008?hash=item34e7be70d0:g:Il4AAeSwDoBpmb42
+2026-02-21 21:27:07,103 - INFO - Finished in 21.86s, total found: 39

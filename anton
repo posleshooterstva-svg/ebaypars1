@@ -1,0 +1,569 @@
+import asyncio
+import logging
+import threading
+import queue
+import random
+import time
+import re
+from datetime import datetime
+
+from aiogram import Bot, Dispatcher, types, F
+from aiogram.enums import ParseMode
+from aiogram.client.default import DefaultBotProperties
+from aiogram.filters import Command
+from aiogram.types import (
+    Message, InlineKeyboardButton, InlineKeyboardMarkup, CallbackQuery,
+    ReplyKeyboardMarkup, KeyboardButton, ReplyKeyboardRemove
+)
+from aiogram.fsm.context import FSMContext
+from aiogram.fsm.state import State, StatesGroup
+
+from selenium import webdriver
+from selenium.webdriver.chrome.options import Options
+from selenium.webdriver.common.by import By
+
+# ---------------------------------------------------------------
+#                  🔐 ТВОЙ TELEGRAM TOKEN
+# ---------------------------------------------------------------
+TOKEN = "8275105521:AAEE65uYILsUBS3f1QCZIQmomklRv63eQkY"
+
+# ---------------------------------------------------------------
+#            ⛔ БОТ + ДИСПЕТЧЕР (ДОЛЖНЫ БЫТЬ ВВЕРХУ!)
+# ---------------------------------------------------------------
+bot = Bot(token=TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
+dp = Dispatcher()
+
+# ---------------------------------------------------------------
+#                    🌍 СПИСОК ПРОКСИ
+# ---------------------------------------------------------------
+RAW_PROXIES = [
+    "na.proxys5.net:6200:13230530-zone-custom-region-US-sessid-0UzaUhjx-sessTime-15:OgtKfNbe",
+    "na.proxys5.net:6200:13230530-zone-custom-region-US-sessid-GnrKpyZn-sessTime-15:OgtKfNbe",
+    "na.proxys5.net:6200:13230530-zone-custom-region-US-sessid-3jGa5Kjm-sessTime-15:OgtKfNbe",
+    "na.proxys5.net:6200:13230530-zone-custom-region-US-sessid-wxcgf4T2-sessTime-15:OgtKfNbe",
+    "na.proxys5.net:6200:13230530-zone-custom-region-US-sessid-3jYrh25q-sessTime-15:OgtKfNbe",
+    "na.proxys5.net:6200:13230530-zone-custom-region-US-sessid-YgGnVLeZ-sessTime-15:OgtKfNbe",
+    "na.proxys5.net:6200:13230530-zone-custom-region-US-sessid-c7KuZ78V-sessTime-15:OgtKfNbe",
+    "na.proxys5.net:6200:13230530-zone-custom-region-US-sessid-gr0bgdpU-sessTime-15:OgtKfNbe",
+    "na.proxys5.net:6200:13230530-zone-custom-region-US-sessid-TZ4jhZyD-sessTime-15:OgtKfNbe",
+    "na.proxys5.net:6200:13230530-zone-custom-region-US-sessid-oKyhV5xM-sessTime-15:OgtKfNbe"
+]
+
+def convert_proxy(px: str):
+    ip, port, user, password = px.split(":")
+    return f"http://{user}:{password}@{ip}:{port}"
+
+PROXY_LIST = [convert_proxy(p) for p in RAW_PROXIES]
+
+# ---------------------------------------------------------------
+#         📁 СЛОВАРЬ КАТЕГОРИЙ ETSY
+# ---------------------------------------------------------------
+CATEGORY_DICT = {
+    'accessories': 'https://www.etsy.com/c/accessories',
+    'clothing': 'https://www.etsy.com/c/clothing',
+    'jewelry': 'https://www.etsy.com/c/jewelry',
+    'home-and-living': 'https://www.etsy.com/c/home-and-living',
+    'art-and-collectibles': 'https://www.etsy.com/c/art-and-collectibles',
+    'craft-supplies-and-tools': 'https://www.etsy.com/c/craft-supplies-and-tools',
+    'baby': 'https://www.etsy.com/c/baby',
+    'electronics-and-accessories': 'https://www.etsy.com/c/electronics-and-accessories',
+    'bags-and-purses': 'https://www.etsy.com/c/bags-and-purses',
+    'weddings': 'https://www.etsy.com/c/weddings',
+    'bath-and-beauty': 'https://www.etsy.com/c/bath-and-beauty',
+    'toys-and-games': 'https://www.etsy.com/c/toys-and-games',
+    'books-movies-and-music': 'https://www.etsy.com/c/books-movies-and-music',
+    'paper-and-party-supplies': 'https://www.etsy.com/c/paper-and-party-supplies',
+    'pet-supplies': 'https://www.etsy.com/c/pet-supplies',
+    'shoes': 'https://www.etsy.com/c/shoes',
+    'gifts': 'https://www.etsy.com/c/gifts',
+}
+
+CATEGORY_DICT_RU = {
+    'accessories': 'Аксессуары',
+    'clothing': 'Одежда',
+    'jewelry': 'Украшения',
+    'home-and-living': 'Дом и интерьер',
+    'art-and-collectibles': 'Арт и коллекции',
+    'craft-supplies-and-tools': 'Товары для творчества',
+    'baby': 'Детские товары',
+    'electronics-and-accessories': 'Электроника',
+    'bags-and-purses': 'Сумки и кошельки',
+    'weddings': 'Свадьбы',
+    'bath-and-beauty': 'Ванна и красота',
+    'toys-and-games': 'Игрушки и игры',
+    'books-movies-and-music': 'Книги, кино и музыка',
+    'paper-and-party-supplies': 'Товары для праздников',
+    'pet-supplies': 'Зоотовары',
+    'shoes': 'Обувь',
+    'gifts': 'Подарки',
+}
+
+stop_parsing_flag = {}
+
+# ====================================================================
+#                       🧠 FSM СОСТОЯНИЯ
+# ====================================================================
+class ParseStates(StatesGroup):
+    choose_category = State()
+    set_min_price = State()
+    set_max_price = State()
+    set_min_reviews = State()
+    set_max_reviews = State()
+    confirm = State()
+    parsing = State()
+# ====================================================================
+#                       🌐 SELENIUM PARSER
+# ====================================================================
+class EtsySeleniumParser:
+
+    def __init__(self, headless=True):
+        self.headless = headless
+        self.driver = None
+        self.available_proxies = PROXY_LIST.copy()
+        self.current_proxy = None
+
+    # 🔌 Выбор нового прокси
+    def choose_new_proxy(self):
+        if not self.available_proxies:
+            print("❌ Прокси закончились — работа остановлена")
+            return None
+
+        self.current_proxy = random.choice(self.available_proxies)
+        print("🔌 Новый прокси:", self.current_proxy)
+        return self.current_proxy
+
+    # 🚀 Запуск Chrome с прокси
+    def start_driver(self):
+        proxy = self.choose_new_proxy()
+        if not proxy:
+            return False
+
+        chrome_options = Options()
+
+        if self.headless:
+            chrome_options.add_argument("--headless=new")
+
+        chrome_options.add_argument("--disable-blink-features=AutomationControlled")
+        chrome_options.add_argument("--no-sandbox")
+        chrome_options.add_argument("--disable-dev-shm-usage")
+        chrome_options.add_argument(f"--proxy-server={proxy}")
+        chrome_options.add_argument("--disable-gpu")
+
+        try:
+            self.driver = webdriver.Chrome(options=chrome_options)
+            return True
+
+        except Exception as e:
+            print("⚠ Ошибка запуска Chrome:", e)
+            print("➡ Удаляем прокси и пробуем новый")
+            self.available_proxies.remove(proxy)
+            return self.start_driver()
+
+    # 🧹 Закрытие браузера
+    def close(self):
+        try:
+            self.driver.quit()
+        except:
+            pass
+
+    # 🤖 Проверка CAPTCHA Etsy
+    def has_captcha(self):
+        return (
+            "captcha" in self.driver.page_source.lower() or
+            "robot" in self.driver.page_source.lower()
+        )
+
+    # 📜 Прокрутка страницы (Etsy грузит товары в lazy-load)
+    def auto_scroll(self):
+        for _ in range(4):
+            self.driver.execute_script(
+                "window.scrollBy(0, document.body.scrollHeight);"
+            )
+            time.sleep(1.0)
+
+    # 🎁 Извлечение товаров — НОВЫЕ селекторы Etsy (2025)
+    def extract_products(self):
+
+        # Новый актуальный селектор карточки товара
+        cards = self.driver.find_elements(
+            By.CSS_SELECTOR,
+            "li.wt-grid__item-xs-6 a[href*='/listing/']"
+        )
+
+        items = []
+
+        for card in cards:
+            try:
+                url = card.get_attribute("href")
+                title = card.text.split("\n")[0].strip()
+
+                try:
+                    img = card.find_element(By.CSS_SELECTOR, "img").get_attribute("src")
+                except:
+                    img = None
+
+                pid = re.search(r'/listing/(\d+)', url)
+                pid = pid.group(1) if pid else None
+
+                items.append({
+                    "title": title,
+                    "product_url": url,
+                    "image_url": img,
+                    "product_code": pid
+                })
+
+            except Exception as e:
+                print("⚠ Ошибка парсинга карточки:", e)
+                continue
+
+        print("📦 Найдено товаров:", len(items))
+        return items
+
+    # 🚀 Основной поток парсинга
+    def parse_in_real_time(self, url, chat_id, min_reviews, max_reviews, category,
+                           delay, listing_queue, user_id):
+
+        # Запускаем браузер
+        if not self.start_driver():
+            listing_queue.put(None)
+            return
+
+        page = 1
+
+        while True:
+
+            # Пользователь нажал «остановить»
+            if stop_parsing_flag.get(user_id):
+                break
+
+            url_page = url if page == 1 else f"{url}&page={page}"
+            print("🔎 Загружаем:", url_page)
+
+            try:
+                self.driver.get(url_page)
+                time.sleep(2)
+            except:
+                print("⚠ Ошибка загрузки — смена прокси")
+                self.start_driver()
+                continue
+
+            # CAPTCHA → меняем прокси
+            if self.has_captcha():
+                print("🤖 CAPTCHA — меняем прокси…")
+                self.start_driver()
+                continue
+
+            self.auto_scroll()
+
+            items = self.extract_products()
+
+            # Если Etsy ничего не вернул — меняем прокси
+            if len(items) == 0:
+                print("⚠ Пустая страница — обновляем прокси…")
+                self.start_driver()
+                continue
+
+            # Добавляем найденные товары в очередь
+            for it in items:
+
+                it.update({
+                    "category": CATEGORY_DICT_RU.get(category),
+                    "reviews_count": "0",
+                    "seller": "Unknown",
+                    "rating": "0",
+                    "price": "Unknown",
+                    "country": "Unknown",
+                    "published_date": datetime.now().strftime("%d.%m.%Y %H:%M:%S")
+                })
+
+                listing_queue.put(it)
+
+            page += 1
+            time.sleep(delay)
+
+        # Сигнал «парсинг завершён»
+        listing_queue.put(None)
+# ====================================================================
+#                     📤 ОТПРАВКА ТОВАРА В TELEGRAM
+# ====================================================================
+async def send_listing_to_chat(bot, chat_id, item):
+
+    caption = (
+        f"<b>{item['title']}</b>\n\n"
+        f"Категория: {item['category']}\n"
+        f"Отзывы: {item['reviews_count']}\n"
+        f"Цена: {item['price']}\n"
+        f"Продавец: {item['seller']}\n\n"
+        f"<a href='{item['product_url']}'>🔗 Открыть на Etsy</a>"
+    )
+
+    img = item.get("image_url")
+
+    try:
+        if img:
+            await bot.send_photo(chat_id, img, caption=caption)
+        else:
+            await bot.send_message(chat_id, caption)
+    except:
+        await bot.send_message(chat_id, caption)
+
+
+# ====================================================================
+#                      🧠 FSM – ВЫБОР КАТЕГОРИЙ
+# ====================================================================
+async def category_keyboard(selected):
+    buttons = []
+
+    for key in CATEGORY_DICT:
+        mark = "✅ " if key in selected else ""
+        buttons.append([
+            InlineKeyboardButton(
+                text=mark + CATEGORY_DICT_RU[key],
+                callback_data=f"cat_{key}"
+            )
+        ])
+
+    buttons.append([
+        InlineKeyboardButton(
+            text="❌ Снять все" if len(selected) == len(CATEGORY_DICT) else "✅ Выбрать все",
+            callback_data="toggle_all"
+        )
+    ])
+
+    buttons.append([
+        InlineKeyboardButton(text="➡️ Далее", callback_data="next")
+    ])
+
+    return InlineKeyboardMarkup(inline_keyboard=buttons)
+
+
+@dp.message(Command("start"))
+async def start(message: Message, state: FSMContext):
+
+    await state.clear()
+    await state.set_state(ParseStates.choose_category)
+    await state.update_data(categories=[])
+
+    kb = await category_keyboard([])
+    await message.answer("🔍 Выберите категории Etsy:", reply_markup=kb)
+
+
+@dp.callback_query(F.data.startswith("cat_"), ParseStates.choose_category)
+async def cat_toggle(callback: CallbackQuery, state: FSMContext):
+
+    cat = callback.data.replace("cat_", "")
+    data = await state.get_data()
+    selected = data["categories"]
+
+    if cat in selected:
+        selected.remove(cat)
+    else:
+        selected.append(cat)
+
+    await state.update_data(categories=selected)
+    kb = await category_keyboard(selected)
+
+    await callback.message.edit_reply_markup(reply_markup=kb)
+    await callback.answer()
+
+
+@dp.callback_query(F.data == "toggle_all", ParseStates.choose_category)
+async def toggle_all(callback: CallbackQuery, state: FSMContext):
+
+    data = await state.get_data()
+    selected = data["categories"]
+
+    if len(selected) == len(CATEGORY_DICT):
+        selected = []
+    else:
+        selected = list(CATEGORY_DICT.keys())
+
+    await state.update_data(categories=selected)
+
+    kb = await category_keyboard(selected)
+    await callback.message.edit_reply_markup(reply_markup=kb)
+    await callback.answer()
+
+
+@dp.callback_query(F.data == "next", ParseStates.choose_category)
+async def next_step(callback: CallbackQuery, state: FSMContext):
+
+    data = await state.get_data()
+
+    if not data["categories"]:
+        await callback.answer("Выберите хотя бы одну категорию!", show_alert=True)
+        return
+
+    await state.set_state(ParseStates.set_min_price)
+    await callback.message.answer("💵 Введите минимальную цену ($):")
+    await callback.answer()
+# ====================================================================
+#              🧠 FSM — ВВОД ПАРАМЕТРОВ (ЦЕНЫ, ОТЗЫВЫ)
+# ====================================================================
+@dp.message(ParseStates.set_min_price)
+async def set_min_price(message: Message, state: FSMContext):
+    try:
+        price = int(message.text)
+        await state.update_data(min_price=price)
+        await state.set_state(ParseStates.set_max_price)
+        await message.answer("💰 Введите максимальную цену ($):")
+    except ValueError:
+        await message.answer("❌ Введите целое число!")
+
+
+@dp.message(ParseStates.set_max_price)
+async def set_max_price(message: Message, state: FSMContext):
+    try:
+        price = int(message.text)
+        await state.update_data(max_price=price)
+        await state.set_state(ParseStates.set_min_reviews)
+        await message.answer("📊 Минимальное количество отзывов:")
+    except ValueError:
+        await message.answer("❌ Введите целое число!")
+
+
+@dp.message(ParseStates.set_min_reviews)
+async def set_min_reviews(message: Message, state: FSMContext):
+    try:
+        reviews = int(message.text)
+        await state.update_data(min_reviews=reviews)
+        await state.set_state(ParseStates.set_max_reviews)
+        await message.answer("📈 Максимальное количество отзывов:")
+    except ValueError:
+        await message.answer("❌ Введите целое число!")
+
+
+@dp.message(ParseStates.set_max_reviews)
+async def set_max_reviews(message: Message, state: FSMContext):
+    try:
+        reviews = int(message.text)
+        await state.update_data(max_reviews=reviews)
+
+        data = await state.get_data()
+
+        confirm_text = (
+            "<b>Проверьте параметры парсинга:</b>\n\n"
+            f"Категории: {', '.join(CATEGORY_DICT_RU[c] for c in data['categories'])}\n"
+            f"Цена: ${data['min_price']} — ${data['max_price']}\n"
+            f"Отзывы: {data['min_reviews']} — {data['max_reviews']}\n\n"
+            "Нажмите «Запустить», чтобы начать парсинг."
+        )
+
+        kb = InlineKeyboardMarkup(
+            inline_keyboard=[
+                [InlineKeyboardButton(text="🚀 Запустить", callback_data="parse_start")]
+            ]
+        )
+
+        await state.set_state(ParseStates.confirm)
+        await message.answer(confirm_text, reply_markup=kb)
+
+    except ValueError:
+        await message.answer("❌ Введите целое число!")
+# ====================================================================
+#                🚀 ЗАПУСК ПАРСИНГА В ПОТОКЕ
+# ====================================================================
+@dp.callback_query(F.data == "parse_start", ParseStates.confirm)
+async def start_parser(callback: CallbackQuery, state: FSMContext):
+
+    data = await state.get_data()
+
+    category = data["categories"][0]       # пока берём одну категорию
+    min_price = data["min_price"]
+    max_price = data["max_price"]
+    min_reviews = data["min_reviews"]
+    max_reviews = data["max_reviews"]
+
+    user_id = callback.from_user.id
+    stop_parsing_flag[user_id] = False
+
+    # Кнопка остановки (обычная ReplyKeyboard внизу)
+    stop_kb = ReplyKeyboardMarkup(
+        keyboard=[[KeyboardButton(text="⛔ Остановить парсинг")]],
+        resize_keyboard=True
+    )
+
+    await callback.message.answer(
+        "🔄 Парсинг запущен!\n"
+        "Объявления будут приходить в реальном времени.",
+        reply_markup=stop_kb
+    )
+
+    await state.set_state(ParseStates.parsing)
+
+    listing_queue = queue.Queue()
+
+    # ------------------ ПОТОКОВЫЙ ПАРСЕР ------------------
+    def worker_thread():
+        parser = EtsySeleniumParser(headless=True)
+
+        url = f"{CATEGORY_DICT[category]}?explicit=1&min={min_price}&max={max_price}"
+
+        try:
+            parser.parse_in_real_time(
+                url=url,
+                chat_id=user_id,
+                min_reviews=min_reviews,
+                max_reviews=max_reviews,
+                category=category,
+                delay=2,
+                listing_queue=listing_queue,
+                user_id=user_id
+            )
+        finally:
+            parser.close()
+
+    # запуск Selenium в отдельном потоке
+    threading.Thread(target=worker_thread, daemon=True).start()
+
+    # ------------------ ОБРАБОТКА ОЧЕРЕДИ ------------------
+    sent_count = 0
+
+    while True:
+
+        await asyncio.sleep(0.1)
+
+        try:
+            listing = listing_queue.get_nowait()
+        except queue.Empty:
+            continue
+
+        if listing is None:
+            break
+
+        await send_listing_to_chat(bot, user_id, listing)
+        sent_count += 1
+
+    # ------------------ ФИНАЛ ------------------
+    await callback.message.answer(
+        f"🏁 Парсинг завершён!\nНайдено объявлений: {sent_count}",
+        reply_markup=ReplyKeyboardRemove()
+    )
+
+    stop_parsing_flag.pop(user_id, None)
+    await state.clear()
+# ====================================================================
+#                   🛑 КНОПКА «ОСТАНОВИТЬ ПАРСИНГ»
+# ====================================================================
+@dp.message(F.text == "⛔ Остановить парсинг", ParseStates.parsing)
+async def stop_parsing(message: Message, state: FSMContext):
+    user_id = message.from_user.id
+    stop_parsing_flag[user_id] = True
+    await message.answer("⏸ Останавливаю парсинг…\nПодождите несколько секунд.")
+
+
+# ====================================================================
+#                        🚀 ЗАПУСК БОТА
+# ====================================================================
+bot = Bot(
+    token=TOKEN,
+    default=DefaultBotProperties(parse_mode=ParseMode.HTML)
+)
+
+dp = Dispatcher()
+
+
+if __name__ == "__main__":
+    logging.basicConfig(level=logging.INFO)
+    dp.run_polling(bot)
+    

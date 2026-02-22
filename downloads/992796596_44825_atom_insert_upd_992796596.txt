@@ -1,0 +1,30 @@
+﻿{
+  "0": {
+    "title": "Pinky kitty with blue bow and stripped overall dress",
+    "seller": "GoodVibesDreamery",
+    "adLink": "https://www.etsy.com/listing/4445171688/pinky-kitty-with-blue-bow-and-stripped",
+    "price": "16.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1197887812&referring_id=4445171688&referring_type=listing&recipient_id=1197887812&from_action=contact-seller",
+    "seller_name": "Aalexis Daniels",
+    "date_pub": "22:33:41 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64049514/r/il/6e9a46/7676114237/il_340x270.7676114237_p2ij.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/GoodVibesDreamery"
+  },
+  "1": {
+    "title": "24 Canva Instagram Post Templates | Editable Beige & Terra Cotta (Digital Download)",
+    "seller": "SundayStudiosCA",
+    "adLink": "https://www.etsy.com/listing/4445592500/24-canva-instagram-post-templates",
+    "price": "11.37 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1139010094&referring_id=4445592500&referring_type=listing&recipient_id=1139010094&from_action=contact-seller",
+    "seller_name": "Sunday Studios",
+    "date_pub": "22:26:21 22-01-2026",
+    "city": "-",
+    "country": "Toronto, Canada",
+    "img_url": "https://i.etsystatic.com/62264683/c/2400/2400/0/0/il/d6301e/7630661744/il_340x270.7630661744_ee8j.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/SundayStudiosCA"
+  }
+}

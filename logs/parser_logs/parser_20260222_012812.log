@@ -1,0 +1,134 @@
+2026-02-22 01:28:12,033 - INFO - Режим команд включен. Команды: /parser, /fresh, /stop, /start
+2026-02-22 01:28:15,195 - WARNING - deleteWebhook error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 01:29:39,686 - INFO - Получен ввод количества из чата 7989784778: '5' -> 5
+2026-02-22 01:29:39,687 - INFO - Старт парсера [IT]. Цель: 5 объявлений
+2026-02-22 01:29:39,688 - INFO - Парсинг категории 'iphone', страница 1
+2026-02-22 01:29:39,707 - INFO - Парсинг категории 'samsung galaxy', страница 1
+2026-02-22 01:29:39,708 - INFO - Парсинг категории 'xiaomi', страница 1
+2026-02-22 01:29:39,708 - INFO - Парсинг категории 'smartphone', страница 1
+2026-02-22 01:29:39,708 - INFO - Парсинг категории 'macbook', страница 1
+2026-02-22 01:29:39,709 - INFO - Парсинг категории 'laptop', страница 1
+2026-02-22 01:29:39,709 - INFO - Парсинг категории 'gaming laptop', страница 1
+2026-02-22 01:29:39,709 - INFO - Парсинг категории 'tablet', страница 1
+2026-02-22 01:29:39,710 - INFO - Парсинг категории 'ipad', страница 1
+2026-02-22 01:29:39,710 - INFO - Парсинг категории 'smartwatch', страница 1
+2026-02-22 01:29:39,710 - INFO - Парсинг категории 'airpods', страница 1
+2026-02-22 01:29:39,710 - INFO - Парсинг категории 'headphones', страница 1
+2026-02-22 01:29:39,711 - INFO - Парсинг категории 'camera', страница 1
+2026-02-22 01:29:39,711 - INFO - Парсинг категории 'gopro', страница 1
+2026-02-22 01:29:39,711 - INFO - Парсинг категории 'drone', страница 1
+2026-02-22 01:29:39,711 - INFO - Парсинг категории 'playstation 5', страница 1
+2026-02-22 01:29:39,712 - INFO - Парсинг категории 'xbox series', страница 1
+2026-02-22 01:29:39,712 - INFO - Парсинг категории 'nintendo switch', страница 1
+2026-02-22 01:29:39,712 - INFO - Парсинг категории 'video game', страница 1
+2026-02-22 01:29:39,712 - INFO - Парсинг категории 'monitor', страница 1
+2026-02-22 01:29:39,712 - INFO - Парсинг категории 'gpu', страница 1
+2026-02-22 01:29:39,712 - INFO - Парсинг категории 'rtx', страница 1
+2026-02-22 01:29:39,712 - INFO - Парсинг категории 'cpu', страница 1
+2026-02-22 01:29:39,712 - INFO - Парсинг категории 'motherboard', страница 1
+2026-02-22 01:29:39,712 - INFO - Парсинг категории 'ram ddr4', страница 1
+2026-02-22 01:29:39,712 - INFO - Парсинг категории 'ssd', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'hard drive', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'keyboard', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'mouse', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'router', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'lego', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'collectible', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'vintage watch', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'watch', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'sneakers', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'nike', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'adidas', страница 1
+2026-02-22 01:29:39,713 - INFO - Парсинг категории 'jacket', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'bag', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'perfume', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'makeup', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'car parts', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'motorcycle parts', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'bicycle', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'tool set', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'coffee machine', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'vacuum cleaner', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'home decor', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'furniture', страница 1
+2026-02-22 01:29:39,714 - INFO - Парсинг категории 'baby stroller', страница 1
+2026-02-22 01:29:39,715 - INFO - Парсинг категории 'pet supplies', страница 1
+2026-02-22 01:29:41,191 - INFO - Loaded 113 sellers from DB
+2026-02-22 01:29:46,580 - INFO - New target seller: smartshopsrls | https://www.ebay.it/itm/406597505174?hash=item5eab199096:g:BPQAAeSwRlpnufzj
+2026-02-22 01:29:47,347 - INFO - New target seller: europhone28 | https://www.ebay.it/itm/317687047408?hash=item49f79fa4f0:g:mTsAAeSwbZNpSZTC
+2026-02-22 01:29:47,755 - INFO - Парсинг категории 'xiaomi', страница 2
+2026-02-22 01:29:49,631 - INFO - New target seller: sirivende | https://www.ebay.it/itm/389325296499?hash=item5aa5989373:g:5dAAAeSwPAJobS31
+2026-02-22 01:29:51,963 - INFO - Парсинг категории 'ipad', страница 2
+2026-02-22 01:29:54,272 - INFO - Парсинг категории 'smartwatch', страница 2
+2026-02-22 01:29:54,905 - INFO - New target seller: lobi-278 | https://www.ebay.it/itm/317908692148?hash=item4a04d5acb4:g:NjwAAeSwqz1pmi80
+2026-02-22 01:29:55,645 - INFO - Парсинг категории 'iphone', страница 2
+2026-02-22 01:29:56,232 - INFO - New target seller: frenkie_snare | https://www.ebay.it/itm/137049211410?hash=item1fe8c50212:g:b9YAAeSwPJ1plf~e
+2026-02-22 01:30:13,358 - INFO - New target seller: eman2068 | https://www.ebay.it/itm/358165043642?hash=item53644cd9ba:g:vRAAAeSw2AdpegIu
+2026-02-22 01:30:27,632 - INFO - New target seller: aless9225 | https://www.ebay.it/itm/389370769068?hash=item5aa84e6eac:g:UmwAAeSwA7tpPted
+2026-02-22 01:30:29,227 - INFO - New target seller: elma521759 | https://www.ebay.it/itm/406705942744?hash=item5eb19030d8:g:tj8AAeSwHyppldth
+2026-02-22 01:30:29,426 - INFO - New target seller: caosad | https://www.ebay.it/itm/176545519563?hash=item291aeed7cb:g:mGwAAOSw6PVmzaA7
+2026-02-22 01:30:30,598 - INFO - New target seller: matnov43 | https://www.ebay.it/itm/188082073574?hash=item2bca90afe6:g:gFIAAeSwnaNpmhfO
+2026-02-22 01:30:31,523 - INFO - New target seller: giusuguz_50 | https://www.ebay.it/itm/354075976737?hash=item527092a421:g:5fgAAOSwNzFijQ4i
+2026-02-22 01:30:32,835 - INFO - New target seller: enricoandreani | https://www.ebay.it/itm/177770656641?hash=item2963f4f381:g:akcAAOSwayVoKy4A
+2026-02-22 01:30:35,547 - INFO - New target seller: pie_7374 | https://www.ebay.it/itm/397578535688?hash=item5c91870308:g:Pj0AAeSwNTtphhKH
+2026-02-22 01:30:43,422 - INFO - New target seller: sogoit0 | https://www.ebay.it/itm/287129463938?hash=item42da3fec82:g:KZEAAeSwoCJpW8c5
+2026-02-22 01:30:55,088 - INFO - New target seller: fabrix_27 | https://www.ebay.it/itm/176813459467?hash=item292ae7480b:g:TXMAAeSwbcdovSEr
+2026-02-22 01:31:17,595 - INFO - New target seller: cinecitta | https://www.ebay.it/itm/273803558052?hash=item3fbff6bca4:g:OUgAAOSwopVcsEZ2
+2026-02-22 01:31:19,706 - INFO - New target seller: parafarmaciadelcorso2012 | https://www.ebay.it/itm/125850652323?hash=item1d4d488ea3:g:exQAAOSwfi1kSUBp
+2026-02-22 01:31:21,887 - INFO - New target seller: buemin | https://www.ebay.it/itm/177783781577?hash=item2964bd38c9:g:-EoAAeSwJdBpan3l
+2026-02-22 01:31:26,085 - INFO - New target seller: friendlyshopone | https://www.ebay.it/itm/187908639694?hash=item2bc03a4bce:g:stIAAeSw7ydpWGxB
+2026-02-22 01:31:29,024 - INFO - New target seller: newbamboo1 | https://www.ebay.it/itm/136859341061?hash=item1fdd73d105:g:98gAAeSwI5ppKL9F
+2026-02-22 01:31:32,458 - INFO - New target seller: acquarilowcost | https://www.ebay.it/itm/257317427534?hash=item3be950594e:g:Y0kAAeSwo5JpbmWk
+2026-02-22 01:31:36,922 - INFO - New target seller: naira | https://www.ebay.it/itm/156691453756?hash=item247b89d73c:g:RhoAAOSwYKpnqyZ9
+2026-02-22 01:31:40,159 - INFO - Завершено за 120.47s, всего найдено: 22
+2026-02-22 01:31:40,170 - INFO - Старт проверки email: 0/22
+2026-02-22 01:31:40,732 - WARNING - Telegram edit caption error: HTTP Error 400: Bad Request
+2026-02-22 01:31:47,706 - WARNING - Telegram edit caption error: HTTP Error 400: Bad Request
+2026-02-22 01:31:47,706 - INFO - Проверено email 5/22: deliverable=2 unknown=0 undeliverable=3
+2026-02-22 01:31:53,756 - WARNING - Telegram edit caption error: HTTP Error 400: Bad Request
+2026-02-22 01:31:53,756 - INFO - Проверено email 10/22: deliverable=3 unknown=0 undeliverable=7
+2026-02-22 01:31:59,087 - WARNING - Telegram edit caption error: HTTP Error 400: Bad Request
+2026-02-22 01:31:59,087 - INFO - Проверено email 15/22: deliverable=6 unknown=0 undeliverable=9
+2026-02-22 01:32:07,288 - WARNING - Telegram edit caption error: HTTP Error 400: Bad Request
+2026-02-22 01:32:07,288 - INFO - Проверено email 20/22: deliverable=6 unknown=0 undeliverable=14
+2026-02-22 01:32:09,163 - WARNING - Telegram edit caption error: HTTP Error 400: Bad Request
+2026-02-22 01:32:09,164 - INFO - Проверено email 22/22: deliverable=7 unknown=0 undeliverable=15
+2026-02-22 01:32:49,654 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_only_IT_20260222_013209.txt
+2026-02-22 01:33:09,207 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-22 01:34:06,609 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:34:38,650 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:35:10,694 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:35:42,743 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:36:14,772 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:36:46,818 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:37:18,836 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:37:50,878 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:38:22,913 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:38:54,957 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:39:26,989 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:39:59,014 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:40:31,042 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:41:03,113 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:41:35,177 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:42:07,226 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:42:39,251 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:43:11,294 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:43:43,324 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:44:15,373 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:44:47,420 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:45:19,463 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:45:42,518 - WARNING - getUpdates error: <urlopen error [WinError 10060] Попытка установить соединение была безуспешной, т.к. от другого компьютера за требуемое время не получен нужный отклик, или было разорвано уже установленное соединение из-за неверного отклика уже подключенного компьютера>
+2026-02-22 01:46:14,558 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:46:46,614 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:47:18,655 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:47:50,699 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:48:22,742 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:48:54,793 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:49:26,844 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:49:58,873 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:50:30,931 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:51:02,938 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:51:34,976 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:52:07,006 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:52:39,046 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 01:53:11,076 - WARNING - getUpdates error: <urlopen error timed out>

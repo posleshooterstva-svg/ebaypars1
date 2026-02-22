@@ -1,0 +1,72 @@
+﻿{
+  "0": {
+    "title": "Kids Birthday Party Planner | Editable Canva Template | Printable Party Checklist | Instant Download",
+    "seller": "SortedLifeDesign",
+    "adLink": "https://www.etsy.com/listing/4445322507/kids-birthday-party-planner-editable",
+    "price": "12.27 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1202426405&referring_id=4445322507&referring_type=listing&recipient_id=1202426405&from_action=contact-seller",
+    "seller_name": "Ashleigh",
+    "date_pub": "12:54:12 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64216996/r/il/f587a7/7676896587/il_340x270.7676896587_p5kl.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/SortedLifeDesign"
+  },
+  "1": {
+    "title": "Heaven is Cheering You On – Handlettered LDS Wall Art | Christian Scripture Print",
+    "seller": "GospelThoughts",
+    "adLink": "https://www.etsy.com/listing/4445322461/heaven-is-cheering-you-on-handlettered",
+    "price": "4.50 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1199832691&referring_id=4445322461&referring_type=listing&recipient_id=1199832691&from_action=contact-seller",
+    "seller_name": "Leslie",
+    "date_pub": "12:58:04 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64106153/r/il/bd3482/7628978590/il_340x270.7628978590_kcfv.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/GospelThoughts"
+  },
+  "2": {
+    "title": "26-27 Classic Collection World Cup Argentina jerseys | Customized modern jerseys",
+    "seller": "asdfsdafgwe11",
+    "adLink": "https://www.etsy.com/listing/4445322269/26-27-classic-collection-world-cup",
+    "price": "45.99 - 50.99 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1193259899&referring_id=4445322269&referring_type=listing&recipient_id=1193259899&from_action=contact-seller",
+    "seller_name": "ChunLing Gao",
+    "date_pub": "12:56:47 22-01-2026",
+    "city": "-",
+    "country": "Hong Kong",
+    "img_url": "https://i.etsystatic.com/63846265/r/il/f1a603/7676865793/il_340x270.7676865793_ogrw.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/asdfsdafgwe11"
+  },
+  "3": {
+    "title": "2026 Pink Digital planner template with hyperlink monthly daily pdf Goodnotes/Notability/Collanote/laptop/Android",
+    "seller": "daisyplansco",
+    "adLink": "https://www.etsy.com/listing/4445330154/2026-pink-digital-planner-template-with",
+    "price": "12.95 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1202408765&referring_id=4445330154&referring_type=listing&recipient_id=1202408765&from_action=contact-seller",
+    "seller_name": "Siow Shi Xian",
+    "date_pub": "12:53:24 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64216154/r/il/de9554/7628902266/il_340x270.7628902266_22sj.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/daisyplansco"
+  },
+  "4": {
+    "title": "Custom Minimalist Couple Portrait from Your Photo – Personalized Watercolor Anniversary Gift",
+    "seller": "FramedFeeling",
+    "adLink": "https://www.etsy.com/listing/4442453965/custom-minimalist-couple-portrait-from",
+    "price": "89.00 - 199.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1196783342&referring_id=4442453965&referring_type=listing&recipient_id=1196783342&from_action=contact-seller",
+    "seller_name": "5sim8wpkuo760mxd",
+    "date_pub": "12:53:34 22-01-2026",
+    "city": "-",
+    "country": "Knoxville, Tennessee",
+    "img_url": "https://i.etsystatic.com/63994505/c/2941/2941/19/29/il/0af2f6/7676673765/il_340x270.7676673765_lf3t.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/FramedFeeling"
+  }
+}

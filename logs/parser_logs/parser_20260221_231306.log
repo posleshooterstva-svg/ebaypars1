@@ -1,0 +1,66 @@
+2026-02-21 23:13:06,500 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-21 23:13:11,762 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:13:21,846 - INFO - Parser started [IT]. Target: 5 listings
+2026-02-21 23:13:21,848 - INFO - Parsing iphone, page 1
+2026-02-21 23:13:21,849 - INFO - Parsing laptop, page 1
+2026-02-21 23:13:21,850 - INFO - Parsing sneakers, page 1
+2026-02-21 23:13:21,851 - WARNING - Telegram command reply error: Failed to perform, curl: (55) Send failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:13:23,411 - INFO - Loaded 295 sellers from DB
+2026-02-21 23:13:23,619 - INFO - Parsing iphone, page 2
+2026-02-21 23:13:23,797 - INFO - Parsing laptop, page 2
+2026-02-21 23:13:25,040 - INFO - Parsing iphone, page 3
+2026-02-21 23:13:25,613 - INFO - Parsing sneakers, page 2
+2026-02-21 23:13:25,890 - INFO - Parsing laptop, page 3
+2026-02-21 23:13:27,189 - INFO - Parsing iphone, page 4
+2026-02-21 23:13:28,106 - INFO - Parsing sneakers, page 3
+2026-02-21 23:13:28,106 - INFO - Parsing laptop, page 4
+2026-02-21 23:13:28,381 - INFO - Parsing iphone, page 5
+2026-02-21 23:13:30,521 - INFO - Parsing sneakers, page 4
+2026-02-21 23:13:30,929 - INFO - Parsing laptop, page 5
+2026-02-21 23:13:31,395 - INFO - Parsing iphone, page 6
+2026-02-21 23:13:32,931 - INFO - Parsing sneakers, page 5
+2026-02-21 23:13:33,108 - INFO - Parsing laptop, page 6
+2026-02-21 23:13:33,506 - INFO - Parsing iphone, page 7
+2026-02-21 23:13:34,462 - INFO - Parsing laptop, page 7
+2026-02-21 23:13:35,589 - INFO - Parsing sneakers, page 6
+2026-02-21 23:13:35,806 - INFO - Parsing iphone, page 8
+2026-02-21 23:13:36,688 - INFO - Parsing laptop, page 8
+2026-02-21 23:13:38,138 - INFO - Parsing iphone, page 9
+2026-02-21 23:13:38,462 - INFO - Parsing sneakers, page 7
+2026-02-21 23:13:38,677 - INFO - Parsing laptop, page 9
+2026-02-21 23:13:41,010 - INFO - Parsing iphone, page 10
+2026-02-21 23:13:41,117 - INFO - Parsing laptop, page 10
+2026-02-21 23:13:41,566 - INFO - Parsing sneakers, page 8
+2026-02-21 23:13:43,310 - INFO - Parsing laptop, page 11
+2026-02-21 23:13:43,450 - INFO - Parsing iphone, page 11
+2026-02-21 23:13:43,979 - INFO - Parsing sneakers, page 9
+2026-02-21 23:13:45,536 - INFO - Parsing laptop, page 12
+2026-02-21 23:13:45,566 - INFO - Parsing iphone, page 12
+2026-02-21 23:13:46,354 - INFO - Parsing sneakers, page 10
+2026-02-21 23:13:47,892 - INFO - Parsing laptop, page 13
+2026-02-21 23:13:48,406 - INFO - New target seller: frespez-0 | https://www.ebay.it/itm/376924384328?hash=item57c271ac48:g:1YIAAeSw431pgIdF
+2026-02-21 23:13:48,594 - INFO - Parsing iphone, page 13
+2026-02-21 23:13:48,849 - INFO - Parsing sneakers, page 11
+2026-02-21 23:13:50,083 - INFO - Parsing laptop, page 14
+2026-02-21 23:13:50,996 - INFO - Parsing iphone, page 14
+2026-02-21 23:13:51,547 - INFO - Parsing sneakers, page 12
+2026-02-21 23:13:52,271 - INFO - Parsing laptop, page 15
+2026-02-21 23:13:53,634 - INFO - Parsing iphone, page 15
+2026-02-21 23:13:54,204 - INFO - Parsing sneakers, page 13
+2026-02-21 23:13:54,590 - INFO - Parsing laptop, page 16
+2026-02-21 23:13:56,335 - INFO - Parsing iphone, page 16
+2026-02-21 23:13:56,829 - INFO - New target seller: gabr_687521 | https://www.ebay.it/itm/317753093101?hash=item49fb8f6bed:g:tesAAeSwOxtpY50F
+2026-02-21 23:13:56,859 - INFO - Parsing laptop, page 17
+2026-02-21 23:13:57,385 - INFO - Parsing sneakers, page 14
+2026-02-21 23:13:58,570 - INFO - New target seller: fc.pe53 | https://www.ebay.it/itm/306771551355?hash=item476d02647b:g:1WEAAeSwcGNpiEb1
+2026-02-21 23:13:58,751 - INFO - Parsing iphone, page 17
+2026-02-21 23:13:59,409 - INFO - New target seller: leon_858395 | https://www.ebay.it/itm/306774770165?hash=item476d3381f5:g:8JkAAeSwtchpkyiT
+2026-02-21 23:13:59,628 - INFO - Parsing laptop, page 18
+2026-02-21 23:13:59,839 - INFO - Parsing sneakers, page 15
+2026-02-21 23:14:01,014 - INFO - New target seller: grezie1 | https://www.ebay.it/itm/136891862501?hash=item1fdf640de5:g:CbAAAeSwRV5pE4EV
+2026-02-21 23:14:01,700 - INFO - New target seller: mas-382719 | https://www.ebay.it/itm/168145660313?hash=item2726432999:g:c4kAAeSwZfBpiQFS
+2026-02-21 23:14:01,941 - INFO - Finished in 40.10s, total found: 6
+2026-02-21 23:14:02,098 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260221_231401.txt
+2026-02-21 23:14:03,706 - INFO - Skip Telegram send for empty file: logs/send_logs/emails_valid_IT_20260221_231403.txt
+2026-02-21 23:14:03,905 - INFO - Results txt sent to Telegram: logs/send_logs/emails_invalid_IT_20260221_231403.txt
+2026-02-21 23:14:17,432 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.

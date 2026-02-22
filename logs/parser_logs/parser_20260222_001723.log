@@ -1,0 +1,59 @@
+2026-02-22 00:17:23,076 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-22 00:17:25,243 - WARNING - deleteWebhook error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 00:17:32,150 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:17:40,454 - INFO - Count input received from chat 7989784778: '2' -> 2
+2026-02-22 00:17:40,454 - INFO - Parser started [IT]. Target: 2 listings
+2026-02-22 00:17:40,455 - INFO - Parsing iphone, page 1
+2026-02-22 00:17:40,471 - INFO - Parsing laptop, page 1
+2026-02-22 00:17:40,471 - INFO - Parsing sneakers, page 1
+2026-02-22 00:17:42,294 - INFO - Loaded 83 sellers from DB
+2026-02-22 00:17:42,494 - INFO - Parsing laptop, page 2
+2026-02-22 00:17:43,578 - INFO - Parsing iphone, page 2
+2026-02-22 00:17:43,797 - INFO - Parsing sneakers, page 2
+2026-02-22 00:17:45,104 - INFO - Parsing laptop, page 3
+2026-02-22 00:17:45,105 - INFO - Parsing iphone, page 3
+2026-02-22 00:17:46,482 - INFO - Parsing sneakers, page 3
+2026-02-22 00:17:47,818 - INFO - Parsing iphone, page 4
+2026-02-22 00:17:47,874 - INFO - Parsing laptop, page 4
+2026-02-22 00:17:48,979 - INFO - Parsing sneakers, page 4
+2026-02-22 00:17:50,089 - INFO - Parsing laptop, page 5
+2026-02-22 00:17:50,090 - INFO - Parsing iphone, page 5
+2026-02-22 00:17:51,184 - INFO - Parsing sneakers, page 5
+2026-02-22 00:17:52,337 - INFO - Parsing iphone, page 6
+2026-02-22 00:17:52,705 - INFO - Parsing laptop, page 6
+2026-02-22 00:17:53,719 - INFO - Parsing sneakers, page 6
+2026-02-22 00:17:54,597 - INFO - Parsing iphone, page 7
+2026-02-22 00:17:54,921 - INFO - Parsing laptop, page 7
+2026-02-22 00:17:56,654 - INFO - Parsing iphone, page 8
+2026-02-22 00:17:56,836 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:17:56,930 - INFO - Parsing sneakers, page 7
+2026-02-22 00:17:57,912 - INFO - Parsing laptop, page 8
+2026-02-22 00:17:59,808 - INFO - Parsing iphone, page 9
+2026-02-22 00:18:00,372 - INFO - Parsing sneakers, page 8
+2026-02-22 00:18:00,957 - INFO - Parsing laptop, page 9
+2026-02-22 00:18:03,843 - INFO - Parsing iphone, page 10
+2026-02-22 00:18:04,264 - INFO - Parsing sneakers, page 9
+2026-02-22 00:18:04,938 - INFO - Parsing laptop, page 10
+2026-02-22 00:18:05,378 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:18:06,485 - INFO - Parsing iphone, page 11
+2026-02-22 00:18:07,917 - INFO - Parsing laptop, page 11
+2026-02-22 00:18:08,398 - INFO - Parsing sneakers, page 10
+2026-02-22 00:18:09,362 - INFO - Parsing iphone, page 12
+2026-02-22 00:18:09,850 - INFO - New target seller: crisora91 | https://www.ebay.it/itm/397400428839?hash=item5c86e95127:g:4ycAAeSw1PVpQhST
+2026-02-22 00:18:11,447 - INFO - Parsing laptop, page 12
+2026-02-22 00:18:12,470 - INFO - Parsing sneakers, page 11
+2026-02-22 00:18:13,431 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:18:13,971 - INFO - Parsing iphone, page 13
+2026-02-22 00:18:14,630 - INFO - Parsing laptop, page 13
+2026-02-22 00:18:16,042 - INFO - Parsing sneakers, page 12
+2026-02-22 00:18:16,874 - INFO - New target seller: mohamedabdelazim | https://www.ebay.it/itm/357559094751?hash=item53402ecddf:g:0KcAAeSw86dot0~j
+2026-02-22 00:18:18,220 - INFO - Finished in 37.77s, total found: 2
+2026-02-22 00:18:18,878 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260222_001818.txt
+2026-02-22 00:18:22,383 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:18:22,836 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_only_IT_20260222_001822.txt
+2026-02-22 00:18:23,082 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_with_links_IT_20260222_001822.txt
+2026-02-22 00:18:23,082 - INFO - Skip Telegram send for empty file: logs/send_logs/emails_invalid_IT_20260222_001822.txt
+2026-02-22 00:18:30,956 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:18:37,338 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-22 00:18:45,071 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 00:19:28,190 - WARNING - answerCallbackQuery error: <urlopen error timed out>

@@ -1,0 +1,44 @@
+﻿{
+  "0": {
+    "title": "Unique Salsa Cards for Dance Lovers – Boost Your Moves and Creativity! Perfect for Salsa Practice and Inspiration. Get Yours Now",
+    "seller": "salsacards",
+    "adLink": "https://www.etsy.com/listing/1857637427/unique-salsa-cards-for-dance-lovers",
+    "price": "98.87 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=714186291&referring_id=1857637427&referring_type=listing&recipient_id=714186291&from_action=contact-seller",
+    "seller_name": "AYELET HAYMAN",
+    "date_pub": "16:31:43 22-01-2026",
+    "city": "-",
+    "country": "Nahariya, Israel",
+    "img_url": "https://i.etsystatic.com/39053510/r/il/900405/6579988992/il_340x270.6579988992_e5f6.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/salsacards"
+  },
+  "1": {
+    "title": "El örgüsü halı, pudra pembe renginde, %100 pamuk - 65x166 cm",
+    "seller": "Smerahome",
+    "adLink": "https://www.etsy.com/listing/4445405735/el-orgusu-hal-pudra-pembe-renginde-100",
+    "price": "72.46 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=545453766&referring_id=4445405735&referring_type=listing&recipient_id=545453766&from_action=contact-seller",
+    "seller_name": "Semra",
+    "date_pub": "16:31:42 22-01-2026",
+    "city": "-",
+    "country": "Türkiye",
+    "img_url": "https://i.etsystatic.com/32480175/r/il/7dba80/7629460730/il_340x270.7629460730_b5uy.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/Smerahome"
+  },
+  "2": {
+    "title": "The Ultimate Travel Planner & Journal",
+    "seller": "DigitalHubukStore",
+    "adLink": "https://www.etsy.com/listing/4445417926/the-ultimate-travel-planner-journal",
+    "price": "14.03 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1199108919&referring_id=4445417926&referring_type=listing&recipient_id=1199108919&from_action=contact-seller",
+    "seller_name": "aumar",
+    "date_pub": "16:42:29 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64077995/r/il/e0219b/7677499417/il_340x270.7677499417_sprc.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/DigitalHubukStore"
+  }
+}

@@ -1,0 +1,4 @@
+2026-02-21 23:49:01,314 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-21 23:49:04,379 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:49:06,929 - WARNING - getUpdates error: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:49:30,021 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.

@@ -1,0 +1,28 @@
+{
+  "1": {
+    "title": "Protagonista per sbaglio | Ebook K‑Drama italiano in PDF (Milano – Seoul, CEO romance)",
+    "price": "5.45",
+    "date_publication": "2026-01-23 12:48:13",
+    "seller": "HarmonyHomeLab",
+    "ads": 5,
+    "sells": 0,
+    "reviews": 0,
+    "date_registration": "2026-01",
+    "ad_url": "https://www.etsy.com/uk/listing/4445836956/protagonista-per-sbaglio-o-ebook-kdrama",
+    "seller_url": "https://www.etsy.com/shop/HarmonyHomeLab/",
+    "image_url": "https://www.i.etsystatic.com/46087491/r/il/ebe0f3/7632222048/il_fullxfull.7632222048_hfo7.jpg"
+  },
+  "2": {
+    "title": "Girls First Fast Congratulations Card, 1st Ramadan Kids Printable, Islamic First Sawm Postcard",
+    "price": "1.46",
+    "date_publication": "2026-01-23 13:57:33",
+    "seller": "Jackdawing",
+    "ads": 6,
+    "sells": 0,
+    "reviews": 0,
+    "date_registration": "2026-01",
+    "ad_url": "https://www.etsy.com/listing/4445874521/girls-first-fast-congratulations-card",
+    "seller_url": "https://www.etsy.com/shop/Jackdawing/",
+    "image_url": "https://www.i.etsystatic.com/64151605/r/il/5f81e6/7632554422/il_fullxfull.7632554422_a7t3.jpg"
+  }
+}

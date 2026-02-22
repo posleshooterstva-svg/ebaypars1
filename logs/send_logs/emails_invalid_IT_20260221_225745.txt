@@ -1,0 +1,18 @@
+fraia96@gmail.com|fraia96|https://www.ebay.it/itm/397412122346?hash=item5c879bbeea:g:AAoAAeSwlsNo1HXC|invalid|alt1.gmail-smtp-in.l.google.com:25 [WinError 10060] Попытка установить соединение была безуспешной, т.к. от другого компьютера за требуемое время не получен нужный отклик, или было разорвано уже установленное соединение из-за неверного отклика уже подключенного компьютера
+andlucc99@gmail.com|andlucc99|https://www.ebay.it/itm/306774076629?hash=item476d28ecd5:g:ZFUAAeSwsAFpkz~s|invalid|alt1.gmail-smtp-in.l.google.com:25 [WinError 10060] Попытка установить соединение была безуспешной, т.к. от другого компьютера за требуемое время не получен нужный отклик, или было разорвано уже установленное соединение из-за неверного отклика уже подключенного компьютера
+gianpale_67@gmail.com|gianpale_67|https://www.ebay.it/itm/397596534427?hash=item5c9299a69b:g:SxUAAeSw~1RpjKOf|invalid|5.1.1 The email account that you tried to reach does not exist. Please try
+5.1.1 double-checking the recipient's email address for typos or
+5.1.1 unnecessary spaces. For more information, go to
+5.1.1  https://support.google.com/mail/?p=NoSuchUser d9443c01a7336-2ad7506db7dsi46918515ad.131 - gsmtp
+pc5qh-37@gmail.com|pc5qh-37|https://www.ebay.it/itm/376726542245?hash=item57b6a6d7a5:g:FAUAAeSwzBhpI~-l|invalid|5.1.1 The email account that you tried to reach does not exist. Please try
+5.1.1 double-checking the recipient's email address for typos or
+5.1.1 unnecessary spaces. For more information, go to
+5.1.1  https://support.google.com/mail/?p=NoSuchUser 38308e7fff4ca-389a785e602si12484401fa.62 - gsmtp
+d5sc5_86@gmail.com|d5sc5_86|https://www.ebay.it/itm/177846907429?hash=item2968807225:g:tnwAAeSwa8JpiPmm|invalid|5.1.1 The email account that you tried to reach does not exist. Please try
+5.1.1 double-checking the recipient's email address for typos or
+5.1.1 unnecessary spaces. For more information, go to
+5.1.1  https://support.google.com/mail/?p=NoSuchUser 2adb3069b0e04-5a0eeb52a3csi1267957e87.208 - gsmtp
+catcat-41@gmail.com|catcat-41|https://www.ebay.it/itm/317741691732?hash=item49fae17354:g:feYAAeSwVgFpXoft|invalid|5.1.1 The email account that you tried to reach does not exist. Please try
+5.1.1 double-checking the recipient's email address for typos or
+5.1.1 unnecessary spaces. For more information, go to
+5.1.1  https://support.google.com/mail/?p=NoSuchUser 41be03b00d2f7-c70b7302f2fsi4460550a12.344 - gsmtp

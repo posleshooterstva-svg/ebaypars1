@@ -1,0 +1,30 @@
+﻿{
+  "0": {
+    "title": "Cotton Turkish Towel Peshtemal, Quick Dry Bath & Beach Towel, Lightweight Hammam Towel, Soft Cotton Towel for Travel, Spa Home",
+    "seller": "SuhenWeave",
+    "adLink": "https://www.etsy.com/listing/4444221593/cotton-turkish-towel-peshtemal-quick-dry",
+    "price": "19.90 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1201434010&referring_id=4444221593&referring_type=listing&recipient_id=1201434010&from_action=contact-seller",
+    "seller_name": "SuhenWeave",
+    "date_pub": "12:24:00 22-01-2026",
+    "city": "-",
+    "country": "Denizli, Türkiye",
+    "img_url": "https://i.etsystatic.com/64181366/r/il/3defe6/7621869572/il_340x270.7621869572_4zmk.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/SuhenWeave"
+  },
+  "1": {
+    "title": "Reishi Mushroom Tincture - Dual Extract Using 100% Fruiting Bodies",
+    "seller": "TheMakersBy",
+    "adLink": "https://www.etsy.com/listing/1732769803/reishi-mushroom-tincture-dual-extract",
+    "price": "10.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=930688347&referring_id=1732769803&referring_type=listing&recipient_id=930688347&from_action=contact-seller",
+    "seller_name": "Douglas",
+    "date_pub": "12:21:33 22-01-2026",
+    "city": "-",
+    "country": "San Antonio, Texas",
+    "img_url": "https://i.etsystatic.com/52407804/r/il/784d9b/5996247970/il_340x270.5996247970_q8mt.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/TheMakersBy"
+  }
+}

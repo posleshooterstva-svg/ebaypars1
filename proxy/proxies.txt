@@ -1,0 +1,5 @@
+# One proxy per line.
+# Supported formats:
+# 1) https://login:password@ip:port
+# 2) host:port:login:password
+74.81.81.81:823:5333d7b5f34bc93ff2b9__cr.it:10df016479304dcf

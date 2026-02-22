@@ -1,0 +1,5 @@
+2026-02-22 03:33:11,831 - INFO - Режим команд включен. Команды: /parser, /fresh, /stop, /start
+2026-02-22 03:33:11,831 - INFO - Активация по ключу включена. Файл ключей: db/access_keys.txt
+2026-02-22 03:33:20,850 - WARNING - deleteWebhook error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 03:33:56,234 - WARNING - Telegram edit caption error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 03:34:39,740 - WARNING - answerCallbackQuery error: <urlopen error timed out>

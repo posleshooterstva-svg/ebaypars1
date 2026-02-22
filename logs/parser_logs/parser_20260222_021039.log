@@ -1,0 +1,22 @@
+2026-02-22 02:10:39,682 - INFO - Режим команд включен. Команды: /parser, /fresh, /stop, /start
+2026-02-22 02:10:39,682 - INFO - Активация по ключу включена. Файл ключей: db/access_keys.txt
+2026-02-22 02:11:00,732 - WARNING - deleteWebhook error: <urlopen error [WinError 10060] Попытка установить соединение была безуспешной, т.к. от другого компьютера за требуемое время не получен нужный отклик, или было разорвано уже установленное соединение из-за неверного отклика уже подключенного компьютера>
+2026-02-22 02:11:30,468 - WARNING - getUpdates error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 02:11:35,845 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:11:42,892 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:11:49,321 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:11:54,437 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:00,334 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:03,562 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:09,177 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:13,218 - WARNING - Telegram edit caption error: HTTP Error 400: Bad Request
+2026-02-22 02:12:18,049 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:26,900 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:32,693 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:40,497 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:46,230 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:12:48,797 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-22 02:12:54,239 - WARNING - getUpdates error: HTTP Error 409: Conflict
+2026-02-22 02:13:26,276 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 02:13:58,322 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 02:14:30,358 - WARNING - getUpdates error: <urlopen error timed out>

@@ -1,0 +1,41 @@
+{
+  "1": {
+    "title": "BFF KANDI BRACELET",
+    "price": "3.18",
+    "date_publication": "2026-01-23 14:51:37",
+    "seller": "BeadssbyHarper",
+    "ads": 6,
+    "sells": 0,
+    "reviews": 0,
+    "date_registration": "2026-01",
+    "ad_url": "https://www.etsy.com/uk/listing/4445897396/bff-kandi-bracelet",
+    "seller_url": "https://www.etsy.com/shop/BeadssbyHarper/",
+    "image_url": "https://www.i.etsystatic.com/64199365/r/il/554068/7632681160/il_fullxfull.7632681160_ebi4.jpg"
+  },
+  "2": {
+    "title": "Pink Lipstick Kiss Pattern Phone Case | Tough Case",
+    "price": "24.69",
+    "date_publication": "2026-01-23 14:53:02",
+    "seller": "Caseollective",
+    "ads": 4,
+    "sells": 0,
+    "reviews": 0,
+    "date_registration": "2026-01",
+    "ad_url": "https://www.etsy.com/de-en/listing/4445888809/pink-lipstick-kiss-pattern-phone-case",
+    "seller_url": "https://www.etsy.com/shop/Caseollective/",
+    "image_url": "https://www.i.etsystatic.com/63998278/r/il/c78c1c/7680620681/il_fullxfull.7680620681_s0af.jpg"
+  },
+  "3": {
+    "title": "Brown Leather Tassel Loafers For Men – Handmade Vintage Moc Toe Shoes, Classic Slip-On Leather Shoes",
+    "price": "125.21",
+    "date_publication": "2026-01-23 14:53:54",
+    "seller": "PoisonwearCustom",
+    "ads": 5,
+    "sells": 0,
+    "reviews": 0,
+    "date_registration": "2026-01",
+    "ad_url": "https://www.etsy.com/uk/listing/4445892850/brown-leather-tassel-loafers-for-men",
+    "seller_url": "https://www.etsy.com/shop/PoisonwearCustom/",
+    "image_url": "https://www.i.etsystatic.com/64074769/r/il/a60781/7632638312/il_fullxfull.7632638312_adkc.jpg"
+  }
+}

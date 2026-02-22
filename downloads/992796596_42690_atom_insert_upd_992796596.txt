@@ -1,0 +1,72 @@
+﻿{
+  "0": {
+    "title": "MAGGI EICONFREE Hoodie | Minimal Gold Text Sweatshirt",
+    "seller": "BonFreeLondon",
+    "adLink": "https://www.etsy.com/listing/4445359564/maggi-eiconfree-hoodie-minimal-gold-text",
+    "price": "68.45 - 79.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1199724868&referring_id=4445359564&referring_type=listing&recipient_id=1199724868&from_action=contact-seller",
+    "seller_name": "BonFree London",
+    "date_pub": "14:20:53 22-01-2026",
+    "city": "-",
+    "country": "London, United Kingdom",
+    "img_url": "https://i.etsystatic.com/64105523/r/il/e13d49/7629200264/il_340x270.7629200264_6gqb.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/BonFreeLondon"
+  },
+  "1": {
+    "title": "Monthly Reflection & Planning Pack for Scattered Ideas | Goal Setting, Productivity and Journaling Tool",
+    "seller": "PlanstoProgress",
+    "adLink": "https://www.etsy.com/listing/4373443685/monthly-reflection-planning-pack-for",
+    "price": "17.13 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1124390189&referring_id=4373443685&referring_type=listing&recipient_id=1124390189&from_action=contact-seller",
+    "seller_name": "Cassandra Le",
+    "date_pub": "14:40:56 22-01-2026",
+    "city": "-",
+    "country": "Toledo, Spain",
+    "img_url": "https://i.etsystatic.com/61574813/r/il/0857a4/7217745956/il_340x270.7217745956_onbr.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/PlanstoProgress"
+  },
+  "2": {
+    "title": "crochet Lilly of the valley fairy lights",
+    "seller": "ALoopsandStitches",
+    "adLink": "https://www.etsy.com/listing/4373429939/crochet-lilly-of-the-valley-fairy-lights",
+    "price": "70.16 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1137073349&referring_id=4373429939&referring_type=listing&recipient_id=1137073349&from_action=contact-seller",
+    "seller_name": "Nazim",
+    "date_pub": "14:21:18 22-01-2026",
+    "city": "-",
+    "country": "United Kingdom",
+    "img_url": "https://i.etsystatic.com/62191570/r/il/2b9fea/7217716842/il_340x270.7217716842_ivjn.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/ALoopsandStitches"
+  },
+  "3": {
+    "title": "Camiseta Gato Samurái en la Nube, Estilo Japonés, Regalo para Amantes de los Gatos y Anime, Camisa de Gatito Guerrero Kawaii, Algodón 100%",
+    "seller": "Vivarla",
+    "adLink": "https://www.etsy.com/listing/4445366550/camiseta-gato-samurai-en-la-nube-estilo",
+    "price": "24.46 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1199501876&referring_id=4445366550&referring_type=listing&recipient_id=1199501876&from_action=contact-seller",
+    "seller_name": "contactoAngel Callen Ucieda",
+    "date_pub": "14:45:39 22-01-2026",
+    "city": "-",
+    "country": "Spain",
+    "img_url": "https://i.etsystatic.com/64095987/r/il/aaa4e8/7629245502/il_340x270.7629245502_99sh.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/Vivarla"
+  },
+  "4": {
+    "title": "Solid Wood Cup Storage Cabinet, Wooden Display Cabinet, Desktop Organizer for Mugs, Tea, or Cosmetics",
+    "seller": "ForestlineStudio",
+    "adLink": "https://www.etsy.com/listing/4445369352/solid-wood-cup-storage-cabinet-wooden",
+    "price": "93.11 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1202475873&referring_id=4445369352&referring_type=listing&recipient_id=1202475873&from_action=contact-seller",
+    "seller_name": "Roseanne",
+    "date_pub": "14:46:35 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64204577/r/il/496995/7629257180/il_340x270.7629257180_1tof.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/ForestlineStudio"
+  }
+}

@@ -1,0 +1,16 @@
+﻿{
+  "0": {
+    "title": "POP MART Have a Good Run Series - Molly",
+    "brand": "-",
+    "adLink": "https://www.carousell.sg/p/pop-mart-have-a-good-run-series--molly-1415428205",
+    "price": "S$29 ",
+    "chat_url": "https://www.carousell.sg/u/wtfsallyyyyy/",
+    "seller": "wtfsallyyyyy",
+    "date_pub": "00:18:16 14-01-2026",
+    "city": "Singapore",
+    "country": "Singapore",
+    "img_url": "https://media.karousell.com/media/photos/products/2026/1/13/pop_mart_have_a_good_run_serie_1768342695_a3a70916_progressive_thumbnail.jpg",
+    "shop_photo": "https://media.karousell.com/media/photos/profiles/2026/01/13/_1768342290_8f51aeeb.jpg",
+    "seller_link": "https://www.carousell.sg/u/wtfsallyyyyy/"
+  }
+}

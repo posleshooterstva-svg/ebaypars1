@@ -1,0 +1,58 @@
+﻿{
+  "0": {
+    "title": "BMW 50th anniversary logo wall art, m heritage plexiglass sign, bmw m power 50 years emblem, custom acrylic garage decor",
+    "seller": "PremiumDesignCAR",
+    "adLink": "https://www.etsy.com/listing/4445316650/bmw-50th-anniversary-logo-wall-art-m",
+    "price": "45.00 - 225.00 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1199958244&referring_id=4445316650&referring_type=listing&recipient_id=1199958244&from_action=contact-seller",
+    "seller_name": "Ali",
+    "date_pub": "12:14:29 22-01-2026",
+    "city": "-",
+    "country": "Türkiye",
+    "img_url": "https://i.etsystatic.com/64114879/r/il/6d0108/7676822927/il_340x270.7676822927_5sm0.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/PremiumDesignCAR"
+  },
+  "1": {
+    "title": "Le joker tableau peinture",
+    "seller": "StudioMelyss",
+    "adLink": "https://www.etsy.com/listing/4445315922/le-joker-tableau-peinture",
+    "price": "611.24 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1198623022&referring_id=4445315922&referring_type=listing&recipient_id=1198623022&from_action=contact-seller",
+    "seller_name": "Melyssa Marie",
+    "date_pub": "12:14:18 22-01-2026",
+    "city": "-",
+    "country": "France",
+    "img_url": "https://i.etsystatic.com/64062839/r/il/7099d6/7676827789/il_340x270.7676827789_8td8.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/StudioMelyss"
+  },
+  "2": {
+    "title": "Hand-Thrown Stoneware Plate | 20cm Zen Dining Plate | Japanese Wabi-Sabi Ceramic Tableware",
+    "seller": "CCCSTOREEE",
+    "adLink": "https://www.etsy.com/listing/4445308111/hand-thrown-stoneware-plate-20cm-zen",
+    "price": "40.22 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1104037283&referring_id=4445308111&referring_type=listing&recipient_id=1104037283&from_action=contact-seller",
+    "seller_name": "Carmen",
+    "date_pub": "12:14:41 22-01-2026",
+    "city": "-",
+    "country": "China",
+    "img_url": "https://i.etsystatic.com/62673833/r/il/529eb8/7628881326/il_340x270.7628881326_ta2q.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/CCCSTOREEE"
+  },
+  "3": {
+    "title": "Red Cartoon Chicken Bucket Food Circle Sticker",
+    "seller": "RadheDigitalHub",
+    "adLink": "https://www.etsy.com/listing/4332545236/red-cartoon-chicken-bucket-food-circle",
+    "price": "0.46 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1109833263&referring_id=4332545236&referring_type=listing&recipient_id=1109833263&from_action=contact-seller",
+    "seller_name": "rakeshkumar bairwa",
+    "date_pub": "12:14:20 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/60816176/r/il/a92f5c/7053470735/il_340x270.7053470735_oaon.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/RadheDigitalHub"
+  }
+}

@@ -1,0 +1,48 @@
+2026-02-21 23:41:26,556 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-21 23:41:28,472 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:41:34,702 - WARNING - getUpdates error: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:41:56,565 - INFO - Parser started [IT]. Target: 10 listings
+2026-02-21 23:41:56,565 - INFO - Parsing iphone, page 1
+2026-02-21 23:41:56,565 - INFO - Parsing laptop, page 1
+2026-02-21 23:41:56,566 - INFO - Parsing sneakers, page 1
+2026-02-21 23:41:57,976 - INFO - Loaded 72 sellers from DB
+2026-02-21 23:41:59,094 - INFO - Parsing iphone, page 2
+2026-02-21 23:41:59,201 - INFO - Parsing laptop, page 2
+2026-02-21 23:42:00,080 - INFO - Parsing sneakers, page 2
+2026-02-21 23:42:00,343 - INFO - Parsing iphone, page 3
+2026-02-21 23:42:01,477 - INFO - Parsing laptop, page 3
+2026-02-21 23:42:02,369 - INFO - Parsing sneakers, page 3
+2026-02-21 23:42:02,430 - INFO - Parsing iphone, page 4
+2026-02-21 23:42:04,225 - INFO - Parsing laptop, page 4
+2026-02-21 23:42:04,315 - INFO - New target seller: wk4zx_62 | https://www.ebay.it/itm/227220545014?hash=item34e7665df6:g:mcYAAeSw8uJplCHx
+2026-02-21 23:42:04,609 - INFO - Parsing iphone, page 5
+2026-02-21 23:42:05,106 - INFO - Parsing sneakers, page 4
+2026-02-21 23:42:06,507 - INFO - New target seller: fmcassic_84 | https://www.ebay.it/itm/358077876458?hash=item535f1ac8ea:g:enkAAeSwEZJpWFKC
+2026-02-21 23:42:06,515 - INFO - New target seller: ny9hc_87 | https://www.ebay.it/itm/188034992996?hash=item2bc7c24b64:g:yKQAAeSwXgJphyB4
+2026-02-21 23:42:06,735 - INFO - Parsing laptop, page 5
+2026-02-21 23:42:07,349 - INFO - Parsing iphone, page 6
+2026-02-21 23:42:07,640 - INFO - Parsing sneakers, page 5
+2026-02-21 23:42:09,001 - INFO - New target seller: awah_74 | https://www.ebay.it/itm/397577292014?hash=item5c917408ee:g:3J0AAeSwIiNpha5j
+2026-02-21 23:42:09,290 - INFO - New target seller: bene-3936 | https://www.ebay.it/itm/389635854353?hash=item5ab81b5011:g:91EAAeSwdW5plGgL
+2026-02-21 23:42:09,341 - INFO - Parsing laptop, page 6
+2026-02-21 23:42:09,493 - INFO - Parsing iphone, page 7
+2026-02-21 23:42:09,714 - INFO - New target seller: diegolazone46 | https://www.ebay.it/itm/389651066918?hash=item5ab9037026:g:m-QAAeSwl~ZpmYFl
+2026-02-21 23:42:10,127 - INFO - Parsing sneakers, page 6
+2026-02-21 23:42:10,573 - INFO - Parsing laptop, page 7
+2026-02-21 23:42:11,349 - INFO - New target seller: aurro4161 | https://www.ebay.it/itm/406337571661?hash=item5e9b9b4b4d:g:LpsAAeSwlylpA--d
+2026-02-21 23:42:11,438 - INFO - New target seller: martinadec6 | https://www.ebay.it/itm/336428904309?hash=item4e54b9af75:g:mW8AAeSwHyppiuOk
+2026-02-21 23:42:11,626 - INFO - Parsing iphone, page 8
+2026-02-21 23:42:12,171 - INFO - New target seller: aro778 | https://www.ebay.it/itm/317860343629?hash=item4a01f3ef4d:g:aQEAAeSwdwxpihWY
+2026-02-21 23:42:12,390 - INFO - Parsing sneakers, page 7
+2026-02-21 23:42:13,170 - INFO - Parsing laptop, page 8
+2026-02-21 23:42:14,370 - INFO - Parsing iphone, page 9
+2026-02-21 23:42:14,785 - INFO - Parsing sneakers, page 8
+2026-02-21 23:42:15,474 - INFO - Parsing laptop, page 9
+2026-02-21 23:42:16,415 - INFO - Parsing iphone, page 10
+2026-02-21 23:42:16,818 - INFO - New target seller: bert-7856 | https://www.ebay.it/itm/376277786764?hash=item579be7608c:g:QC4AAeSweAtoMtpm
+2026-02-21 23:42:17,849 - INFO - Finished in 21.28s, total found: 10
+2026-02-21 23:42:18,530 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260221_234217.txt
+2026-02-21 23:42:39,215 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_only_IT_20260221_234238.txt
+2026-02-21 23:42:39,416 - INFO - Results txt sent to Telegram: logs/send_logs/emails_valid_with_links_IT_20260221_234238.txt
+2026-02-21 23:42:39,634 - INFO - Results txt sent to Telegram: logs/send_logs/emails_invalid_IT_20260221_234238.txt
+2026-02-21 23:43:32,780 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.

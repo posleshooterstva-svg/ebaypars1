@@ -1,0 +1,44 @@
+﻿{
+  "0": {
+    "title": "5-seitiger Wochenplaner für Mütter︱PDF Download︱Mama Alltag organisieren︱Printable DIN A4",
+    "seller": "PlanvollMama",
+    "adLink": "https://www.etsy.com/listing/4445400827/5-seitiger-wochenplaner-fur-mutterpdf",
+    "price": "12.12 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1199938893&referring_id=4445400827&referring_type=listing&recipient_id=1199938893&from_action=contact-seller",
+    "seller_name": "Emine",
+    "date_pub": "16:21:49 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64110499/c/1500/1500/282/0/il/3ca30b/7677364765/il_340x270.7677364765_1vtx.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/PlanvollMama"
+  },
+  "1": {
+    "title": "Custom Library Sign Book Lover Woven Blanket, Personalized Cotton Throw Blanket ,Gift For Book Lover ,Woven blanket tapestry, Book blanket",
+    "seller": "LETOSANO",
+    "adLink": "https://www.etsy.com/listing/4445400989/custom-library-sign-book-lover-woven",
+    "price": "51.19 - 84.54 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1135761080&referring_id=4445400989&referring_type=listing&recipient_id=1135761080&from_action=contact-seller",
+    "seller_name": "Sandra",
+    "date_pub": "16:22:11 22-01-2026",
+    "city": "-",
+    "country": "Austria",
+    "img_url": "https://i.etsystatic.com/62125335/r/il/4405ef/7629507324/il_340x270.7629507324_uttq.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/LETOSANO"
+  },
+  "2": {
+    "title": "Tough Phone Cases",
+    "seller": "PxlblmCo",
+    "adLink": "https://www.etsy.com/listing/4445408286/tough-phone-cases",
+    "price": "0.24 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1055913641&referring_id=4445408286&referring_type=listing&recipient_id=1055913641&from_action=contact-seller",
+    "seller_name": "Afeefa Mahrukh",
+    "date_pub": "16:22:08 22-01-2026",
+    "city": "-",
+    "country": "Nipāni, India",
+    "img_url": "https://i.etsystatic.com/58101426/r/il/006545/7629507224/il_340x270.7629507224_is9g.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/PxlblmCo"
+  }
+}

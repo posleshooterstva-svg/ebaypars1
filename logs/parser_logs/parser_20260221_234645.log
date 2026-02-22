@@ -1,0 +1,15 @@
+2026-02-21 23:46:45,607 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-21 23:46:47,535 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:46:49,716 - WARNING - getUpdates error: Failed to perform, curl: (56) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-02-21 23:47:25,932 - INFO - Parser started [IT]. Target: 2 listings
+2026-02-21 23:47:25,933 - INFO - Parsing iphone, page 1
+2026-02-21 23:47:25,934 - INFO - Parsing laptop, page 1
+2026-02-21 23:47:25,934 - INFO - Parsing sneakers, page 1
+2026-02-21 23:47:27,427 - INFO - Loaded 82 sellers from DB
+2026-02-21 23:47:27,801 - INFO - Parsing laptop, page 2
+2026-02-21 23:47:28,788 - INFO - Finished in 2.86s, total found: 0
+2026-02-21 23:47:28,789 - INFO - Skip Telegram send for empty file: logs/send_logs/results_IT_20260221_234728.txt
+2026-02-21 23:47:29,302 - INFO - Skip Telegram send for empty file: logs/send_logs/emails_valid_only_IT_20260221_234729.txt
+2026-02-21 23:47:29,302 - INFO - Skip Telegram send for empty file: logs/send_logs/emails_valid_with_links_IT_20260221_234729.txt
+2026-02-21 23:47:29,302 - INFO - Skip Telegram send for empty file: logs/send_logs/emails_invalid_IT_20260221_234729.txt
+2026-02-21 23:47:37,967 - WARNING - getUpdates error: Failed to perform, curl: (55) Recv failure: Connection was reset. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.

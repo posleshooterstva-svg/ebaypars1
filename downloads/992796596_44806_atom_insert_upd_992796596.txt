@@ -1,0 +1,16 @@
+﻿{
+  "0": {
+    "title": "Colorful Frog Slippers | Cute Cartoon House Slippers | Soft  Comfy Kids Slippers | Gift Idea",
+    "seller": "nighttouches",
+    "adLink": "https://www.etsy.com/listing/4445585949/colorful-frog-slippers-cute-cartoon",
+    "price": "57.53 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=1176824875&referring_id=4445585949&referring_type=listing&recipient_id=1176824875&from_action=contact-seller",
+    "seller_name": "Mustafa Uçak",
+    "date_pub": "22:28:13 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/64065250/r/il/b74e02/7678445987/il_340x270.7678445987_4gt6.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/nighttouches"
+  }
+}

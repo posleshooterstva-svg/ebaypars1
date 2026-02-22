@@ -1,0 +1,30 @@
+﻿{
+  "0": {
+    "title": "Delaware State Mug (11oz/15oz)",
+    "seller": "TopDogStuff",
+    "adLink": "https://www.etsy.com/listing/4445593984/delaware-state-mug-11oz15oz",
+    "price": "21.99 - 24.99 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=368776974&referring_id=4445593984&referring_type=listing&recipient_id=368776974&from_action=contact-seller",
+    "seller_name": "James Youngblood",
+    "date_pub": "22:29:10 22-01-2026",
+    "city": "-",
+    "country": "United States",
+    "img_url": "https://i.etsystatic.com/37690556/r/il/aa07de/7630690866/il_340x270.7630690866_b19k.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/TopDogStuff"
+  },
+  "1": {
+    "title": "Unisex classic tee",
+    "seller": "ZINGKONG",
+    "adLink": "https://www.etsy.com/listing/4356899753/unisex-classic-tee",
+    "price": "10.23 - 20.09 USD",
+    "chat_url": "https://www.etsy.com/messages/new?with_id=945175228&referring_id=4356899753&referring_type=listing&recipient_id=945175228&from_action=contact-seller",
+    "seller_name": "Sandip",
+    "date_pub": "22:29:53 22-01-2026",
+    "city": "-",
+    "country": "Toronto, Canada",
+    "img_url": "https://i.etsystatic.com/53278912/r/il/67f0b5/7181262741/il_340x270.7181262741_j9xu.jpg",
+    "shop_photo": "-",
+    "seller_link": "https://www.etsy.com/shop/ZINGKONG"
+  }
+}

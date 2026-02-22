@@ -1,0 +1,34 @@
+2026-02-22 00:05:41,659 - INFO - Command mode enabled. Use /parser to start and /stop to stop
+2026-02-22 00:05:42,562 - WARNING - deleteWebhook error: <urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>
+2026-02-22 00:05:47,062 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-22 00:06:12,258 - INFO - Count input received from chat 7989784778: '2' -> 2
+2026-02-22 00:06:12,258 - INFO - Parser started [IT]. Target: 2 listings
+2026-02-22 00:06:12,258 - INFO - Parsing iphone, page 1
+2026-02-22 00:06:12,278 - INFO - Parsing laptop, page 1
+2026-02-22 00:06:12,278 - INFO - Parsing sneakers, page 1
+2026-02-22 00:06:13,820 - INFO - Loaded 82 sellers from DB
+2026-02-22 00:06:14,009 - INFO - Parsing laptop, page 2
+2026-02-22 00:06:15,023 - INFO - Parsing iphone, page 2
+2026-02-22 00:06:16,319 - INFO - Parsing iphone, page 3
+2026-02-22 00:06:16,320 - INFO - Parsing laptop, page 3
+2026-02-22 00:06:18,593 - INFO - Parsing iphone, page 4
+2026-02-22 00:06:18,666 - INFO - Parsing laptop, page 4
+2026-02-22 00:06:20,294 - INFO - Parsing sneakers, page 2
+2026-02-22 00:06:20,727 - INFO - New target seller: fedezo654 | https://www.ebay.it/itm/137058616313?hash=item1fe95483f9:g:MFgAAeSwwsBpmfto
+2026-02-22 00:06:21,681 - INFO - Finished in 9.42s, total found: 1
+2026-02-22 00:06:22,384 - INFO - Results txt sent to Telegram: logs/send_logs/results_IT_20260222_000621.txt
+2026-02-22 00:06:24,710 - INFO - Skip Telegram send for empty file: logs/send_logs/emails_valid_only_IT_20260222_000624.txt
+2026-02-22 00:06:24,711 - INFO - Skip Telegram send for empty file: logs/send_logs/emails_valid_with_links_IT_20260222_000624.txt
+2026-02-22 00:06:24,893 - INFO - Results txt sent to Telegram: logs/send_logs/emails_invalid_IT_20260222_000624.txt
+2026-02-22 00:08:07,168 - WARNING - getUpdates error: Remote end closed connection without response
+2026-02-22 00:09:04,666 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:09:36,717 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:10:08,747 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:10:40,779 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:11:12,801 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:11:44,837 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:12:16,865 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:12:48,898 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:13:20,929 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:13:52,965 - WARNING - getUpdates error: <urlopen error timed out>
+2026-02-22 00:14:24,991 - WARNING - getUpdates error: <urlopen error timed out>
